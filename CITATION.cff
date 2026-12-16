@@ -1,9 +1,6 @@
-# Copy to the public repo at graduation. Fill the two remaining placeholders (date-released and the arXiv ID in
-# preferred-citation) once the arXiv ID is known (VISIBILITY_GUIDE.md §4), then run `cffconvert --validate`.
-# Models: bitcoindatalabs/cold-storage-key-rotation and bitcoindatalabs/mempool-policy-adoption.
 cff-version: 1.2.0
 message: "If you use this code or data, please cite the paper."
-title: "Code and Aggregate Data for: Who Moves Before the Sunset? Evidence from Bitcoin's Quantum-Exposed Supply, 2009-2026"
+title: "Code and Aggregate Data for: Do Bitcoin Holders Move Quantum-Exposed Coins? Evidence from Key-Level Exposure and Flows, 2009-2026"
 type: software
 authors:
   - family-names: Kumar
@@ -31,7 +28,7 @@ keywords:
   - measurement
 preferred-citation:
   type: article
-  title: "Who Moves Before the Sunset? Evidence from Bitcoin's Quantum-Exposed Supply, 2009-2026"
+  title: "Do Bitcoin Holders Move Quantum-Exposed Coins? Evidence from Key-Level Exposure and Flows, 2009-2026"
   authors:
     - family-names: Kumar
       given-names: Saurabh

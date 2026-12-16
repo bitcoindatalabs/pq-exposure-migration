@@ -1,4 +1,4 @@
-# Who Moves Before the Sunset? Evidence from Bitcoin's Quantum-Exposed Supply, 2009–2026
+# Do Bitcoin Holders Move Quantum-Exposed Coins? Evidence from Key-Level Exposure and Flows, 2009–2026
 
 **Authors:** Saurabh Kumar, Marisha Sahay (Bitcoin Data Labs)
 
@@ -18,7 +18,7 @@ Code, aggregate data, and LaTeX source for our key-level measurement of Bitcoin'
 
 **No-soft-fork post-quantum constructions on mainnet (blocks `958,000`–`980,056`, through 13 December 2026):** `45` bare nonstandard outputs (QSB, PQB, PQSB-legacy) and `5,524` PQSB-segwit `P2WSH` spends across ten witness-script lengths (`0.2098 BTC`, `6.24` full blocks). Every PQSB-segwit spend sits at Bitcoin's `201`-operation consensus limit and executes ECDSA checks; `6` of `5,517` distinct spent one-time locks were already spent more than once on mainnet (one spent `3` times).
 
-**Descriptive post-cut check (1–13 December 2026, block `980,056`):** Following the 2 December U.S. National Security Agency post-quantum advisory and 3/7 December developer statements, the exposed stock fell by `878,277 BTC` (`−4.37` percentage points) to `6.36 million BTC` (`31.59%`). Outputs of at least `100 BTC` accounted for `92.2%` of that drop and reused hash-based formats for `92.2%`, while `98.8%` of `P2PK` (`1.69M BTC`) remained unspent. Reducing exposure starts with address reuse, which needs no soft fork.
+**Descriptive post-cut check (1–13 December 2026, block `980,056`):** Following the 2 December U.S. National Security Agency post-quantum advisory and 3/7 December developer statements, the exposed stock fell by `878,277 BTC` (`−4.37` percentage points) to `6.36 million BTC` (`31.59%`). Outputs of at least `100 BTC` (`92.2%` of that drop) and reused hash-based formats (`92.2%`) drove the decline, while `98.8%` of `P2PK` (`1.69M BTC`) remained unspent. Stopping address reuse shrinks most current exposure without a soft fork, yet roughly a third of supply stays in dormant coins.
 
 ## Repository structure
 
@@ -67,7 +67,7 @@ Everything in this repository is aggregate: counts and BTC by month, day, output
 Please cite the paper (GitHub's *Cite this repository* button gives the same metadata from [`CITATION.cff`](./CITATION.cff), to be updated with the arXiv ID upon announcement):
 ```bibtex
 @misc{kumar2026pqexposure,
-  title         = {Who Moves Before the Sunset? Evidence from Bitcoin's Quantum-Exposed Supply, 2009--2026},
+  title         = {Do Bitcoin Holders Move Quantum-Exposed Coins? Evidence from Key-Level Exposure and Flows, 2009--2026},
   author        = {Saurabh Kumar and Marisha Sahay},
   year          = {2026},
   month         = dec,

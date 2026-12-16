@@ -5,7 +5,7 @@ Bitcoin is a payment system in which ownership is a signature: an output can be 
 key it names. Every signature in use rests on the elliptic-curve discrete logarithm, which Shor's algorithm would
 break on a large enough quantum computer. Coins whose public key is already on the ledger would be the first at
 risk, because an attacker could derive the private key without waiting for the owner to spend. Recent estimates put
-that machine at fewer than \RefBabbushQubits{} logical qubits~\cite{babbush2026prxq}. BIP~361 proposes to phase out
+that machine at fewer than \RefBabbushQubits{} logical qubits~\cite{babbush2026prxq}. A proposed upgrade, BIP~361, would phase out
 today's signatures in two steps, after which coins that have not moved could be spent only through a rescue
 protocol~\cite{bip361}.
 
@@ -34,18 +34,18 @@ because keys and scripts of unspent outputs were revealed elsewhere, not through
 \CondTenPkh\% was still in place after ten, and dormant \texttt{P2PK} value hardly moves
 (Section~\ref{sec:res:survival}).
 \item No pre-registered milestone test shows a change in protective outflows that survives Holm's correction. The
-largest change, a ratio of \MsJointTrRatio{} for dormant Taproot coins in the joint window around Babbush et al.\
-and the BIP~361 merge, is not robust. Total dormant spending of reused-key outputs rose after three milestones
+largest jump---a \MsJointTrRatio{}$\times$ rise in dormant Taproot moves to fresh keys around the March--April 2026
+quantum-resource paper~\cite{babbush2026prxq} and BIP~361 merge---fails robustness and placebo checks. Total dormant spending of reused-key outputs rose after three milestones
 (Section~\ref{sec:res:milestones}).
 \item Dormant Taproot coins were spent faster after the merge mainly because there were more of them: per bitcoin of
 dormant stock the rate rose by a ratio of \ExRateStockRatio. Most of the value that reached hash-based outputs went
 to keys that were already public (Section~\ref{sec:res:exits}).
-\item The three constructions that need no soft fork work on mainnet, with \NfAllCount{} outputs and spends carrying
-\NfTotalBtc~BTC through \PcDate{}. Every spend executes ECDSA checks that a sunset would have to address, and
+\item Three post-quantum schemes that need no soft fork (QSB, PQB and PQSB) work on mainnet, but at tiny scale:
+\NfAllCount{} bare outputs and \texttt{P2WSH} spends carrying \NfTotalBtc~BTC through \PcDate{}. Every spend executes ECDSA checks that a sunset would have to address, and
 \NfDoubleSpentLocks{} one-time locks were already spent more than once (Section~\ref{sec:res:nofork}).
 \item In a descriptive post-cut check over 1--\PcDate{}, after a U.S.\ government post-quantum advisory and developer
 statements, the exposed stock fell by \PcDropBtc~BTC to \PcExpMBtc~million~BTC (\PcExpShare\%). Outputs of at least
-\RefBandHi~BTC accounted for \PcGeHundredShareOfDrop\% of the drop and reused hash-based formats for \PcHashShareOfDrop\%, while
+\RefBandHi~BTC (\PcGeHundredShareOfDrop\% of the drop) and reused hash-based formats (\PcHashShareOfDrop\%) drove the decline, while
 \PcPkRemPct\% of \texttt{P2PK} stayed unspent (Section~\ref{sec:postcut}).
 \end{itemize}
 

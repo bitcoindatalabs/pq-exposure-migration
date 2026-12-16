@@ -16,16 +16,16 @@ merge, \ExFocusToHashShare\% of the dormant value went to hash-based outputs, ag
 or scripts that had not appeared on the ledger by the end of the spend day, and \ExFocusFreshCut\% to ones still
 unpublished at the cut. The remaining \ExFocusNotFreshDay\% went to keys that were already public, which leaves the
 coins exposed. In \ExPeakMonth, \ExPeakDestWpkh\% of the value went to \texttt{P2WPKH} outputs and \ExPeakFreshDay\% of
-the hash-bound value to fresh keys.
+the hash-bound value to fresh keys; the largest monthly surge (\ExPeakMonth, \ExJulShareOfFocus\% of post-merge
+volume) therefore left almost all of those coins just as exposed.
 
 \textbf{Concentration did not rise.} The common-input heuristic groups the transactions after the merge into
 \ExFocusClustersA{} clusters, after setting aside \ExFocusCjTxs{} CoinJoin-like transactions that spent
 \ExFocusCjBtc~BTC, against \ExBaseCjBtc~BTC in the longer period before. The three largest clusters spent
 \ExFocusTopThreeA\% of the dormant value, the same share as before (\ExBaseTopThreeA\%); the five largest spent
 \ExFocusTopFiveA\%, against \ExBaseTopFiveA\%. Adding common funding transactions merges clusters to
-\ExFocusClustersB{} but leaves the top shares unchanged. Neither reading of our pre-registered claim rule fits
-cleanly: the spending is not confined to a few spenders, and it is not a broad move to fresh keys. The motive is not
-observable.
+\ExFocusClustersB{} but leaves the top shares unchanged. The data fits neither extreme: the spending is neither confined to a few spenders nor a broad move to fresh keys.
+The motive is not observable.
 
 \begin{figure}[t]
 \centering

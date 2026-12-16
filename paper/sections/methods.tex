@@ -59,7 +59,10 @@ key or script was already public. The control is the same outcome for dormant ha
 exposed, reweighted to each treated class's mix of creation year and value band (below \RefBandLo, \RefBandLo{} to \RefBandHi, and at least
 \RefBandHi~BTC per output) at the month end before the window.
 
-Each comparison takes 28 days before and 29 days from the milestone day, and a first-week window. The estimator is
+In plain terms, we compare dormant exposed value moving to fresh addresses in the four weeks after each milestone
+against the four weeks before, benchmarked against matched unexposed dormant coins of the same age and value band so
+ordinary market cycles cancel out. Each comparison takes 28 days before and 29 days from the milestone day, and a
+first-week window. The estimator is
 the Poisson pseudo-maximum-likelihood difference in differences of our study of key-compromise
 disclosures~\cite{kumar2026coldstorage}, with the daily
 log fee rate as a covariate whose slope may differ between treated and control series; confidence intervals and

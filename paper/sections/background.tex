@@ -11,8 +11,9 @@ qubits~\cite{babbush2026prxq}. No such machine exists; the estimates matter beca
 may get.
 
 An attacker needs the public key. Some output types put it on the ledger when the coins arrive: pay-to-public-key
-(\texttt{P2PK}), bare multisignature, and Taproot (\texttt{P2TR}), whose 32-byte output key is itself a public key.
-The hash-based types (\texttt{P2PKH}, \texttt{P2WPKH}, \texttt{P2SH}, \texttt{P2WSH}) show only a hash of the key or
+(\texttt{P2PK}, Bitcoin's early 2009--2010 mining format), bare multisignature, and Taproot (\texttt{P2TR}), whose
+32-byte output key is itself a public key. The hash-based types---single-key \texttt{P2PKH} and SegWit
+\texttt{P2WPKH}, and script or multisig \texttt{P2SH} and SegWit \texttt{P2WSH}---show only a hash of the key or
 script until the output is spent; the spend then publishes the key or script, and any other output that pays to
 the same hash is exposed from that block on. Keys also reach the ledger through other routes: a key reused across
 output types, a script revealed in one format and paid to in another, or a Taproot script path that names a key.

@@ -433,7 +433,7 @@
   },
   "NfReusedLocks": {
    "value": 9,
-   "text": "9",
+   "text": "nine",
    "source": "stage05_nofork_pq.json lock_reuse_pqsb_segwit.locks_paid_more_than_once"
   },
   "NfReusePayments": {

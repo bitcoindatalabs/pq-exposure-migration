@@ -3,14 +3,14 @@
 
 All measurements come from one copy of the Bitcoin ledger, extracted from a Bitcoin Core node into columnar files:
 every block, transaction, output and input, each output linked to the input that spends it, and, for every input,
-the public keys and revealed scripts it publishes. The extraction covers blocks 0 to \PinRqFive{} (7 December 2026)
+the public keys and revealed scripts it publishes. The extraction covers blocks 0 to \PinRqFive{} (\PcDate{})
 and is pinned by a manifest hash; blocks at these heights do not change, so later syncs reproduce the same files.
 
 The primary cut is block \PinTip{} (\PinDate), the last block of November 2026, which gives \NMonths{} whole months
 from January 2009. Three further cuts serve as checkpoints against independent counts: block \PinDuncan, at which
 duncan0k published a count~\cite{duncan2026delving}; block \PinSec, the cut of our study of key-compromise disclosures~\cite{kumar2026coldstorage}; and block \PinShrid, at which a second count was
-posted~\cite{shridlock2026delving}. The census of no-soft-fork constructions runs to block \PinRqFive{}, to include the
-releases of early December. The universe is every spendable output: outputs with a positive value that are not
+posted~\cite{shridlock2026delving}. The descriptive post-cut check and the census of no-soft-fork constructions run to block \PinRqFive{} (\PcDate{}),
+to include the releases and disclosures of early December. The universe is every spendable output: outputs with a positive value that are not
 \texttt{OP\_RETURN}, less the genesis coinbase and the two coinbases overwritten under BIP~30 (\RefUnspendableBtc{}~BTC
 in all). At the primary cut it holds \SupplyBtc{}~BTC in \UtxoCount{} unspent outputs, out of \OutputsCreated{}
 spendable outputs ever created.

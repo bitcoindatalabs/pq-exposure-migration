@@ -35,21 +35,23 @@ exposed stock, we extend our exact key-level checkpoint across the \PcDays{} ful
 (block~\PcTip{}), keeping this check strictly descriptive and outside the pre-registered tests (Table~\ref{tab:postcut}).
 
 \textbf{The exposed stock fell sharply, driven almost entirely by large outputs in reused hash-based formats.} After
-standing at \PcDecOneExpShare\% on 1~December, the exposed stock fell by \PcDecNineDropBtc~BTC through 9~December
-(block~\PcDecNineTip{}, \PcDecNineExpShare\%) and by \PcDropBtc~BTC (\PcDropPp{}~percentage points) through \PcDate{},
-ending at \PcExpMBtc~million~BTC (\PcExpShare\% of the supply). Reused hash-based formats accounted for
+ticking up to \PcDecOneExpShare\% on 1~December (the day before the advisory), the exposed stock fell from its
+\PinDate{} baseline (\ExpShare\%) by \PcDecNineDropBtc~BTC through 9~December (block~\PcDecNineTip{},
+\PcDecNineExpShare\%) and by \PcDropBtc~BTC (\PcDropPp{}~percentage points) through \PcDate{}, ending at
+\PcExpMBtc~million~BTC (\PcExpShare\% of the supply). Reused hash-based formats accounted for
 \PcHashDropBtc~BTC (\PcHashShareOfDrop\%) of the net decline, led by \texttt{P2SH} (\PcShDropBtc~BTC) and
 \texttt{P2PKH} (\PcPkhDropBtc~BTC). Outputs of at least \RefBandHi~BTC accounted for \PcGeHundredDropBtc~BTC
 (\PcGeHundredShareOfDrop\% of the drop), lowering the exposed share of that size band from \BandGeHundredExpOfBand\%
-to \PcGeHundredExpOfBand\%, whereas outputs below \RefBandLo~BTC fell by \PcLtOneDropBtc~BTC (\PcLtOneShareOfDrop\%).
+to \PcGeHundredExpOfBand\%, whereas outputs below \RefBandLo~BTC accounted for \PcLtOneDropBtc~BTC (\PcLtOneShareOfDrop\% of the drop).
 
 \textbf{Early \texttt{P2PK} and dormant coins barely moved, and late \texttt{P2TR} outflows coincide with a wallet
-disclosure.} \texttt{P2PK} fell by \PcPkDropBtc~BTC (\PcPkDropPct\%), consisting almost entirely of
-\PcPkCbOutputs{} coinbase outputs of \RefSubsidyInitialBtc~BTC from 2009--2010 (\PcPkCbBtc~BTC), \PcPkCbFreshPct\% of whose value went
-to fresh hash-based outputs (\PcPkCbWshPct\% \texttt{P2WSH}, \PcPkCbWpkhPct\% \texttt{P2WPKH}); \PcPkRemPct\% of
+disclosure.} \texttt{P2PK} fell by \PcPkDropBtc~BTC (\PcPkDropPct\%)---virtually all from \PcPkCbOutputs{} early coinbase outputs
+of \RefSubsidyInitialBtc~BTC from 2009--2010---\PcPkCbFreshPct\% of whose coinbase value went to fresh hash-based
+outputs (\PcPkCbWshPct\% \texttt{P2WSH}, \PcPkCbWpkhPct\% \texttt{P2WPKH}); \PcPkRemPct\% of
 \texttt{P2PK} (\PcPkMBtc~million~BTC) remained unspent. \texttt{P2TR} fell by \PcTrDropBtc~BTC (\PcTrDropPct\%):
 \PcTrPreLedgerDropBtc~BTC through 9~December and \PcTrPostLedgerDropBtc~BTC during 10--13~December, after an unrelated
-10~December hardware-wallet Taproot key-reuse disclosure prevents attributing late \texttt{P2TR} outflows solely to
+10~December hardware-wallet Taproot key-reuse disclosure~\cite{ledger2026taproot} prevents attributing late
+\texttt{P2TR} outflows solely to
 post-quantum concern. Even after this wave, \PcDormMBtc~million~BTC of the remaining exposed stock (\PcDormOfExp\%)
 had not moved for a year.
 

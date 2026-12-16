@@ -134,11 +134,11 @@ def fig3(s01: dict, s03: dict, ev: dict) -> None:
     legacy = sum(np.array(s03["by_type_sats"][t]["unspent"][i0:], float) for t in ("p2pk", "p2pkh", "p2sh"))
     sw = [100 * ev["monthly_segwit_tx_share"][m]["segwit_tx_share"] for m in months[i0:]]
     b.plot(x, sw, color=C1, label="SegWit share of transactions")
-    b.plot(x, 100 * legacy / sup, color=C2, label="supply in P2PK, P2PKH, P2SH outputs")
+    b.plot(x, 100 * legacy / sup, color=C2, label="supply in P2PK/P2PKH/P2SH")
     b.axvline(2017 + 7.75 / 12, color=INK2, lw=0.6, ls=":")
     b.set_ylim(0, 102)
     b.set_ylabel("%")
-    b.legend(loc="center left")
+    b.legend(loc="lower right")
     b.set_title("(b) SegWit use and legacy-held supply", loc="left")
     save(fig, "fig3_survival")
     FIGDATA["figures"]["fig3"] = {"curves_conditional_1y": curves, "months": months[i0:], "segwit_tx_share_pct": sw,

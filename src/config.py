@@ -1,6 +1,6 @@
 """
 Paths, frozen data pins, protocol commit pins, and pre-registered parameters for this study
-(*Who Moves Before the Sunset? Evidence from Bitcoin's Quantum-Exposed Supply, 2009–2026*).
+(*Do Bitcoin Holders Move Quantum-Exposed Coins? Evidence from Key-Level Exposure and Flows, 2009–2026*).
 
 All pins and pre-registered event windows are frozen here before any RQ1-RQ3 exact-flag run.
 Any change to a pin or window requires a dated deviation entry in DECISIONS.md.

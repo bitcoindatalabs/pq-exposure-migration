@@ -4,10 +4,11 @@ separates the flows into and out of the exposed stock or tests whether holders m
 assign every output an exposure height under the draft standard BIP~362, matching keys rather than addresses, and
 follow the exposed stock month by month from 2009 to November 2026. Our count is within \XcDuncanGapPct\% of an
 independent key-level count. Through \PinDate{}, most exposed value had not moved, and the stock was growing. It held
-\ExpMBtc~million~BTC (\ExpShare\% of the supply), up from \ExpShareMin\% in \ExpShareMinMonth{}, mostly in reused
-SegWit outputs exposed in place. Across \MsTests{} pre-registered milestone tests from 2024 to 2026, no change in
-moves to fresh keys survives multiple-testing correction, and dormant \texttt{P2PK} coins almost never moved. In a
-post-cut check through \PcDate{}, after a U.S.\ government advisory and developer statements, the exposed stock fell
-by \PcDropBtc~BTC to \PcExpMBtc~million~BTC (\PcExpShare\%). Outputs of at least \RefBandHi~BTC accounted for \PcGeHundredShareOfDrop\% of that drop and reused hash-based
-formats for \PcHashShareOfDrop\%, while \PcPkRemPct\% of \texttt{P2PK} stayed unspent. Reducing exposure
-starts with address reuse, which needs no soft fork.
+\ExpMBtc~million~BTC (\ExpShare\% of supply), up from \ExpShareMin\% in \ExpShareMinMonth{}, mostly in reused
+SegWit outputs exposed in place by other spends. Across \MsTests{} pre-registered milestone tests from 2024 to 2026,
+no increase in moves to fresh keys survives multiple-testing correction, and dormant early \texttt{P2PK} coins almost
+never moved. In a post-cut check through \PcDate{}, after a U.S.\ government advisory and developer statements, the
+exposed stock fell by \PcDropBtc~BTC to \PcExpMBtc~million~BTC (\PcExpShare\%). Outputs of at least \RefBandHi~BTC
+(\PcGeHundredShareOfDrop\% of that drop) and reused hash-based formats (\PcHashShareOfDrop\%) drove the decline,
+while \PcPkRemPct\% of \texttt{P2PK} stayed unspent. Stopping address reuse shrinks most current exposure without a
+soft fork, yet roughly a third of supply stays in dormant coins.

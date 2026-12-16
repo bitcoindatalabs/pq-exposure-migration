@@ -22,7 +22,8 @@ Phase~B tightens the verification of ECDSA and Schnorr signatures behind a rescu
 knowledge an attacker would lack~\cite{bip361}. The draft does not say how that applies to signature checks used for
 introspection. A PQSB holder's secrets can all come from one seed~\cite{espresso2026pqsb}, but the keys that the
 distance puzzle checks are computed from the transaction digest and nobody holds their private keys, so a proof of
-how a key was derived does not apply to them. A sunset that keeps these constructions spendable would need to say so.
+how a key was derived does not apply to them. Because these schemes repurpose ECDSA \texttt{OP\_CHECKSIG} for transaction introspection, a sunset that tightens
+ECDSA would break them unless it makes an explicit exception.
 
 \textbf{The one-time property has already been broken in use.} Across the \NfDistinctLocks{} distinct PQSB-segwit
 locks spent by block \PinRqFive{}, \NfDoubleSpentLocks{} locks were spent more than once (\NfRepeatSpends{} repeat

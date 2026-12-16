@@ -252,7 +252,7 @@ def nofork(s05: dict) -> None:
     num("NfSegwitMedianSats", ht["p2wsh_pqsb_median_sats"], 0, f"{src} headline_totals.p2wsh_pqsb_median_sats")
     assert ht["pct_p2wsh_at_201_op_consensus_cap"] == 100.0 and ht["pct_using_ecc_opcodes"] == 100.0
     num("NfOpLimit", 201, 0, "consensus MAX_OPS_PER_SCRIPT; stage05 pct_p2wsh_at_201_op_consensus_cap = 100")
-    num("NfReusedLocks", lr["locks_paid_more_than_once"], 0, f"{src} lock_reuse_pqsb_segwit.locks_paid_more_than_once")
+    word("NfReusedLocks", lr["locks_paid_more_than_once"], f"{src} lock_reuse_pqsb_segwit.locks_paid_more_than_once")
     num("NfReusePayments", lr["outputs_paying_spent_locks"] - lr["outputs_spent"], 0, f"{src} lock_reuse outputs - spent")
     num("NfReuseSats", lr["sats_unspent_at_end"], 0, f"{src} lock_reuse_pqsb_segwit.sats_unspent_at_end")
     num("NfReuseAfterSpend", lr["outputs_paid_after_lock_spend"], 0, f"{src} lock_reuse_pqsb_segwit.outputs_paid_after_lock_spend")
@@ -740,7 +740,7 @@ def postcut(s06b: dict, s06: dict) -> None:
         "\\begin{table}[t]\n\\centering\n"
         "\\caption{Post-cut key-level exposed stock (\\texttt{EXPOSED\\_AT\\_REST}, BTC) at the 30~November cut "
         f"(block {fmt_num(nov['height'], 0)}), 9~December (block {fmt_num(d09['height'], 0)}, before the 10~December "
-        f"hardware-wallet Taproot alert) and 13~December (block {fmt_num(d13['height'], 0)}). "
+        f"hardware-wallet Taproot alert~\\cite{{ledger2026taproot}}) and 13~December (block {fmt_num(d13['height'], 0)}). "
         "Bare multisignature ($<$70~BTC) is included in the total. Descriptive only; outside the pre-registered tests.}\n"
         "\\label{tab:postcut}\n\\footnotesize\n\\setlength{\\tabcolsep}{2.5pt}\n"
         "\\begin{tabular}{lrrrr}\n\\toprule\n"
