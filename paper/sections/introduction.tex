@@ -1,0 +1,57 @@
+\section{Introduction}
+\label{sec:intro}
+
+Bitcoin is a payment system in which ownership is a signature: an output can be spent by whoever can sign for the
+key it names. Every signature in use rests on the elliptic-curve discrete logarithm, which Shor's algorithm would
+break on a large enough quantum computer. Coins whose public key is already on the ledger would be the first at
+risk, because an attacker could derive the private key without waiting for the owner to spend. Recent estimates put
+that machine at fewer than \RefBabbushQubits{} logical qubits~\cite{babbush2026prxq}. BIP~361 proposes to phase out
+today's signatures in two steps, after which coins that have not moved could be spent only through a rescue
+protocol~\cite{bip361}.
+
+The size of the exposed stock is known from point-in-time counts and an address-level
+series~\cite{duncan2026delving,shridlock2026delving,bitcoinyears2026}. They agree that a little over a third of the
+supply is exposed. They do not separate the flows into and out of the stock, and they do not test whether holders reacted as the
+threat drew closer. A sunset depends on those answers, because it assumes that holders will move.
+
+We assign every spendable output created up to block \PinTip{} (\PinDate) an exposure height under the definitions of
+the draft standard BIP~362~\cite{bip362}, matching keys rather than addresses, and build the exposed stock and its
+flows for each of \NMonths{} months. At the block where an independent key-level count was published, our count
+differs from it by \XcDuncanGapPct\% of its value. On that base we ask how large the exposed stock is and where it
+comes from, how long stored coins stay in their format, whether dormant exposed coins moved to protected outputs
+after four milestones of 2024--2026, and who spent dormant Taproot coins after BIP~361 was merged. We also count the
+post-quantum constructions that need no soft fork on mainnet.
+
+Through the \PinDate{} cut, most exposed value had not moved, and the exposed stock was growing; a descriptive check
+through \PcDate{} records a sharp rotation of large outputs that still left almost a third of the supply exposed. Our
+findings:
+\begin{itemize}
+\item The exposed stock held \ExpMBtc~million~BTC (\ExpShare\% of the supply) at the \PinDate{} cut. Its share rose
+from \ExpShareMin\% in \ExpShareMinMonth{}, mostly in reused SegWit outputs. The key-level flows show that it grew
+because keys and scripts of unspent outputs were revealed elsewhere, not through new payments to public keys
+(Section~\ref{sec:res:series}).
+\item Half of the value stored for a year in \texttt{P2PKH} outputs was spent within \CondHalfPkh{}~years, but
+\CondTenPkh\% was still in place after ten, and dormant \texttt{P2PK} value hardly moves
+(Section~\ref{sec:res:survival}).
+\item No pre-registered milestone test shows a change in protective outflows that survives Holm's correction. The
+largest change, a ratio of \MsJointTrRatio{} for dormant Taproot coins in the joint window around Babbush et al.\
+and the BIP~361 merge, is not robust. Total dormant spending of reused-key outputs rose after three milestones
+(Section~\ref{sec:res:milestones}).
+\item Dormant Taproot coins were spent faster after the merge mainly because there were more of them: per bitcoin of
+dormant stock the rate rose by a ratio of \ExRateStockRatio. Most of the value that reached hash-based outputs went
+to keys that were already public (Section~\ref{sec:res:exits}).
+\item The three constructions that need no soft fork work on mainnet, with \NfAllCount{} outputs and spends carrying
+\NfTotalBtc~BTC through \PcDate{}. Every spend executes ECDSA checks that a sunset would have to address, and
+\NfDoubleSpentLocks{} one-time locks were already spent more than once (Section~\ref{sec:res:nofork}).
+\item In a descriptive post-cut check over 1--\PcDate{}, after a U.S.\ government post-quantum advisory and developer
+statements, the exposed stock fell by \PcDropBtc~BTC to \PcExpMBtc~million~BTC (\PcExpShare\%). Outputs of at least
+\RefBandHi~BTC accounted for \PcGeHundredShareOfDrop\% of the drop and reused hash-based formats for \PcHashShareOfDrop\%, while
+\PcPkRemPct\% of \texttt{P2PK} stayed unspent (Section~\ref{sec:postcut}).
+\end{itemize}
+
+This paper continues our measurements of how Bitcoin's operators and holders respond to security events: how
+Lightning operators patch software~\cite{kumar2026upgradedynamics,kumar2026clientdiversity} and how holders rotate
+keys after key-compromise disclosures~\cite{kumar2026coldstorage}. It applies the event-study design of the last to
+post-quantum milestones. Section~\ref{sec:background} describes how keys reach the ledger and the migration
+proposals, Sections~\ref{sec:data} and~\ref{sec:methods} the data and methods, Section~\ref{sec:results} the results
+and Section~\ref{sec:discussion} what they mean for a migration.

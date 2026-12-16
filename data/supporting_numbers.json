@@ -1,0 +1,2605 @@
+{
+ "data_cut_height": 978255,
+ "macros": {
+  "RefBabbushQubits": {
+   "value": 1200,
+   "text": "1{,}200",
+   "source": "cited: Babbush et al. 2026, abstract: <1200 logical qubits"
+  },
+  "RefBabbushToffoliM": {
+   "value": 90,
+   "text": "90",
+   "source": "cited: Babbush et al. 2026, abstract: <90 million Toffoli gates"
+  },
+  "RefBabbushPhysical": {
+   "value": 500000,
+   "text": "500{,}000",
+   "source": "cited: Babbush et al. 2026, abstract: fewer than half a million physical qubits"
+  },
+  "RefBipThreeSixOneBlocks": {
+   "value": 160000,
+   "text": "160{,}000",
+   "source": "cited: BIP-361 da7cc678d522, Phase A: 160,000 blocks after activation"
+  },
+  "RefDuncanDualFormKeys": {
+   "value": 5011,
+   "text": "5{,}011",
+   "source": "cited: duncan0k, Delving #3088 post 1: keys paid both compressed and uncompressed"
+  },
+  "RefBYearsBtc": {
+   "value": 7174934,
+   "text": "7{,}174{,}934",
+   "source": "cited: Bitcoin Years daily CSV, 2026-11-15 exposed_total_btc"
+  },
+  "RefBYearsShare": {
+   "value": 35.674,
+   "text": "35.67",
+   "source": "cited: Bitcoin Years daily CSV, 2026-11-15 exposed_share_pct"
+  },
+  "RefBYearsNovThirtyBtc": {
+   "value": 7230708,
+   "text": "7{,}230{,}708",
+   "source": "cited: Bitcoin Years daily CSV, 2026-11-30 exposed_total_btc"
+  },
+  "RefBYearsNovThirtyShare": {
+   "value": 35.939,
+   "text": "35.94",
+   "source": "cited: Bitcoin Years daily CSV, 2026-11-30 exposed_share_pct"
+  },
+  "RefBYearsNovThirtySupply": {
+   "value": 20119320,
+   "text": "20{,}119{,}320",
+   "source": "cited: Bitcoin Years daily CSV, 2026-11-30 circulating_supply_btc"
+  },
+  "RefUnspendableBtc": {
+   "value": 150,
+   "text": "150",
+   "source": "cited: genesis + two BIP30-overwritten coinbases, 50 BTC each (config)"
+  },
+  "RefSubsidyInitialBtc": {
+   "value": 50,
+   "text": "50",
+   "source": "cited: Bitcoin initial block subsidy (blocks 0..209,999): 50 BTC"
+  },
+  "PinTip": {
+   "value": 978255,
+   "text": "978{,}255",
+   "source": "config.PIN_TIP_NOV30"
+  },
+  "PinDate": {
+   "value": "30 November 2026",
+   "text": "30 November 2026",
+   "source": "events.json cut_heights.primary_nov30.utc"
+  },
+  "PinRqFive": {
+   "value": 980056,
+   "text": "980{,}056",
+   "source": "config.PIN_TIP_RQ5"
+  },
+  "RefRqFiveStart": {
+   "value": 958000,
+   "text": "958{,}000",
+   "source": "config.RQ5_SCAN_START"
+  },
+  "RefRqFiveMinBytes": {
+   "value": 1500,
+   "text": "1{,}500",
+   "source": "src/05_nofork_pq_audit.py bare scan threshold (SPEC 7)"
+  },
+  "RefRqFiveMinBytesWsh": {
+   "value": 1000,
+   "text": "1{,}000",
+   "source": "src/05_nofork_pq_audit.py P2WSH completeness scan threshold"
+  },
+  "RefRqFiveMinSigs": {
+   "value": 10,
+   "text": "10",
+   "source": "src/05_nofork_pq_audit.py P2WSH completeness scan: >= 10 ECDSA signatures"
+  },
+  "NMonths": {
+   "value": 215,
+   "text": "215",
+   "source": "events.json n_months"
+  },
+  "PinDuncan": {
+   "value": 975019,
+   "text": "975{,}019",
+   "source": "stage06 checkpoints.duncan_975019.height"
+  },
+  "PinSec": {
+   "value": 977301,
+   "text": "977{,}301",
+   "source": "stage06 checkpoints.p07_sec_977301.height"
+  },
+  "PinShrid": {
+   "value": 978760,
+   "text": "978{,}760",
+   "source": "stage06 checkpoints.shridlock_978760.height"
+  },
+  "RefBandLo": {
+   "value": 1,
+   "text": "1",
+   "source": "p4lib.BAND_SQL: bands < 1 BTC, 1-100 BTC, >= 100 BTC"
+  },
+  "RefBandHi": {
+   "value": 100,
+   "text": "100",
+   "source": "p4lib.BAND_SQL: bands < 1 BTC, 1-100 BTC, >= 100 BTC"
+  },
+  "RefDormantDays": {
+   "value": 365,
+   "text": "365",
+   "source": "config.DORMANT_MIN_DAYS"
+  },
+  "RefBootReps": {
+   "value": 399,
+   "text": "399",
+   "source": "config.BOOTSTRAP_REPS"
+  },
+  "RefBootBlock": {
+   "value": 7,
+   "text": "7",
+   "source": "config.BOOTSTRAP_BLOCK_LEN"
+  },
+  "RefHacLags": {
+   "value": 7,
+   "text": "7",
+   "source": "config.HAC_LAGS"
+  },
+  "RefPlaceboGap": {
+   "value": 35,
+   "text": "35",
+   "source": "src/04_milestones.py PLACEBO_GAP (SPEC 4.3)"
+  },
+  "RefCjInputs": {
+   "value": 5,
+   "text": "5",
+   "source": "config.COINJOIN_MIN_INPUTS"
+  },
+  "RefCjEqual": {
+   "value": 3,
+   "text": "3",
+   "source": "config.COINJOIN_MIN_EQUAL_OUTPUTS"
+  },
+  "RefCjSats": {
+   "value": 10000,
+   "text": "10{,}000",
+   "source": "config.COINJOIN_MIN_OUTPUT_SATS"
+  },
+  "SupplyBtc": {
+   "value": 2011931984697385,
+   "text": "20{,}119{,}319.85",
+   "source": "stage01 universe_audit.total_unspent_sats_at_cut"
+  },
+  "UtxoCount": {
+   "value": 162327421,
+   "text": "162{,}327{,}421",
+   "source": "stage01 universe_audit.total_unspent_outputs_at_cut"
+  },
+  "OutputsCreated": {
+   "value": 3744895095,
+   "text": "3{,}744{,}895{,}095",
+   "source": "stage01 universe_audit.total_spendable_outputs_created"
+  },
+  "XcDuncanOursBtc": {
+   "value": 716412404938572,
+   "text": "7{,}164{,}124.05",
+   "source": "stage06_crosscheck.json checkpoints.duncan_975019.totals.primary_bip362.sats"
+  },
+  "RefDuncanExposedBtc": {
+   "value": 7164754.12,
+   "text": "7{,}164{,}754.12",
+   "source": "cited via stage06_crosscheck.json comparisons.duncan_975019.total"
+  },
+  "RefDuncanUnspentBtc": {
+   "value": 20109207.36,
+   "text": "20{,}109{,}207.36",
+   "source": "cited via stage06_crosscheck.json comparisons.duncan_975019.total"
+  },
+  "RefDuncanShare": {
+   "value": 0.356292219366721,
+   "text": "35.6",
+   "source": "cited: duncan0k 35.6%"
+  },
+  "XcDuncanGapBtc": {
+   "value": 630.0706142801791,
+   "text": "630.07",
+   "source": "stage06_crosscheck.json: duncan exposed - ours"
+  },
+  "XcGrossShortBtc": {
+   "value": 739.5899999999999,
+   "text": "739.59",
+   "source": "stage06_crosscheck.json: sum over types where ours < duncan0k (rounded to 0.01 BTC)"
+  },
+  "XcDuncanGapPct": {
+   "value": 8.79402982610908e-05,
+   "text": "0.009",
+   "source": "stage06_crosscheck.json: gap / duncan exposed"
+  },
+  "XcShridGapBtc": {
+   "value": 3864.5386811597273,
+   "text": "3{,}865",
+   "source": "stage06_crosscheck.json: ours own_spent_only 978760 - shridlock total"
+  },
+  "XcShridGapPct": {
+   "value": 0.0005313214877567304,
+   "text": "0.05",
+   "source": "stage06_crosscheck.json: gap / shridlock total"
+  },
+  "XcNovAddrBtc": {
+   "value": 723077500658342,
+   "text": "7{,}230{,}775",
+   "source": "stage06_crosscheck.json checkpoints.p04_nov30_978255.totals.own_spent_only.sats"
+  },
+  "XcKeyUpliftBtc": {
+   "value": 500029682718,
+   "text": "5{,}000.30",
+   "source": "stage06_crosscheck.json duncan_975019 ablations own_spent_only"
+  },
+  "XcKeyUpliftOutputs": {
+   "value": 247541,
+   "text": "247{,}541",
+   "source": "stage06_crosscheck.json duncan_975019 ablations own_spent_only"
+  },
+  "XcTapFilterOutputs": {
+   "value": 18,
+   "text": "18",
+   "source": "stage06_crosscheck.json ablations unfilt tap keys"
+  },
+  "XcTapFilterBtc": {
+   "value": 488807,
+   "text": "0.00488807",
+   "source": "stage06_crosscheck.json ablations unfilt tap keys"
+  },
+  "XcTapCrossOutputs": {
+   "value": 1,
+   "text": "one",
+   "source": "stage06_crosscheck.json ablations tap cross scripts"
+  },
+  "XcWhaleShare": {
+   "value": 0.359187,
+   "text": "35.92",
+   "source": "stage06_crosscheck.json p07_sec_977301 ge_100btc primary share"
+  },
+  "XcWhaleShareAddr": {
+   "value": 0.358949,
+   "text": "35.89",
+   "source": "stage06_crosscheck.json p07_sec_977301 ge_100btc own share"
+  },
+  "SwFiftyMonth": {
+   "value": "2019-10",
+   "text": "October 2019",
+   "source": "stage01_format_survival.json chaincode_segwit_tx_proxy"
+  },
+  "SwNinetyMonth": {
+   "value": "2023-05",
+   "text": "May 2023",
+   "source": "stage01_format_survival.json chaincode_segwit_tx_proxy"
+  },
+  "SwLatestShare": {
+   "value": 0.905396,
+   "text": "90.5",
+   "source": "stage01_format_survival.json chaincode_segwit_tx_proxy.latest_2026_11_share"
+  },
+  "PreSegwitBtc": {
+   "value": 984968853070000,
+   "text": "9.85",
+   "source": "stage01_format_survival.json universe_audit.pre_native_segwit_incl_p2sh_btc"
+  },
+  "PreSegwitShare": {
+   "value": 0.489564,
+   "text": "48.96",
+   "source": "stage01_format_survival.json universe_audit.pre_native_segwit_incl_p2sh_share"
+  },
+  "LegacyShare": {
+   "value": 0.308573,
+   "text": "30.9",
+   "source": "stage01_format_survival.json universe_audit.pre_segwit_legacy_p2pk_p2pkh_share"
+  },
+  "CondHalfPkh": {
+   "value": 1.647,
+   "text": "1.65",
+   "source": "stage01_format_survival.json pooled_all_outputs.p2pkh.conditional_1y_value_weighted.half_life_years"
+  },
+  "CondHalfWpkh": {
+   "value": 1.9514,
+   "text": "1.95",
+   "source": "stage01_format_survival.json pooled_all_outputs.p2wpkh.conditional_1y_value_weighted.half_life_years"
+  },
+  "CondHalfWsh": {
+   "value": 0.4922,
+   "text": "0.49",
+   "source": "stage01_format_survival.json pooled_all_outputs.p2wsh.conditional_1y_value_weighted.half_life_years"
+  },
+  "CondHalfSh": {
+   "value": 0.9989,
+   "text": "1.00",
+   "source": "stage01_format_survival.json pooled_all_outputs.p2sh.conditional_1y_value_weighted.half_life_years"
+  },
+  "CondHalfTr": {
+   "value": 1.1538,
+   "text": "1.15",
+   "source": "stage01_format_survival.json pooled_all_outputs.p2tr.conditional_1y_value_weighted.half_life_years"
+  },
+  "CondFiveWpkh": {
+   "value": 0.269332,
+   "text": "26.9",
+   "source": "stage01_format_survival.json p2wpkh conditional 5y"
+  },
+  "CondFivePkh": {
+   "value": 0.180613,
+   "text": "18.1",
+   "source": "stage01_format_survival.json p2pkh conditional 5y"
+  },
+  "CondTenPkh": {
+   "value": 0.115043,
+   "text": "11.5",
+   "source": "stage01_format_survival.json p2pkh conditional 10y"
+  },
+  "CondTenPk": {
+   "value": 0.644524,
+   "text": "64.5",
+   "source": "stage01_format_survival.json p2pk conditional 10y"
+  },
+  "CondPkMaxYears": {
+   "value": 17.6389,
+   "text": "17.6",
+   "source": "stage01_format_survival.json p2pk conditional max_obs_years (half-life censored)"
+  },
+  "CondPkCoinbasePct": {
+   "value": 0.9690897692477805,
+   "text": "97",
+   "source": "stage01_format_survival.json 1 - non-coinbase/all p2pk conditional total_btc"
+  },
+  "CondHalfPkNoCb": {
+   "value": 0.2671,
+   "text": "0.27",
+   "source": "stage01_format_survival.json pooled_non_coinbase.p2pk conditional half_life_years"
+  },
+  "TrUtxoM": {
+   "value": 52.431915,
+   "text": "52.4",
+   "source": "stage01_format_survival.json pooled_all_outputs.p2tr.unspent_at_cut_n"
+  },
+  "TrUtxoShare": {
+   "value": 0.32300097344613143,
+   "text": "32.3",
+   "source": "stage01_format_survival.json p2tr n / total unspent n"
+  },
+  "TrBtc": {
+   "value": 21793977297559,
+   "text": "217{,}940",
+   "source": "stage01_format_survival.json pooled_all_outputs.p2tr.unspent_at_cut_sats"
+  },
+  "TrSupplyShare": {
+   "value": 0.010832,
+   "text": "1.08",
+   "source": "stage01_format_survival.json pooled_all_outputs.p2tr.unspent_share_of_supply"
+  },
+  "NfBareOutputs": {
+   "value": 45,
+   "text": "45",
+   "source": "stage05_nofork_pq.json headline_totals.bare_pq_outputs"
+  },
+  "NfSegwitSpends": {
+   "value": 5524,
+   "text": "5{,}524",
+   "source": "stage05_nofork_pq.json headline_totals.p2wsh_pqsb_spends"
+  },
+  "NfAllCount": {
+   "value": 5569,
+   "text": "5{,}569",
+   "source": "stage05_nofork_pq.json headline_totals.combined_outputs_and_spends"
+  },
+  "NfTotalBtc": {
+   "value": 0.20981934,
+   "text": "0.2098",
+   "source": "stage05_nofork_pq.json headline_totals.combined_btc"
+  },
+  "NfFirstSegwitHeight": {
+   "value": 978237,
+   "text": "978{,}237",
+   "source": "stage05_nofork_pq.json p2wsh_pqsb_by_family min_height"
+  },
+  "NfDecSixSpends": {
+   "value": 373,
+   "text": "373",
+   "source": "stage05_nofork_pq.json p2wsh_pqsb_daily.2026-12-06"
+  },
+  "NfSegwitVbytes": {
+   "value": 6239504,
+   "text": "6{,}239{,}504",
+   "source": "stage05_nofork_pq.json headline_totals.p2wsh_pqsb_total_vbytes"
+  },
+  "NfBlockEquiv": {
+   "value": 6.2395,
+   "text": "6.24",
+   "source": "stage05_nofork_pq.json headline_totals.p2wsh_pqsb_full_block_equivalents"
+  },
+  "NfSegwitBtc": {
+   "value": 0.18532226,
+   "text": "0.1853",
+   "source": "stage05_nofork_pq.json headline_totals.p2wsh_pqsb_btc"
+  },
+  "NfSegwitMedianSats": {
+   "value": 1500,
+   "text": "1{,}500",
+   "source": "stage05_nofork_pq.json headline_totals.p2wsh_pqsb_median_sats"
+  },
+  "NfOpLimit": {
+   "value": 201,
+   "text": "201",
+   "source": "consensus MAX_OPS_PER_SCRIPT; stage05 pct_p2wsh_at_201_op_consensus_cap = 100"
+  },
+  "NfReusedLocks": {
+   "value": 9,
+   "text": "9",
+   "source": "stage05_nofork_pq.json lock_reuse_pqsb_segwit.locks_paid_more_than_once"
+  },
+  "NfReusePayments": {
+   "value": 122,
+   "text": "122",
+   "source": "stage05_nofork_pq.json lock_reuse outputs - spent"
+  },
+  "NfReuseSats": {
+   "value": 398349,
+   "text": "398{,}349",
+   "source": "stage05_nofork_pq.json lock_reuse_pqsb_segwit.sats_unspent_at_end"
+  },
+  "NfReuseAfterSpend": {
+   "value": 113,
+   "text": "113",
+   "source": "stage05_nofork_pq.json lock_reuse_pqsb_segwit.outputs_paid_after_lock_spend"
+  },
+  "NfDistinctLocks": {
+   "value": 5517,
+   "text": "5{,}517",
+   "source": "stage05_nofork_pq.json lock_reuse_pqsb_segwit.distinct_locks_spent"
+  },
+  "NfDoubleSpentLocks": {
+   "value": 6,
+   "text": "six",
+   "source": "stage05_nofork_pq.json lock_reuse_pqsb_segwit.distinct_locks_spent_more_than_once"
+  },
+  "NfRepeatSpends": {
+   "value": 7,
+   "text": "seven",
+   "source": "stage05_nofork_pq.json lock_reuse_pqsb_segwit.repeat_spends_of_spent_locks"
+  },
+  "NfMaxSpendsLock": {
+   "value": 3,
+   "text": "three",
+   "source": "stage05_nofork_pq.json lock_reuse_pqsb_segwit.max_spends_of_one_lock"
+  },
+  "NfDecEightSpends": {
+   "value": 2273,
+   "text": "2{,}273",
+   "source": "stage05_nofork_pq.json p2wsh_pqsb_daily.2026-12-08"
+  },
+  "NfDecNineSpends": {
+   "value": 1812,
+   "text": "1{,}812",
+   "source": "stage05_nofork_pq.json p2wsh_pqsb_daily.2026-12-09"
+  },
+  "NfDecEightNineSpends": {
+   "value": 4085,
+   "text": "4{,}085",
+   "source": "stage05_nofork_pq.json p2wsh_pqsb_daily 8+9 Dec combined"
+  },
+  "NfDistinctWshLengths": {
+   "value": 10,
+   "text": "ten",
+   "source": "stage05_nofork_pq.json number of verified P2WSH PQSB witness-script lengths"
+  },
+  "NfDestNonOpret": {
+   "value": 8570,
+   "text": "8{,}570",
+   "source": "stage05_nofork_pq.json p2wsh_pqsb_destinations (non-OP_RETURN outputs)"
+  },
+  "NfDestTr": {
+   "value": 6555,
+   "text": "6{,}555",
+   "source": "stage05_nofork_pq.json p2wsh_pqsb_destinations.p2tr.n_outputs"
+  },
+  "NfBareUnspent": {
+   "value": 4,
+   "text": "four",
+   "source": "stage05_nofork_pq.json headline_totals.bare_pq_unspent"
+  },
+  "NfDestTrValShare": {
+   "value": 0.7586517707393173,
+   "text": "75.9",
+   "source": "stage05_nofork_pq.json p2tr sats / non-OP_RETURN sats"
+  },
+  "NfDestWpkhValShare": {
+   "value": 0.2157406762598549,
+   "text": "21.6",
+   "source": "stage05_nofork_pq.json p2wpkh sats / non-OP_RETURN sats"
+  },
+  "NfDestTrShare": {
+   "value": 0.76487747957993,
+   "text": "76.5",
+   "source": "stage05_nofork_pq.json p2tr / non-OP_RETURN outputs"
+  },
+  "IdentityMonths": {
+   "value": 215,
+   "text": "215",
+   "source": "stage03_exposure_series.json identity.months_checked"
+  },
+  "ExpBtc": {
+   "value": 723576562349325,
+   "text": "7{,}235{,}766",
+   "source": "stage03_exposure_series.json exposed_at_rest_sats.S[2026-11]"
+  },
+  "ExpMBtc": {
+   "value": 723576562349325,
+   "text": "7.24",
+   "source": "stage03_exposure_series.json exposed_at_rest_sats.S[2026-11]"
+  },
+  "ExpShare": {
+   "value": 0.3596426558416478,
+   "text": "35.96",
+   "source": "stage03_exposure_series.json S / supply at 2026-11"
+  },
+  "UndetBtc": {
+   "value": 261815258563,
+   "text": "2{,}618",
+   "source": "stage03_exposure_series.json levels_sats.UNDETERMINED[2026-11]"
+  },
+  "CeilShare": {
+   "value": 0.3597727871087852,
+   "text": "35.98",
+   "source": "stage03_exposure_series.json (S + UNDETERMINED) / supply"
+  },
+  "OnSpendShare": {
+   "value": 0.6402272128912148,
+   "text": "64.0",
+   "source": "stage03_exposure_series.json EXPOSED_ON_SPEND / supply"
+  },
+  "ExpPkBtc": {
+   "value": 171446879160540,
+   "text": "1{,}714{,}469",
+   "source": "stage03_exposure_series.json by_type_sats.p2pk.exposed[2026-11]"
+  },
+  "ExpPkMBtc": {
+   "value": 171446879160540,
+   "text": "1.71",
+   "source": "stage03_exposure_series.json by_type_sats.p2pk.exposed[2026-11]"
+  },
+  "ExpPkOfExp": {
+   "value": 0.23694366025881536,
+   "text": "23.7",
+   "source": "stage03_exposure_series.json p2pk exposed / S"
+  },
+  "ExpPkOfType": {
+   "value": 1.0,
+   "text": "100.0",
+   "source": "stage03_exposure_series.json p2pk exposed / p2pk unspent"
+  },
+  "ExpTrBtc": {
+   "value": 21793977297559,
+   "text": "217{,}940",
+   "source": "stage03_exposure_series.json by_type_sats.p2tr.exposed[2026-11]"
+  },
+  "ExpTrMBtc": {
+   "value": 21793977297559,
+   "text": "0.22",
+   "source": "stage03_exposure_series.json by_type_sats.p2tr.exposed[2026-11]"
+  },
+  "ExpTrOfExp": {
+   "value": 0.03011979440958924,
+   "text": "3.0",
+   "source": "stage03_exposure_series.json p2tr exposed / S"
+  },
+  "ExpTrOfType": {
+   "value": 1.0,
+   "text": "100.0",
+   "source": "stage03_exposure_series.json p2tr exposed / p2tr unspent"
+  },
+  "ExpPkhBtc": {
+   "value": 116002340951316,
+   "text": "1{,}160{,}023",
+   "source": "stage03_exposure_series.json by_type_sats.p2pkh.exposed[2026-11]"
+  },
+  "ExpPkhMBtc": {
+   "value": 116002340951316,
+   "text": "1.16",
+   "source": "stage03_exposure_series.json by_type_sats.p2pkh.exposed[2026-11]"
+  },
+  "ExpPkhOfExp": {
+   "value": 0.16031799119456958,
+   "text": "16.0",
+   "source": "stage03_exposure_series.json p2pkh exposed / S"
+  },
+  "ExpPkhOfType": {
+   "value": 0.25813831188107134,
+   "text": "25.8",
+   "source": "stage03_exposure_series.json p2pkh exposed / p2pkh unspent"
+  },
+  "ExpWpkhBtc": {
+   "value": 220023209122688,
+   "text": "2{,}200{,}232",
+   "source": "stage03_exposure_series.json by_type_sats.p2wpkh.exposed[2026-11]"
+  },
+  "ExpWpkhMBtc": {
+   "value": 220023209122688,
+   "text": "2.20",
+   "source": "stage03_exposure_series.json by_type_sats.p2wpkh.exposed[2026-11]"
+  },
+  "ExpWpkhOfExp": {
+   "value": 0.3040773023497494,
+   "text": "30.4",
+   "source": "stage03_exposure_series.json p2wpkh exposed / S"
+  },
+  "ExpWpkhOfType": {
+   "value": 0.2650080387765419,
+   "text": "26.5",
+   "source": "stage03_exposure_series.json p2wpkh exposed / p2wpkh unspent"
+  },
+  "ExpShBtc": {
+   "value": 114564525156597,
+   "text": "1{,}145{,}645",
+   "source": "stage03_exposure_series.json by_type_sats.p2sh.exposed[2026-11]"
+  },
+  "ExpShMBtc": {
+   "value": 114564525156597,
+   "text": "1.15",
+   "source": "stage03_exposure_series.json by_type_sats.p2sh.exposed[2026-11]"
+  },
+  "ExpShOfExp": {
+   "value": 0.15833089560643904,
+   "text": "15.8",
+   "source": "stage03_exposure_series.json p2sh exposed / S"
+  },
+  "ExpShOfType": {
+   "value": 0.31461548446530013,
+   "text": "31.5",
+   "source": "stage03_exposure_series.json p2sh exposed / p2sh unspent"
+  },
+  "ExpWshBtc": {
+   "value": 79738875282033,
+   "text": "797{,}389",
+   "source": "stage03_exposure_series.json by_type_sats.p2wsh.exposed[2026-11]"
+  },
+  "ExpWshMBtc": {
+   "value": 79738875282033,
+   "text": "0.80",
+   "source": "stage03_exposure_series.json by_type_sats.p2wsh.exposed[2026-11]"
+  },
+  "ExpWshOfExp": {
+   "value": 0.11020102008712801,
+   "text": "11.0",
+   "source": "stage03_exposure_series.json p2wsh exposed / S"
+  },
+  "ExpWshOfType": {
+   "value": 0.45656512839111685,
+   "text": "45.7",
+   "source": "stage03_exposure_series.json p2wsh exposed / p2wsh unspent"
+  },
+  "ExpMsBtc": {
+   "value": 6755378592,
+   "text": "68",
+   "source": "stage03_exposure_series.json by_type_sats.multisig.exposed[2026-11]"
+  },
+  "ExpMsMBtc": {
+   "value": 6755378592,
+   "text": "0.00",
+   "source": "stage03_exposure_series.json by_type_sats.multisig.exposed[2026-11]"
+  },
+  "ExpMsOfExp": {
+   "value": 9.336093709374004e-06,
+   "text": "0.0",
+   "source": "stage03_exposure_series.json multisig exposed / S"
+  },
+  "ExpMsOfType": {
+   "value": 1.0,
+   "text": "100.0",
+   "source": "stage03_exposure_series.json multisig exposed / multisig unspent"
+  },
+  "ExpHashMBtc": {
+   "value": 530328950512634,
+   "text": "5.30",
+   "source": "stage03_exposure_series.json sum of hash-type exposed at 2026-11"
+  },
+  "ExpHashOfExp": {
+   "value": 0.732927209237886,
+   "text": "73.3",
+   "source": "stage03_exposure_series.json hash-type exposed / S"
+  },
+  "ExpShareDecTen": {
+   "value": 0.6765955523829394,
+   "text": "67.7",
+   "source": "stage03_exposure_series.json S / supply at 2010-12"
+  },
+  "ExpMBtcDecTen": {
+   "value": 339674648140569,
+   "text": "3.40",
+   "source": "stage03_exposure_series.json S at 2010-12"
+  },
+  "ExpShareDecTwelve": {
+   "value": 0.43083650362722087,
+   "text": "43.1",
+   "source": "stage03_exposure_series.json S / supply at 2012-12"
+  },
+  "ExpMBtcDecTwelve": {
+   "value": 457286199156509,
+   "text": "4.57",
+   "source": "stage03_exposure_series.json S at 2012-12"
+  },
+  "ExpShareDecSixteen": {
+   "value": 0.3498953539903425,
+   "text": "35.0",
+   "source": "stage03_exposure_series.json S / supply at 2016-12"
+  },
+  "ExpMBtcDecSixteen": {
+   "value": 562465479958403,
+   "text": "5.62",
+   "source": "stage03_exposure_series.json S at 2016-12"
+  },
+  "ExpShareDecTwenty": {
+   "value": 0.29086425207384464,
+   "text": "29.1",
+   "source": "stage03_exposure_series.json S / supply at 2020-12"
+  },
+  "ExpMBtcDecTwenty": {
+   "value": 540622555618200,
+   "text": "5.41",
+   "source": "stage03_exposure_series.json S at 2020-12"
+  },
+  "ExpShareDecTwentyThree": {
+   "value": 0.3032246985494615,
+   "text": "30.3",
+   "source": "stage03_exposure_series.json S / supply at 2023-12"
+  },
+  "ExpMBtcDecTwentyThree": {
+   "value": 593894166073755,
+   "text": "5.94",
+   "source": "stage03_exposure_series.json S at 2023-12"
+  },
+  "ExpShareDecNine": {
+   "value": 0.9308484902582412,
+   "text": "93.1",
+   "source": "stage03_exposure_series.json S / supply at 2009-12"
+  },
+  "ExpChgMBtc": {
+   "value": 129682396275570,
+   "text": "1.30",
+   "source": "stage03_exposure_series.json S[2026-11] - S[2023-12]"
+  },
+  "SupplyChgMBtc": {
+   "value": 53337685107769,
+   "text": "0.53",
+   "source": "stage03_exposure_series.json supply[2026-11] - supply[2023-12]"
+  },
+  "ExpChgPkMBtc": {
+   "value": -1790382636385,
+   "text": "$-$0.02",
+   "source": "stage03_exposure_series.json p2pk exposed 2026-11 minus 2023-12"
+  },
+  "UnspChgPkMBtc": {
+   "value": -1790382636385,
+   "text": "$-$0.02",
+   "source": "stage03_exposure_series.json p2pk unspent 2026-11 minus 2023-12"
+  },
+  "ExpDropPkMBtc": {
+   "value": 1790382636385,
+   "text": "0.02",
+   "source": "stage03_exposure_series.json p2pk exp 2023-12 minus 2026-11"
+  },
+  "UnspDropPkMBtc": {
+   "value": 1790382636385,
+   "text": "0.02",
+   "source": "stage03_exposure_series.json p2pk unsp 2023-12 minus 2026-11"
+  },
+  "ExpChgTrMBtc": {
+   "value": 17017916848247,
+   "text": "0.17",
+   "source": "stage03_exposure_series.json p2tr exposed 2026-11 minus 2023-12"
+  },
+  "UnspChgTrMBtc": {
+   "value": 17017916848247,
+   "text": "0.17",
+   "source": "stage03_exposure_series.json p2tr unspent 2026-11 minus 2023-12"
+  },
+  "ExpChgPkhMBtc": {
+   "value": -29838898225648,
+   "text": "$-$0.30",
+   "source": "stage03_exposure_series.json p2pkh exposed 2026-11 minus 2023-12"
+  },
+  "UnspChgPkhMBtc": {
+   "value": -359889391623898,
+   "text": "$-$3.60",
+   "source": "stage03_exposure_series.json p2pkh unspent 2026-11 minus 2023-12"
+  },
+  "ExpDropPkhMBtc": {
+   "value": 29838898225648,
+   "text": "0.30",
+   "source": "stage03_exposure_series.json p2pkh exp 2023-12 minus 2026-11"
+  },
+  "UnspDropPkhMBtc": {
+   "value": 359889391623898,
+   "text": "3.60",
+   "source": "stage03_exposure_series.json p2pkh unsp 2023-12 minus 2026-11"
+  },
+  "ExpChgWpkhMBtc": {
+   "value": 137686428292036,
+   "text": "1.38",
+   "source": "stage03_exposure_series.json p2wpkh exposed 2026-11 minus 2023-12"
+  },
+  "UnspChgWpkhMBtc": {
+   "value": 388015026009924,
+   "text": "3.88",
+   "source": "stage03_exposure_series.json p2wpkh unspent 2026-11 minus 2023-12"
+  },
+  "ExpChgShMBtc": {
+   "value": -22580401986952,
+   "text": "$-$0.23",
+   "source": "stage03_exposure_series.json p2sh exposed 2026-11 minus 2023-12"
+  },
+  "UnspChgShMBtc": {
+   "value": -68208899630492,
+   "text": "$-$0.68",
+   "source": "stage03_exposure_series.json p2sh unspent 2026-11 minus 2023-12"
+  },
+  "ExpDropShMBtc": {
+   "value": 22580401986952,
+   "text": "0.23",
+   "source": "stage03_exposure_series.json p2sh exp 2023-12 minus 2026-11"
+  },
+  "UnspDropShMBtc": {
+   "value": 68208899630492,
+   "text": "0.68",
+   "source": "stage03_exposure_series.json p2sh unsp 2023-12 minus 2026-11"
+  },
+  "ExpChgWshMBtc": {
+   "value": 29186889157747,
+   "text": "0.29",
+   "source": "stage03_exposure_series.json p2wsh exposed 2026-11 minus 2023-12"
+  },
+  "UnspChgWshMBtc": {
+   "value": 78192517035315,
+   "text": "0.78",
+   "source": "stage03_exposure_series.json p2wsh unspent 2026-11 minus 2023-12"
+  },
+  "ExpChgMsMBtc": {
+   "value": 844826525,
+   "text": "0.00",
+   "source": "stage03_exposure_series.json multisig exposed 2026-11 minus 2023-12"
+  },
+  "UnspChgMsMBtc": {
+   "value": 844826525,
+   "text": "0.00",
+   "source": "stage03_exposure_series.json multisig unspent 2026-11 minus 2023-12"
+  },
+  "ExpShareMin": {
+   "value": 0.28994835663596913,
+   "text": "29.0",
+   "source": "stage03_exposure_series.json min S/supply from 2011-01"
+  },
+  "ExpShareMinMonth": {
+   "value": "2021-01",
+   "text": "January 2021",
+   "source": "stage03_exposure_series.json month of min S/supply from 2011-01"
+  },
+  "ExpShareMaxSinceThirteen": {
+   "value": 0.4383164383954459,
+   "text": "43.8",
+   "source": "stage03_exposure_series.json max S/supply from 2013-01"
+  },
+  "ExpShareMaxSinceThirteenMonth": {
+   "value": "2013-09",
+   "text": "September 2013",
+   "source": "stage03_exposure_series.json month of that max"
+  },
+  "FlowMonths": {
+   "value": 35,
+   "text": "35",
+   "source": "stage03_exposure_series.json months 2024-01..2026-11"
+  },
+  "FlowCBtc": {
+   "value": 58755303541185629,
+   "text": "587{,}553{,}035",
+   "source": "stage03_exposure_series.json sum C 2024-01..2026-11"
+  },
+  "FlowRBtc": {
+   "value": 578828782918191,
+   "text": "5{,}788{,}288",
+   "source": "stage03_exposure_series.json sum R 2024-01..2026-11"
+  },
+  "FlowXBtc": {
+   "value": 59204449927828250,
+   "text": "592{,}044{,}499",
+   "source": "stage03_exposure_series.json sum X 2024-01..2026-11"
+  },
+  "FlowNetBtc": {
+   "value": 129682396275570,
+   "text": "1{,}296{,}824",
+   "source": "stage03_exposure_series.json S[2026-11] - S[2023-12]"
+  },
+  "FlowCHashBtc": {
+   "value": 53031230835257779,
+   "text": "530{,}312{,}308",
+   "source": "stage03_exposure_series.json dormant_sats.C_hash_types 2024-01..2026-11"
+  },
+  "FlowCMBtc": {
+   "value": 58755303541185629,
+   "text": "588",
+   "source": "stage03_exposure_series.json sum C 2024-01..2026-11, million BTC"
+  },
+  "FlowXMBtc": {
+   "value": 59204449927828250,
+   "text": "592",
+   "source": "stage03_exposure_series.json sum X 2024-01..2026-11, million BTC"
+  },
+  "FlowRMBtc": {
+   "value": 578828782918191,
+   "text": "5.79",
+   "source": "stage03_exposure_series.json sum R 2024-01..2026-11, million BTC"
+  },
+  "FlowXMinusCMBtc": {
+   "value": 449146386642621,
+   "text": "4.49",
+   "source": "stage03_exposure_series.json sum X - sum C 2024-01..2026-11, million BTC"
+  },
+  "FlowCHashShare": {
+   "value": 0.9025777698192734,
+   "text": "90",
+   "source": "stage03_exposure_series.json C_hash_types / C 2024-01..2026-11"
+  },
+  "FlowXDormMBtc": {
+   "value": 284806247034747,
+   "text": "2.85",
+   "source": "stage03_exposure_series.json X_dormant 2024-01..2026-11, million BTC"
+  },
+  "FlowRDormMBtc": {
+   "value": 57642197856051,
+   "text": "0.58",
+   "source": "stage03_exposure_series.json R_dormant 2024-01..2026-11, million BTC"
+  },
+  "FlowXDormBtc": {
+   "value": 284806247034747,
+   "text": "2{,}848{,}062",
+   "source": "stage03_exposure_series.json dormant_sats.X_dormant 2024-01..2026-11"
+  },
+  "FlowRDormBtc": {
+   "value": 57642197856051,
+   "text": "576{,}422",
+   "source": "stage03_exposure_series.json dormant_sats.R_dormant 2024-01..2026-11"
+  },
+  "FlowXDormShare": {
+   "value": 0.004810554736712074,
+   "text": "0.5",
+   "source": "stage03_exposure_series.json X_dormant / X"
+  },
+  "ExpDormMBtc": {
+   "value": 418996791075466,
+   "text": "4.19",
+   "source": "stage03_exposure_series.json dormant_sats.S_dormant[2026-11]"
+  },
+  "ExpDormOfExp": {
+   "value": 0.579063519850695,
+   "text": "57.9",
+   "source": "stage03_exposure_series.json S_dormant / S at 2026-11"
+  },
+  "BandLtOneExpMBtc": {
+   "value": 29856617496571,
+   "text": "0.30",
+   "source": "stage03_exposure_series.json by_band_sats.lt_1btc.exposed[2026-11]"
+  },
+  "BandLtOneOfExp": {
+   "value": 0.04126255471795804,
+   "text": "4.1",
+   "source": "stage03_exposure_series.json lt_1btc exposed / S"
+  },
+  "BandLtOneExpOfBand": {
+   "value": 0.17610175700324843,
+   "text": "17.6",
+   "source": "stage03_exposure_series.json lt_1btc exposed / lt_1btc unspent"
+  },
+  "BandLtOneDormOfExp": {
+   "value": 0.6965401673468014,
+   "text": "69.7",
+   "source": "stage03_exposure_series.json lt_1btc dormant / exposed"
+  },
+  "BandOneHundredExpMBtc": {
+   "value": 277977364409157,
+   "text": "2.78",
+   "source": "stage03_exposure_series.json by_band_sats.1_to_100btc.exposed[2026-11]"
+  },
+  "BandOneHundredOfExp": {
+   "value": 0.38417132183858155,
+   "text": "38.4",
+   "source": "stage03_exposure_series.json 1_to_100btc exposed / S"
+  },
+  "BandOneHundredExpOfBand": {
+   "value": 0.40435657100778266,
+   "text": "40.4",
+   "source": "stage03_exposure_series.json 1_to_100btc exposed / 1_to_100btc unspent"
+  },
+  "BandOneHundredDormOfExp": {
+   "value": 0.8204814478645437,
+   "text": "82.0",
+   "source": "stage03_exposure_series.json 1_to_100btc dormant / exposed"
+  },
+  "BandGeHundredExpMBtc": {
+   "value": 415742580443597,
+   "text": "4.16",
+   "source": "stage03_exposure_series.json by_band_sats.ge_100btc.exposed[2026-11]"
+  },
+  "BandGeHundredOfExp": {
+   "value": 0.5745661234434604,
+   "text": "57.5",
+   "source": "stage03_exposure_series.json ge_100btc exposed / S"
+  },
+  "BandGeHundredExpOfBand": {
+   "value": 0.35997082400031877,
+   "text": "36.0",
+   "source": "stage03_exposure_series.json ge_100btc exposed / ge_100btc unspent"
+  },
+  "BandGeHundredDormOfExp": {
+   "value": 0.4092079938563824,
+   "text": "40.9",
+   "source": "stage03_exposure_series.json ge_100btc dormant / exposed"
+  },
+  "MsNistPkRatio": {
+   "value": 5.9e-05,
+   "text": "0.00",
+   "source": "stage04_milestones.json primary.nist_fips.p2pk.main.ppml_fee.ratio"
+  },
+  "MsNistPkP": {
+   "value": 0.205571,
+   "text": "0.21",
+   "source": "stage04_milestones.json primary.nist_fips.p2pk.main.ppml_fee.p"
+  },
+  "MsNistPkHolm": {
+   "value": 1.0,
+   "text": "1.0",
+   "source": "stage04_milestones.json primary.nist_fips.p2pk.main.holm_p"
+  },
+  "MsNistTrRatio": {
+   "value": 1.388141,
+   "text": "1.39",
+   "source": "stage04_milestones.json primary.nist_fips.p2tr.main.ppml_fee.ratio"
+  },
+  "MsNistTrP": {
+   "value": 0.716386,
+   "text": "0.72",
+   "source": "stage04_milestones.json primary.nist_fips.p2tr.main.ppml_fee.p"
+  },
+  "MsNistTrHolm": {
+   "value": 1.0,
+   "text": "1.0",
+   "source": "stage04_milestones.json primary.nist_fips.p2tr.main.holm_p"
+  },
+  "MsNistTrMde": {
+   "value": 11.542875,
+   "text": "1{,}154",
+   "source": "stage04_milestones.json primary.nist_fips.p2tr.main.mde_ratio_increase_80pct_power"
+  },
+  "MsNistRhRatio": {
+   "value": 2.807048,
+   "text": "2.81",
+   "source": "stage04_milestones.json primary.nist_fips.reused_hash.main.ppml_fee.ratio"
+  },
+  "MsNistRhP": {
+   "value": 0.118214,
+   "text": "0.12",
+   "source": "stage04_milestones.json primary.nist_fips.reused_hash.main.ppml_fee.p"
+  },
+  "MsNistRhHolm": {
+   "value": 1.0,
+   "text": "1.0",
+   "source": "stage04_milestones.json primary.nist_fips.reused_hash.main.holm_p"
+  },
+  "MsNistRhMde": {
+   "value": 5.365221,
+   "text": "537",
+   "source": "stage04_milestones.json primary.nist_fips.reused_hash.main.mde_ratio_increase_80pct_power"
+  },
+  "MsChaincodePkP": {
+   "value": NaN,
+   "text": "n/a",
+   "source": "stage04_milestones.json primary.chaincode_pq.p2pk.main.ppml_fee.p"
+  },
+  "MsChaincodePkHolm": {
+   "value": null,
+   "text": "n/a",
+   "source": "stage04_milestones.json primary.chaincode_pq.p2pk.main.holm_p"
+  },
+  "MsChaincodeTrRatio": {
+   "value": 0.619699,
+   "text": "0.62",
+   "source": "stage04_milestones.json primary.chaincode_pq.p2tr.main.ppml_fee.ratio"
+  },
+  "MsChaincodeTrP": {
+   "value": 0.298114,
+   "text": "0.30",
+   "source": "stage04_milestones.json primary.chaincode_pq.p2tr.main.ppml_fee.p"
+  },
+  "MsChaincodeTrHolm": {
+   "value": 1.0,
+   "text": "1.0",
+   "source": "stage04_milestones.json primary.chaincode_pq.p2tr.main.holm_p"
+  },
+  "MsChaincodeTrMde": {
+   "value": 2.627175,
+   "text": "263",
+   "source": "stage04_milestones.json primary.chaincode_pq.p2tr.main.mde_ratio_increase_80pct_power"
+  },
+  "MsChaincodeRhRatio": {
+   "value": 1.128208,
+   "text": "1.13",
+   "source": "stage04_milestones.json primary.chaincode_pq.reused_hash.main.ppml_fee.ratio"
+  },
+  "MsChaincodeRhP": {
+   "value": 0.710603,
+   "text": "0.71",
+   "source": "stage04_milestones.json primary.chaincode_pq.reused_hash.main.ppml_fee.p"
+  },
+  "MsChaincodeRhHolm": {
+   "value": 1.0,
+   "text": "1.0",
+   "source": "stage04_milestones.json primary.chaincode_pq.reused_hash.main.holm_p"
+  },
+  "MsChaincodeRhMde": {
+   "value": 1.486356,
+   "text": "149",
+   "source": "stage04_milestones.json primary.chaincode_pq.reused_hash.main.mde_ratio_increase_80pct_power"
+  },
+  "MsBabbushPkRatio": {
+   "value": 5639.812182,
+   "text": "5{,}639.81",
+   "source": "stage04_milestones.json primary.babbush_2026.p2pk.main.ppml_fee.ratio"
+  },
+  "MsBabbushPkP": {
+   "value": 0.433343,
+   "text": "0.43",
+   "source": "stage04_milestones.json primary.babbush_2026.p2pk.main.ppml_fee.p"
+  },
+  "MsBabbushPkHolm": {
+   "value": 1.0,
+   "text": "1.0",
+   "source": "stage04_milestones.json primary.babbush_2026.p2pk.main.holm_p"
+  },
+  "MsBabbushTrRatio": {
+   "value": 1.600905,
+   "text": "1.60",
+   "source": "stage04_milestones.json primary.babbush_2026.p2tr.main.ppml_fee.ratio"
+  },
+  "MsBabbushTrP": {
+   "value": 0.15618,
+   "text": "0.16",
+   "source": "stage04_milestones.json primary.babbush_2026.p2tr.main.ppml_fee.p"
+  },
+  "MsBabbushTrHolm": {
+   "value": 1.0,
+   "text": "1.0",
+   "source": "stage04_milestones.json primary.babbush_2026.p2tr.main.holm_p"
+  },
+  "MsBabbushTrMde": {
+   "value": 1.533731,
+   "text": "153",
+   "source": "stage04_milestones.json primary.babbush_2026.p2tr.main.mde_ratio_increase_80pct_power"
+  },
+  "MsBabbushRhRatio": {
+   "value": 1.47407,
+   "text": "1.47",
+   "source": "stage04_milestones.json primary.babbush_2026.reused_hash.main.ppml_fee.ratio"
+  },
+  "MsBabbushRhP": {
+   "value": 0.175646,
+   "text": "0.18",
+   "source": "stage04_milestones.json primary.babbush_2026.reused_hash.main.ppml_fee.p"
+  },
+  "MsBabbushRhHolm": {
+   "value": 1.0,
+   "text": "1.0",
+   "source": "stage04_milestones.json primary.babbush_2026.reused_hash.main.holm_p"
+  },
+  "MsBabbushRhMde": {
+   "value": 1.231572,
+   "text": "123",
+   "source": "stage04_milestones.json primary.babbush_2026.reused_hash.main.mde_ratio_increase_80pct_power"
+  },
+  "MsBipPkRatio": {
+   "value": 0.0,
+   "text": "0.00",
+   "source": "stage04_milestones.json primary.bip_361_merge.p2pk.main.ppml_fee.ratio"
+  },
+  "MsBipPkP": {
+   "value": 0.269845,
+   "text": "0.27",
+   "source": "stage04_milestones.json primary.bip_361_merge.p2pk.main.ppml_fee.p"
+  },
+  "MsBipPkHolm": {
+   "value": 1.0,
+   "text": "1.0",
+   "source": "stage04_milestones.json primary.bip_361_merge.p2pk.main.holm_p"
+  },
+  "MsBipTrRatio": {
+   "value": 4.846664,
+   "text": "4.85",
+   "source": "stage04_milestones.json primary.bip_361_merge.p2tr.main.ppml_fee.ratio"
+  },
+  "MsBipTrP": {
+   "value": 0.064449,
+   "text": "0.064",
+   "source": "stage04_milestones.json primary.bip_361_merge.p2tr.main.ppml_fee.p"
+  },
+  "MsBipTrHolm": {
+   "value": 0.773388,
+   "text": "0.77",
+   "source": "stage04_milestones.json primary.bip_361_merge.p2tr.main.holm_p"
+  },
+  "MsBipTrMde": {
+   "value": 9.927981,
+   "text": "993",
+   "source": "stage04_milestones.json primary.bip_361_merge.p2tr.main.mde_ratio_increase_80pct_power"
+  },
+  "MsBipRhRatio": {
+   "value": 1.282925,
+   "text": "1.28",
+   "source": "stage04_milestones.json primary.bip_361_merge.reused_hash.main.ppml_fee.ratio"
+  },
+  "MsBipRhP": {
+   "value": 0.524454,
+   "text": "0.52",
+   "source": "stage04_milestones.json primary.bip_361_merge.reused_hash.main.ppml_fee.p"
+  },
+  "MsBipRhHolm": {
+   "value": 1.0,
+   "text": "1.0",
+   "source": "stage04_milestones.json primary.bip_361_merge.reused_hash.main.holm_p"
+  },
+  "MsBipRhMde": {
+   "value": 1.994041,
+   "text": "199",
+   "source": "stage04_milestones.json primary.bip_361_merge.reused_hash.main.mde_ratio_increase_80pct_power"
+  },
+  "MsHolmRejections": {
+   "value": 0,
+   "text": "zero",
+   "source": "stage04_milestones.json count of primary holm_reject_5pct"
+  },
+  "MsTests": {
+   "value": 12,
+   "text": "12",
+   "source": "stage04_milestones.json settings.holm_family"
+  },
+  "MsMdeMin": {
+   "value": 1.231572,
+   "text": "123",
+   "source": "stage04_milestones.json min MDE over the 12 primary tests"
+  },
+  "MsMdeMax": {
+   "value": 11.542875,
+   "text": "1{,}154",
+   "source": "stage04_milestones.json max MDE over the 12 primary tests"
+  },
+  "NPlaceboDates": {
+   "value": 7,
+   "text": "7",
+   "source": "stage04_milestones.json placebo.dates"
+  },
+  "MsSparseCells": {
+   "value": 4,
+   "text": "four",
+   "source": "stage04_milestones.json primary cells with estimable = false"
+  },
+  "MsSparseMinDays": {
+   "value": 5,
+   "text": "5",
+   "source": "stage04_milestones.json settings.sparse_min_days"
+  },
+  "MsPkMaxDays": {
+   "value": 2,
+   "text": "2",
+   "source": "stage04_milestones.json max treated_nonzero_days over the P2PK primary windows"
+  },
+  "MsJointTrRatio": {
+   "value": 7.778338,
+   "text": "7.78",
+   "source": "stage04_milestones.json joint_babbush_bip361.p2tr.ppml_fee.ratio"
+  },
+  "MsJointTrLo": {
+   "value": 1.304892,
+   "text": "1.30",
+   "source": "stage04_milestones.json joint_babbush_bip361.p2tr.ppml_fee.ci_lo"
+  },
+  "MsJointTrHi": {
+   "value": 18.121051,
+   "text": "18.12",
+   "source": "stage04_milestones.json joint_babbush_bip361.p2tr.ppml_fee.ci_hi"
+  },
+  "MsJointTrP": {
+   "value": 0.004204,
+   "text": "0.0042",
+   "source": "stage04_milestones.json joint_babbush_bip361.p2tr.ppml_fee.p"
+  },
+  "MsJointTrHacRatio": {
+   "value": 2.571243,
+   "text": "2.57",
+   "source": "stage04_milestones.json joint_babbush_bip361.p2tr.hac_logratio.ratio"
+  },
+  "MsJointTrHacP": {
+   "value": 0.056341,
+   "text": "0.056",
+   "source": "stage04_milestones.json joint_babbush_bip361.p2tr.hac_logratio.p"
+  },
+  "MsJointTrPreBtc": {
+   "value": 2.97047595,
+   "text": "3.0",
+   "source": "stage04_milestones.json joint_babbush_bip361.p2tr.treated_pre_mean (BTC/day)"
+  },
+  "MsJointTrPostBtc": {
+   "value": 18.30685552,
+   "text": "18.3",
+   "source": "stage04_milestones.json joint_babbush_bip361.p2tr.treated_post_mean (BTC/day)"
+  },
+  "MsJointRhRatio": {
+   "value": 1.687491,
+   "text": "1.69",
+   "source": "stage04_milestones.json joint_babbush_bip361.reused_hash.ppml_fee.ratio"
+  },
+  "MsJointRhLo": {
+   "value": 0.979543,
+   "text": "0.98",
+   "source": "stage04_milestones.json joint_babbush_bip361.reused_hash.ppml_fee.ci_lo"
+  },
+  "MsJointRhHi": {
+   "value": 3.507588,
+   "text": "3.51",
+   "source": "stage04_milestones.json joint_babbush_bip361.reused_hash.ppml_fee.ci_hi"
+  },
+  "MsJointRhP": {
+   "value": 0.100457,
+   "text": "0.10",
+   "source": "stage04_milestones.json joint_babbush_bip361.reused_hash.ppml_fee.p"
+  },
+  "MsJointRhHacRatio": {
+   "value": 1.162637,
+   "text": "1.16",
+   "source": "stage04_milestones.json joint_babbush_bip361.reused_hash.hac_logratio.ratio"
+  },
+  "MsJointRhHacP": {
+   "value": 0.464778,
+   "text": "0.46",
+   "source": "stage04_milestones.json joint_babbush_bip361.reused_hash.hac_logratio.p"
+  },
+  "MsJointRhPreBtc": {
+   "value": 271.00924568,
+   "text": "271.0",
+   "source": "stage04_milestones.json joint_babbush_bip361.reused_hash.treated_pre_mean (BTC/day)"
+  },
+  "MsJointRhPostBtc": {
+   "value": 356.89182322,
+   "text": "356.9",
+   "source": "stage04_milestones.json joint_babbush_bip361.reused_hash.treated_post_mean (BTC/day)"
+  },
+  "XpBipThreeSixtyTrRatio": {
+   "value": 1.053199,
+   "text": "1.05",
+   "source": "stage04_milestones.json exploratory.bip_360_num.p2tr.ppml_fee.ratio"
+  },
+  "XpBipThreeSixtyTrP": {
+   "value": 0.938877,
+   "text": "0.94",
+   "source": "stage04_milestones.json exploratory.bip_360_num.p2tr.ppml_fee.p"
+  },
+  "XpBipThreeSixtyRhRatio": {
+   "value": 0.724121,
+   "text": "0.72",
+   "source": "stage04_milestones.json exploratory.bip_360_num.reused_hash.ppml_fee.ratio"
+  },
+  "XpBipThreeSixtyRhP": {
+   "value": 0.351748,
+   "text": "0.35",
+   "source": "stage04_milestones.json exploratory.bip_360_num.reused_hash.ppml_fee.p"
+  },
+  "XpSunsetTrRatio": {
+   "value": 1.479046,
+   "text": "1.48",
+   "source": "stage04_milestones.json exploratory.lopp_bdev.p2tr.ppml_fee.ratio"
+  },
+  "XpSunsetTrP": {
+   "value": 0.119523,
+   "text": "0.12",
+   "source": "stage04_milestones.json exploratory.lopp_bdev.p2tr.ppml_fee.p"
+  },
+  "XpSunsetRhRatio": {
+   "value": 2.812389,
+   "text": "2.81",
+   "source": "stage04_milestones.json exploratory.lopp_bdev.reused_hash.ppml_fee.ratio"
+  },
+  "XpSunsetRhP": {
+   "value": 0.036261,
+   "text": "0.036",
+   "source": "stage04_milestones.json exploratory.lopp_bdev.reused_hash.ppml_fee.p"
+  },
+  "MsJointTrMde": {
+   "value": 6.44644,
+   "text": "645",
+   "source": "stage04_milestones.json joint_babbush_bip361.p2tr MDE"
+  },
+  "MsJointTrHolmThirteen": {
+   "value": 0.054652000000000006,
+   "text": "0.055",
+   "source": "stage04_milestones.json: Holm over the 12 primary tests plus the joint P2TR test"
+  },
+  "PbJointTrN": {
+   "value": 7,
+   "text": "seven",
+   "source": "stage04_milestones.json placebo.joint_length.by_class.p2tr.n"
+  },
+  "PbJointTrCount": {
+   "value": 2,
+   "text": "two",
+   "source": "stage04_milestones.json placebo.joint_length.by_class.p2tr.n_abs_beta_ge_joint"
+  },
+  "MsCiHiMax": {
+   "value": 14.94366,
+   "text": "14.94",
+   "source": "stage04_milestones.json max ci_hi over estimable primary cells"
+  },
+  "ScNistTrWkRatio": {
+   "value": 1.962027,
+   "text": "1.96",
+   "source": "stage04_milestones.json nist_fips.p2tr.Wk"
+  },
+  "ScNistTrWkP": {
+   "value": 0.506507,
+   "text": "0.51",
+   "source": "stage04_milestones.json nist_fips.p2tr.Wk p"
+  },
+  "ScNistTrVinRatio": {
+   "value": 1.545262,
+   "text": "1.55",
+   "source": "stage04_milestones.json nist_fips.p2tr.Vin"
+  },
+  "ScNistTrVinP": {
+   "value": 0.476963,
+   "text": "0.48",
+   "source": "stage04_milestones.json nist_fips.p2tr.Vin p"
+  },
+  "ScNistTrNallRatio": {
+   "value": 0.649544,
+   "text": "0.65",
+   "source": "stage04_milestones.json nist_fips.p2tr.Nall"
+  },
+  "ScNistTrNallP": {
+   "value": 0.760194,
+   "text": "0.76",
+   "source": "stage04_milestones.json nist_fips.p2tr.Nall p"
+  },
+  "ScNistTrCutRatio": {
+   "value": 0.431336,
+   "text": "0.43",
+   "source": "stage04_milestones.json nist_fips.p2tr.Cut"
+  },
+  "ScNistTrCutP": {
+   "value": 0.340018,
+   "text": "0.34",
+   "source": "stage04_milestones.json nist_fips.p2tr.Cut p"
+  },
+  "ScNistRhWkRatio": {
+   "value": 4.015808,
+   "text": "4.02",
+   "source": "stage04_milestones.json nist_fips.reused_hash.Wk"
+  },
+  "ScNistRhWkP": {
+   "value": 0.052115,
+   "text": "0.052",
+   "source": "stage04_milestones.json nist_fips.reused_hash.Wk p"
+  },
+  "ScNistRhVinRatio": {
+   "value": 2.6093,
+   "text": "2.61",
+   "source": "stage04_milestones.json nist_fips.reused_hash.Vin"
+  },
+  "ScNistRhVinP": {
+   "value": 0.003149,
+   "text": "0.0031",
+   "source": "stage04_milestones.json nist_fips.reused_hash.Vin p"
+  },
+  "ScNistRhNallRatio": {
+   "value": 0.256673,
+   "text": "0.26",
+   "source": "stage04_milestones.json nist_fips.reused_hash.Nall"
+  },
+  "ScNistRhNallP": {
+   "value": 0.038943,
+   "text": "0.039",
+   "source": "stage04_milestones.json nist_fips.reused_hash.Nall p"
+  },
+  "ScNistRhCutRatio": {
+   "value": 1.151182,
+   "text": "1.15",
+   "source": "stage04_milestones.json nist_fips.reused_hash.Cut"
+  },
+  "ScNistRhCutP": {
+   "value": 0.857181,
+   "text": "0.86",
+   "source": "stage04_milestones.json nist_fips.reused_hash.Cut p"
+  },
+  "ScChaincodeTrWkRatio": {
+   "value": 0.757511,
+   "text": "0.76",
+   "source": "stage04_milestones.json chaincode_pq.p2tr.Wk"
+  },
+  "ScChaincodeTrWkP": {
+   "value": 0.303057,
+   "text": "0.30",
+   "source": "stage04_milestones.json chaincode_pq.p2tr.Wk p"
+  },
+  "ScChaincodeTrVinRatio": {
+   "value": 1.096862,
+   "text": "1.10",
+   "source": "stage04_milestones.json chaincode_pq.p2tr.Vin"
+  },
+  "ScChaincodeTrVinP": {
+   "value": 0.72133,
+   "text": "0.72",
+   "source": "stage04_milestones.json chaincode_pq.p2tr.Vin p"
+  },
+  "ScChaincodeTrNallRatio": {
+   "value": 0.429816,
+   "text": "0.43",
+   "source": "stage04_milestones.json chaincode_pq.p2tr.Nall"
+  },
+  "ScChaincodeTrNallP": {
+   "value": 0.084078,
+   "text": "0.084",
+   "source": "stage04_milestones.json chaincode_pq.p2tr.Nall p"
+  },
+  "ScChaincodeTrCutRatio": {
+   "value": 0.556049,
+   "text": "0.56",
+   "source": "stage04_milestones.json chaincode_pq.p2tr.Cut"
+  },
+  "ScChaincodeTrCutP": {
+   "value": 0.260492,
+   "text": "0.26",
+   "source": "stage04_milestones.json chaincode_pq.p2tr.Cut p"
+  },
+  "ScChaincodeRhWkRatio": {
+   "value": 0.721877,
+   "text": "0.72",
+   "source": "stage04_milestones.json chaincode_pq.reused_hash.Wk"
+  },
+  "ScChaincodeRhWkP": {
+   "value": 0.258557,
+   "text": "0.26",
+   "source": "stage04_milestones.json chaincode_pq.reused_hash.Wk p"
+  },
+  "ScChaincodeRhVinRatio": {
+   "value": 1.188768,
+   "text": "1.19",
+   "source": "stage04_milestones.json chaincode_pq.reused_hash.Vin"
+  },
+  "ScChaincodeRhVinP": {
+   "value": 0.742391,
+   "text": "0.74",
+   "source": "stage04_milestones.json chaincode_pq.reused_hash.Vin p"
+  },
+  "ScChaincodeRhNallRatio": {
+   "value": 0.206626,
+   "text": "0.21",
+   "source": "stage04_milestones.json chaincode_pq.reused_hash.Nall"
+  },
+  "ScChaincodeRhNallP": {
+   "value": 0.114501,
+   "text": "0.11",
+   "source": "stage04_milestones.json chaincode_pq.reused_hash.Nall p"
+  },
+  "ScChaincodeRhCutRatio": {
+   "value": 0.28274,
+   "text": "0.28",
+   "source": "stage04_milestones.json chaincode_pq.reused_hash.Cut"
+  },
+  "ScChaincodeRhCutP": {
+   "value": 0.075506,
+   "text": "0.076",
+   "source": "stage04_milestones.json chaincode_pq.reused_hash.Cut p"
+  },
+  "ScBabbushTrWkRatio": {
+   "value": 0.566839,
+   "text": "0.57",
+   "source": "stage04_milestones.json babbush_2026.p2tr.Wk"
+  },
+  "ScBabbushTrWkP": {
+   "value": 0.208212,
+   "text": "0.21",
+   "source": "stage04_milestones.json babbush_2026.p2tr.Wk p"
+  },
+  "ScBabbushTrVinRatio": {
+   "value": 4.346546,
+   "text": "4.35",
+   "source": "stage04_milestones.json babbush_2026.p2tr.Vin"
+  },
+  "ScBabbushTrVinP": {
+   "value": 0.206486,
+   "text": "0.21",
+   "source": "stage04_milestones.json babbush_2026.p2tr.Vin p"
+  },
+  "ScBabbushTrNallRatio": {
+   "value": 0.891323,
+   "text": "0.89",
+   "source": "stage04_milestones.json babbush_2026.p2tr.Nall"
+  },
+  "ScBabbushTrNallP": {
+   "value": 0.579457,
+   "text": "0.58",
+   "source": "stage04_milestones.json babbush_2026.p2tr.Nall p"
+  },
+  "ScBabbushTrCutRatio": {
+   "value": 1.520719,
+   "text": "1.52",
+   "source": "stage04_milestones.json babbush_2026.p2tr.Cut"
+  },
+  "ScBabbushTrCutP": {
+   "value": 0.3646,
+   "text": "0.36",
+   "source": "stage04_milestones.json babbush_2026.p2tr.Cut p"
+  },
+  "ScBabbushRhWkRatio": {
+   "value": 1.042906,
+   "text": "1.04",
+   "source": "stage04_milestones.json babbush_2026.reused_hash.Wk"
+  },
+  "ScBabbushRhWkP": {
+   "value": 0.895732,
+   "text": "0.90",
+   "source": "stage04_milestones.json babbush_2026.reused_hash.Wk p"
+  },
+  "ScBabbushRhVinRatio": {
+   "value": 3.289415,
+   "text": "3.29",
+   "source": "stage04_milestones.json babbush_2026.reused_hash.Vin"
+  },
+  "ScBabbushRhVinP": {
+   "value": 0.007682,
+   "text": "0.0077",
+   "source": "stage04_milestones.json babbush_2026.reused_hash.Vin p"
+  },
+  "ScBabbushRhNallRatio": {
+   "value": 1.244222,
+   "text": "1.24",
+   "source": "stage04_milestones.json babbush_2026.reused_hash.Nall"
+  },
+  "ScBabbushRhNallP": {
+   "value": 0.671882,
+   "text": "0.67",
+   "source": "stage04_milestones.json babbush_2026.reused_hash.Nall p"
+  },
+  "ScBabbushRhCutRatio": {
+   "value": 0.596505,
+   "text": "0.60",
+   "source": "stage04_milestones.json babbush_2026.reused_hash.Cut"
+  },
+  "ScBabbushRhCutP": {
+   "value": 0.164786,
+   "text": "0.16",
+   "source": "stage04_milestones.json babbush_2026.reused_hash.Cut p"
+  },
+  "ScBipTrWkRatio": {
+   "value": 1.142112,
+   "text": "1.14",
+   "source": "stage04_milestones.json bip_361_merge.p2tr.Wk"
+  },
+  "ScBipTrWkP": {
+   "value": 0.613569,
+   "text": "0.61",
+   "source": "stage04_milestones.json bip_361_merge.p2tr.Wk p"
+  },
+  "ScBipTrVinRatio": {
+   "value": 15.613557,
+   "text": "15.61",
+   "source": "stage04_milestones.json bip_361_merge.p2tr.Vin"
+  },
+  "ScBipTrVinP": {
+   "value": 0.011654,
+   "text": "0.012",
+   "source": "stage04_milestones.json bip_361_merge.p2tr.Vin p"
+  },
+  "ScBipTrNallRatio": {
+   "value": 1.793328,
+   "text": "1.79",
+   "source": "stage04_milestones.json bip_361_merge.p2tr.Nall"
+  },
+  "ScBipTrNallP": {
+   "value": 0.078717,
+   "text": "0.079",
+   "source": "stage04_milestones.json bip_361_merge.p2tr.Nall p"
+  },
+  "ScBipTrCutRatio": {
+   "value": 5.829199,
+   "text": "5.83",
+   "source": "stage04_milestones.json bip_361_merge.p2tr.Cut"
+  },
+  "ScBipTrCutP": {
+   "value": 0.105989,
+   "text": "0.11",
+   "source": "stage04_milestones.json bip_361_merge.p2tr.Cut p"
+  },
+  "ScBipRhWkRatio": {
+   "value": 0.8977,
+   "text": "0.90",
+   "source": "stage04_milestones.json bip_361_merge.reused_hash.Wk"
+  },
+  "ScBipRhWkP": {
+   "value": 0.615957,
+   "text": "0.62",
+   "source": "stage04_milestones.json bip_361_merge.reused_hash.Wk p"
+  },
+  "ScBipRhVinRatio": {
+   "value": 2.898998,
+   "text": "2.90",
+   "source": "stage04_milestones.json bip_361_merge.reused_hash.Vin"
+  },
+  "ScBipRhVinP": {
+   "value": 0.026865,
+   "text": "0.027",
+   "source": "stage04_milestones.json bip_361_merge.reused_hash.Vin p"
+  },
+  "ScBipRhNallRatio": {
+   "value": 1.346726,
+   "text": "1.35",
+   "source": "stage04_milestones.json bip_361_merge.reused_hash.Nall"
+  },
+  "ScBipRhNallP": {
+   "value": 0.151699,
+   "text": "0.15",
+   "source": "stage04_milestones.json bip_361_merge.reused_hash.Nall p"
+  },
+  "ScBipRhCutRatio": {
+   "value": 0.844738,
+   "text": "0.84",
+   "source": "stage04_milestones.json bip_361_merge.reused_hash.Cut"
+  },
+  "ScBipRhCutP": {
+   "value": 0.769834,
+   "text": "0.77",
+   "source": "stage04_milestones.json bip_361_merge.reused_hash.Cut p"
+  },
+  "ScSigCount": {
+   "value": 5,
+   "text": "five",
+   "source": "stage04_milestones.json: secondary-outcome cells (P2TR, reused; 3 outcomes x 4 milestones) with p < 0.05"
+  },
+  "ScCells": {
+   "value": 24,
+   "text": "24",
+   "source": "stage04_milestones.json: number of secondary-outcome cells reported"
+  },
+  "ScVinSigCount": {
+   "value": 4,
+   "text": "four",
+   "source": "stage04_milestones.json: secondary v_in cells with ratio > 1 and p < 0.05"
+  },
+  "RbCells": {
+   "value": 2,
+   "text": "2",
+   "source": "stage04_milestones.json robustness_on_positive_results"
+  },
+  "RbJointTrFixedRatio": {
+   "value": 7.774036,
+   "text": "7.77",
+   "source": "stage04_milestones.json robustness_on_positive_results.joint_babbush_bip361|p2tr.fixed_cohort.ratio"
+  },
+  "RbJointTrFixedP": {
+   "value": 0.015169,
+   "text": "0.015",
+   "source": "stage04_milestones.json robustness_on_positive_results.joint_babbush_bip361|p2tr.fixed_cohort.p"
+  },
+  "RbJointTrPriceRatio": {
+   "value": 6.709803,
+   "text": "6.71",
+   "source": "stage04_milestones.json robustness_on_positive_results.joint_babbush_bip361|p2tr.btc_usd_return_control.ratio"
+  },
+  "RbJointTrPriceP": {
+   "value": 0.005519,
+   "text": "0.0055",
+   "source": "stage04_milestones.json robustness_on_positive_results.joint_babbush_bip361|p2tr.btc_usd_return_control.p"
+  },
+  "RbJointTrDropOneRatio": {
+   "value": 6.016933,
+   "text": "6.02",
+   "source": "stage04_milestones.json robustness_on_positive_results.joint_babbush_bip361|p2tr.drop_top1_tx.ratio"
+  },
+  "RbJointTrDropOneP": {
+   "value": 0.002836,
+   "text": "0.0028",
+   "source": "stage04_milestones.json robustness_on_positive_results.joint_babbush_bip361|p2tr.drop_top1_tx.p"
+  },
+  "RbJointTrDropTenRatio": {
+   "value": 2.535989,
+   "text": "2.54",
+   "source": "stage04_milestones.json robustness_on_positive_results.joint_babbush_bip361|p2tr.drop_top10_tx.ratio"
+  },
+  "RbJointTrDropTenP": {
+   "value": 0.004542,
+   "text": "0.0045",
+   "source": "stage04_milestones.json robustness_on_positive_results.joint_babbush_bip361|p2tr.drop_top10_tx.p"
+  },
+  "RbSunsetRhFixedRatio": {
+   "value": 3.015913,
+   "text": "3.02",
+   "source": "stage04_milestones.json robustness_on_positive_results.lopp_bdev|reused_hash.fixed_cohort.ratio"
+  },
+  "RbSunsetRhFixedP": {
+   "value": 0.023996,
+   "text": "0.024",
+   "source": "stage04_milestones.json robustness_on_positive_results.lopp_bdev|reused_hash.fixed_cohort.p"
+  },
+  "RbSunsetRhPriceRatio": {
+   "value": 3.141152,
+   "text": "3.14",
+   "source": "stage04_milestones.json robustness_on_positive_results.lopp_bdev|reused_hash.btc_usd_return_control.ratio"
+  },
+  "RbSunsetRhPriceP": {
+   "value": 0.082985,
+   "text": "0.083",
+   "source": "stage04_milestones.json robustness_on_positive_results.lopp_bdev|reused_hash.btc_usd_return_control.p"
+  },
+  "RbSunsetRhDropOneRatio": {
+   "value": 2.367637,
+   "text": "2.37",
+   "source": "stage04_milestones.json robustness_on_positive_results.lopp_bdev|reused_hash.drop_top1_tx.ratio"
+  },
+  "RbSunsetRhDropOneP": {
+   "value": 0.046941,
+   "text": "0.047",
+   "source": "stage04_milestones.json robustness_on_positive_results.lopp_bdev|reused_hash.drop_top1_tx.p"
+  },
+  "RbSunsetRhDropTenRatio": {
+   "value": 1.374545,
+   "text": "1.37",
+   "source": "stage04_milestones.json robustness_on_positive_results.lopp_bdev|reused_hash.drop_top10_tx.ratio"
+  },
+  "RbSunsetRhDropTenP": {
+   "value": 0.31223,
+   "text": "0.31",
+   "source": "stage04_milestones.json robustness_on_positive_results.lopp_bdev|reused_hash.drop_top10_tx.p"
+  },
+  "PbPkSd": {
+   "value": 8.016458,
+   "text": "8.02",
+   "source": "stage04_milestones.json placebo.by_class.p2pk.beta_sd"
+  },
+  "PbPkN": {
+   "value": 6,
+   "text": "six",
+   "source": "stage04_milestones.json placebo.by_class.p2pk.n (windows with a finite estimate)"
+  },
+  "PbPkNistCount": {
+   "value": 2,
+   "text": "two",
+   "source": "stage04_milestones.json placebo.by_class.p2pk.share_abs_beta_ge_each_milestone.nist_fips x n"
+  },
+  "PbPkBabbushCount": {
+   "value": 3,
+   "text": "three",
+   "source": "stage04_milestones.json placebo.by_class.p2pk.share_abs_beta_ge_each_milestone.babbush_2026 x n"
+  },
+  "PbPkBipCount": {
+   "value": 0,
+   "text": "zero",
+   "source": "stage04_milestones.json placebo.by_class.p2pk.share_abs_beta_ge_each_milestone.bip_361_merge x n"
+  },
+  "PbTrSd": {
+   "value": 1.461858,
+   "text": "1.46",
+   "source": "stage04_milestones.json placebo.by_class.p2tr.beta_sd"
+  },
+  "PbTrN": {
+   "value": 7,
+   "text": "seven",
+   "source": "stage04_milestones.json placebo.by_class.p2tr.n (windows with a finite estimate)"
+  },
+  "PbTrNistCount": {
+   "value": 4,
+   "text": "four",
+   "source": "stage04_milestones.json placebo.by_class.p2tr.share_abs_beta_ge_each_milestone.nist_fips x n"
+  },
+  "PbTrChaincodeCount": {
+   "value": 4,
+   "text": "four",
+   "source": "stage04_milestones.json placebo.by_class.p2tr.share_abs_beta_ge_each_milestone.chaincode_pq x n"
+  },
+  "PbTrBabbushCount": {
+   "value": 4,
+   "text": "four",
+   "source": "stage04_milestones.json placebo.by_class.p2tr.share_abs_beta_ge_each_milestone.babbush_2026 x n"
+  },
+  "PbTrBipCount": {
+   "value": 2,
+   "text": "two",
+   "source": "stage04_milestones.json placebo.by_class.p2tr.share_abs_beta_ge_each_milestone.bip_361_merge x n"
+  },
+  "PbRhSd": {
+   "value": 0.953619,
+   "text": "0.95",
+   "source": "stage04_milestones.json placebo.by_class.reused_hash.beta_sd"
+  },
+  "PbRhN": {
+   "value": 7,
+   "text": "seven",
+   "source": "stage04_milestones.json placebo.by_class.reused_hash.n (windows with a finite estimate)"
+  },
+  "PbRhNistCount": {
+   "value": 1,
+   "text": "one",
+   "source": "stage04_milestones.json placebo.by_class.reused_hash.share_abs_beta_ge_each_milestone.nist_fips x n"
+  },
+  "PbRhChaincodeCount": {
+   "value": 7,
+   "text": "seven",
+   "source": "stage04_milestones.json placebo.by_class.reused_hash.share_abs_beta_ge_each_milestone.chaincode_pq x n"
+  },
+  "PbRhBabbushCount": {
+   "value": 5,
+   "text": "five",
+   "source": "stage04_milestones.json placebo.by_class.reused_hash.share_abs_beta_ge_each_milestone.babbush_2026 x n"
+  },
+  "PbRhBipCount": {
+   "value": 6,
+   "text": "six",
+   "source": "stage04_milestones.json placebo.by_class.reused_hash.share_abs_beta_ge_each_milestone.bip_361_merge x n"
+  },
+  "ExAllBtc": {
+   "value": 68760.04969743,
+   "text": "68{,}760",
+   "source": "stage02_p2tr_exits.json window_2024_01_2026_11.dormant_p2tr_btc"
+  },
+  "ExAllTxs": {
+   "value": 907689,
+   "text": "907{,}689",
+   "source": "stage02_p2tr_exits.json window_2024_01_2026_11.txs"
+  },
+  "ExAllInputs": {
+   "value": 17013092,
+   "text": "17{,}013{,}092",
+   "source": "stage02_p2tr_exits.json window_2024_01_2026_11.dormant_p2tr_inputs"
+  },
+  "ExAllDestTr": {
+   "value": 0.602842,
+   "text": "60.3",
+   "source": "stage02_p2tr_exits.json window_2024_01_2026_11.destination_share_value_weighted.p2tr"
+  },
+  "ExAllDestWpkh": {
+   "value": 0.31975,
+   "text": "32.0",
+   "source": "stage02_p2tr_exits.json window_2024_01_2026_11.destination_share_value_weighted.p2wpkh"
+  },
+  "ExAllDestWsh": {
+   "value": 0.012346,
+   "text": "1.2",
+   "source": "stage02_p2tr_exits.json window_2024_01_2026_11.destination_share_value_weighted.p2wsh"
+  },
+  "ExAllDestSh": {
+   "value": 0.036212,
+   "text": "3.6",
+   "source": "stage02_p2tr_exits.json window_2024_01_2026_11.destination_share_value_weighted.p2sh"
+  },
+  "ExAllDestPkh": {
+   "value": 0.02885,
+   "text": "2.9",
+   "source": "stage02_p2tr_exits.json window_2024_01_2026_11.destination_share_value_weighted.p2pkh"
+  },
+  "ExAllClustersA": {
+   "value": 442526,
+   "text": "442{,}526",
+   "source": "stage02_p2tr_exits.json window_2024_01_2026_11.clusters_common_input.clusters"
+  },
+  "ExAllTopOneA": {
+   "value": 0.075901,
+   "text": "7.6",
+   "source": "stage02_p2tr_exits.json window_2024_01_2026_11.clusters_common_input.top1_share"
+  },
+  "ExAllTopFiveA": {
+   "value": 0.259394,
+   "text": "25.9",
+   "source": "stage02_p2tr_exits.json window_2024_01_2026_11.clusters_common_input.top5_share"
+  },
+  "ExAllHhiA": {
+   "value": 0.018637,
+   "text": "0.019",
+   "source": "stage02_p2tr_exits.json window_2024_01_2026_11.clusters_common_input.hhi"
+  },
+  "ExAllClustersB": {
+   "value": 335789,
+   "text": "335{,}789",
+   "source": "stage02_p2tr_exits.json window_2024_01_2026_11.clusters_common_input_and_funding.clusters"
+  },
+  "ExAllTopOneB": {
+   "value": 0.075901,
+   "text": "7.6",
+   "source": "stage02_p2tr_exits.json window_2024_01_2026_11.clusters_common_input_and_funding.top1_share"
+  },
+  "ExAllTopFiveB": {
+   "value": 0.259394,
+   "text": "25.9",
+   "source": "stage02_p2tr_exits.json window_2024_01_2026_11.clusters_common_input_and_funding.top5_share"
+  },
+  "ExAllHhiB": {
+   "value": 0.019669,
+   "text": "0.020",
+   "source": "stage02_p2tr_exits.json window_2024_01_2026_11.clusters_common_input_and_funding.hhi"
+  },
+  "ExAllCjTxs": {
+   "value": 10076,
+   "text": "10{,}076",
+   "source": "stage02_p2tr_exits.json window_2024_01_2026_11.coinjoin_like_excluded.txs"
+  },
+  "ExAllCjBtc": {
+   "value": 2910.72543639,
+   "text": "2{,}911",
+   "source": "stage02_p2tr_exits.json window_2024_01_2026_11.coinjoin_like_excluded.btc"
+  },
+  "ExAllToHashShare": {
+   "value": 0.397157728149238,
+   "text": "39.7",
+   "source": "stage02_p2tr_exits.json window_2024_01_2026_11 to_hash / dormant"
+  },
+  "ExAllFreshDay": {
+   "value": 0.380407,
+   "text": "38.0",
+   "source": "stage02_p2tr_exits.json window_2024_01_2026_11.fresh_key_test day share"
+  },
+  "ExAllFreshCut": {
+   "value": 0.256393,
+   "text": "25.6",
+   "source": "stage02_p2tr_exits.json window_2024_01_2026_11.fresh_key_test cut share"
+  },
+  "ExFocusBtc": {
+   "value": 29078.01521643,
+   "text": "29{,}078",
+   "source": "stage02_p2tr_exits.json focus_2026_05_2026_11.dormant_p2tr_btc"
+  },
+  "ExFocusTxs": {
+   "value": 219237,
+   "text": "219{,}237",
+   "source": "stage02_p2tr_exits.json focus_2026_05_2026_11.txs"
+  },
+  "ExFocusInputs": {
+   "value": 3764004,
+   "text": "3{,}764{,}004",
+   "source": "stage02_p2tr_exits.json focus_2026_05_2026_11.dormant_p2tr_inputs"
+  },
+  "ExFocusDestTr": {
+   "value": 0.372873,
+   "text": "37.3",
+   "source": "stage02_p2tr_exits.json focus_2026_05_2026_11.destination_share_value_weighted.p2tr"
+  },
+  "ExFocusDestWpkh": {
+   "value": 0.580926,
+   "text": "58.1",
+   "source": "stage02_p2tr_exits.json focus_2026_05_2026_11.destination_share_value_weighted.p2wpkh"
+  },
+  "ExFocusDestWsh": {
+   "value": 0.009584,
+   "text": "1.0",
+   "source": "stage02_p2tr_exits.json focus_2026_05_2026_11.destination_share_value_weighted.p2wsh"
+  },
+  "ExFocusDestSh": {
+   "value": 0.015622,
+   "text": "1.6",
+   "source": "stage02_p2tr_exits.json focus_2026_05_2026_11.destination_share_value_weighted.p2sh"
+  },
+  "ExFocusDestPkh": {
+   "value": 0.020996,
+   "text": "2.1",
+   "source": "stage02_p2tr_exits.json focus_2026_05_2026_11.destination_share_value_weighted.p2pkh"
+  },
+  "ExFocusClustersA": {
+   "value": 118161,
+   "text": "118{,}161",
+   "source": "stage02_p2tr_exits.json focus_2026_05_2026_11.clusters_common_input.clusters"
+  },
+  "ExFocusTopOneA": {
+   "value": 0.114029,
+   "text": "11.4",
+   "source": "stage02_p2tr_exits.json focus_2026_05_2026_11.clusters_common_input.top1_share"
+  },
+  "ExFocusTopFiveA": {
+   "value": 0.442322,
+   "text": "44.2",
+   "source": "stage02_p2tr_exits.json focus_2026_05_2026_11.clusters_common_input.top5_share"
+  },
+  "ExFocusHhiA": {
+   "value": 0.043367,
+   "text": "0.043",
+   "source": "stage02_p2tr_exits.json focus_2026_05_2026_11.clusters_common_input.hhi"
+  },
+  "ExFocusClustersB": {
+   "value": 94087,
+   "text": "94{,}087",
+   "source": "stage02_p2tr_exits.json focus_2026_05_2026_11.clusters_common_input_and_funding.clusters"
+  },
+  "ExFocusTopOneB": {
+   "value": 0.114029,
+   "text": "11.4",
+   "source": "stage02_p2tr_exits.json focus_2026_05_2026_11.clusters_common_input_and_funding.top1_share"
+  },
+  "ExFocusTopFiveB": {
+   "value": 0.442322,
+   "text": "44.2",
+   "source": "stage02_p2tr_exits.json focus_2026_05_2026_11.clusters_common_input_and_funding.top5_share"
+  },
+  "ExFocusHhiB": {
+   "value": 0.043609,
+   "text": "0.044",
+   "source": "stage02_p2tr_exits.json focus_2026_05_2026_11.clusters_common_input_and_funding.hhi"
+  },
+  "ExFocusCjTxs": {
+   "value": 1886,
+   "text": "1{,}886",
+   "source": "stage02_p2tr_exits.json focus_2026_05_2026_11.coinjoin_like_excluded.txs"
+  },
+  "ExFocusCjBtc": {
+   "value": 2760.12336039,
+   "text": "2{,}760",
+   "source": "stage02_p2tr_exits.json focus_2026_05_2026_11.coinjoin_like_excluded.btc"
+  },
+  "ExFocusToHashShare": {
+   "value": 0.6271271446562247,
+   "text": "62.7",
+   "source": "stage02_p2tr_exits.json focus_2026_05_2026_11 to_hash / dormant"
+  },
+  "ExFocusFreshDay": {
+   "value": 0.376322,
+   "text": "37.6",
+   "source": "stage02_p2tr_exits.json focus_2026_05_2026_11.fresh_key_test day share"
+  },
+  "ExFocusFreshCut": {
+   "value": 0.30441,
+   "text": "30.4",
+   "source": "stage02_p2tr_exits.json focus_2026_05_2026_11.fresh_key_test cut share"
+  },
+  "ExBaseBtc": {
+   "value": 39682.034481,
+   "text": "39{,}682",
+   "source": "stage02_p2tr_exits.json baseline_2024_01_2026_04.dormant_p2tr_btc"
+  },
+  "ExBaseTxs": {
+   "value": 688452,
+   "text": "688{,}452",
+   "source": "stage02_p2tr_exits.json baseline_2024_01_2026_04.txs"
+  },
+  "ExBaseInputs": {
+   "value": 13249088,
+   "text": "13{,}249{,}088",
+   "source": "stage02_p2tr_exits.json baseline_2024_01_2026_04.dormant_p2tr_inputs"
+  },
+  "ExBaseDestTr": {
+   "value": 0.771358,
+   "text": "77.1",
+   "source": "stage02_p2tr_exits.json baseline_2024_01_2026_04.destination_share_value_weighted.p2tr"
+  },
+  "ExBaseDestWpkh": {
+   "value": 0.128368,
+   "text": "12.8",
+   "source": "stage02_p2tr_exits.json baseline_2024_01_2026_04.destination_share_value_weighted.p2wpkh"
+  },
+  "ExBaseDestWsh": {
+   "value": 0.01437,
+   "text": "1.4",
+   "source": "stage02_p2tr_exits.json baseline_2024_01_2026_04.destination_share_value_weighted.p2wsh"
+  },
+  "ExBaseDestSh": {
+   "value": 0.051299,
+   "text": "5.1",
+   "source": "stage02_p2tr_exits.json baseline_2024_01_2026_04.destination_share_value_weighted.p2sh"
+  },
+  "ExBaseDestPkh": {
+   "value": 0.034605,
+   "text": "3.5",
+   "source": "stage02_p2tr_exits.json baseline_2024_01_2026_04.destination_share_value_weighted.p2pkh"
+  },
+  "ExBaseClustersA": {
+   "value": 336332,
+   "text": "336{,}332",
+   "source": "stage02_p2tr_exits.json baseline_2024_01_2026_04.clusters_common_input.clusters"
+  },
+  "ExBaseTopOneA": {
+   "value": 0.126431,
+   "text": "12.6",
+   "source": "stage02_p2tr_exits.json baseline_2024_01_2026_04.clusters_common_input.top1_share"
+  },
+  "ExBaseTopFiveA": {
+   "value": 0.333797,
+   "text": "33.4",
+   "source": "stage02_p2tr_exits.json baseline_2024_01_2026_04.clusters_common_input.top5_share"
+  },
+  "ExBaseHhiA": {
+   "value": 0.032488,
+   "text": "0.032",
+   "source": "stage02_p2tr_exits.json baseline_2024_01_2026_04.clusters_common_input.hhi"
+  },
+  "ExBaseClustersB": {
+   "value": 248813,
+   "text": "248{,}813",
+   "source": "stage02_p2tr_exits.json baseline_2024_01_2026_04.clusters_common_input_and_funding.clusters"
+  },
+  "ExBaseTopOneB": {
+   "value": 0.126431,
+   "text": "12.6",
+   "source": "stage02_p2tr_exits.json baseline_2024_01_2026_04.clusters_common_input_and_funding.top1_share"
+  },
+  "ExBaseTopFiveB": {
+   "value": 0.361757,
+   "text": "36.2",
+   "source": "stage02_p2tr_exits.json baseline_2024_01_2026_04.clusters_common_input_and_funding.top5_share"
+  },
+  "ExBaseHhiB": {
+   "value": 0.034352,
+   "text": "0.034",
+   "source": "stage02_p2tr_exits.json baseline_2024_01_2026_04.clusters_common_input_and_funding.hhi"
+  },
+  "ExBaseCjTxs": {
+   "value": 8190,
+   "text": "8{,}190",
+   "source": "stage02_p2tr_exits.json baseline_2024_01_2026_04.coinjoin_like_excluded.txs"
+  },
+  "ExBaseCjBtc": {
+   "value": 150.602076,
+   "text": "151",
+   "source": "stage02_p2tr_exits.json baseline_2024_01_2026_04.coinjoin_like_excluded.btc"
+  },
+  "ExBaseToHashShare": {
+   "value": 0.22864181710855055,
+   "text": "22.9",
+   "source": "stage02_p2tr_exits.json baseline_2024_01_2026_04 to_hash / dormant"
+  },
+  "ExBaseFreshDay": {
+   "value": 0.388617,
+   "text": "38.9",
+   "source": "stage02_p2tr_exits.json baseline_2024_01_2026_04.fresh_key_test day share"
+  },
+  "ExBaseFreshCut": {
+   "value": 0.159884,
+   "text": "16.0",
+   "source": "stage02_p2tr_exits.json baseline_2024_01_2026_04.fresh_key_test cut share"
+  },
+  "ExFocusMonths": {
+   "value": 7,
+   "text": "7",
+   "source": "stage02_p2tr_exits.json monthly 2026-05..2026-11"
+  },
+  "ExBaseMonths": {
+   "value": 28,
+   "text": "28",
+   "source": "stage02_p2tr_exits.json monthly 2024-01..2026-04"
+  },
+  "ExFocusPerMonthBtc": {
+   "value": 4154.002173775714,
+   "text": "4{,}154",
+   "source": "stage02_p2tr_exits.json focus btc / months"
+  },
+  "ExBasePerMonthBtc": {
+   "value": 1417.2155171785714,
+   "text": "1{,}417",
+   "source": "stage02_p2tr_exits.json baseline btc / months"
+  },
+  "ExBaseRatePct": {
+   "value": 0.04915541731928014,
+   "text": "4.9",
+   "source": "stage02_p2tr_exits.json+stage03: dormant P2TR spent / prior month-end dormant P2TR stock, 2024-01..2026-04"
+  },
+  "ExFocusRatePct": {
+   "value": 0.0643708274305262,
+   "text": "6.4",
+   "source": "stage02_p2tr_exits.json+stage03: same, 2026-05..2026-11"
+  },
+  "ExJanAprRatePct": {
+   "value": 0.067845006814119,
+   "text": "6.8",
+   "source": "stage02_p2tr_exits.json+stage03: same, 2026-01..2026-04"
+  },
+  "ExRateStockRatio": {
+   "value": 1.3095367904704607,
+   "text": "1.3",
+   "source": "stage02_p2tr_exits.json+stage03: focus rate / baseline rate"
+  },
+  "ExBaseStockAvgBtc": {
+   "value": 2883131899732,
+   "text": "28{,}831",
+   "source": "stage03 cem_dormant_stock_sats.p2tr, mean prior month-end stock 2024-01..2026-04"
+  },
+  "ExFocusStockAvgBtc": {
+   "value": 6453237187698,
+   "text": "64{,}532",
+   "source": "stage03 cem_dormant_stock_sats.p2tr, mean prior month-end stock 2026-05..2026-11"
+  },
+  "ExJanAprPerMonthBtc": {
+   "value": 4090.9897427425003,
+   "text": "4{,}091",
+   "source": "stage02_p2tr_exits.json monthly 2026-01..2026-04 mean"
+  },
+  "ExJulShareOfFocus": {
+   "value": 0.4198713230967536,
+   "text": "42",
+   "source": "stage02_p2tr_exits.json monthly.2026-07 / focus window"
+  },
+  "ExFocusTopThreeA": {
+   "value": 0.29269,
+   "text": "29.3",
+   "source": "stage02_p2tr_exits.json focus top3"
+  },
+  "ExBaseTopThreeA": {
+   "value": 0.292904,
+   "text": "29.3",
+   "source": "stage02_p2tr_exits.json baseline top3"
+  },
+  "ExPeakMonth": {
+   "value": "2026-07",
+   "text": "July 2026",
+   "source": "stage02_p2tr_exits.json monthly argmax dormant_p2tr_btc"
+  },
+  "ExPeakBtc": {
+   "value": 12209.02472195,
+   "text": "12{,}209",
+   "source": "stage02_p2tr_exits.json monthly.2026-07.dormant_p2tr_btc"
+  },
+  "ExPeakDestWpkh": {
+   "value": 0.785175,
+   "text": "79",
+   "source": "stage02_p2tr_exits.json monthly.2026-07 p2wpkh share"
+  },
+  "ExPeakFreshDay": {
+   "value": 0.01308,
+   "text": "1",
+   "source": "stage02_p2tr_exits.json monthly.2026-07 fresh day share"
+  },
+  "ExPeakTopOneA": {
+   "value": 0.20488,
+   "text": "20",
+   "source": "stage02_p2tr_exits.json monthly.2026-07 top1 cluster share"
+  },
+  "ExAprTwentySixBtc": {
+   "value": 9033.74280629,
+   "text": "9{,}034",
+   "source": "stage02_p2tr_exits.json monthly.2026-04.dormant_p2tr_btc"
+  },
+  "ExAprTopOneA": {
+   "value": 0.553616,
+   "text": "55",
+   "source": "stage02_p2tr_exits.json monthly.2026-04 top1 cluster share"
+  },
+  "ExRateRatio": {
+   "value": 2.9311012498971274,
+   "text": "2.9",
+   "source": "stage02_p2tr_exits.json focus per-month BTC / baseline per-month BTC"
+  },
+  "ExFocusNotFreshDay": {
+   "value": 0.623678,
+   "text": "62.4",
+   "source": "stage02_p2tr_exits.json 1 - focus fresh_as_of_spend_day_share_of_hash"
+  },
+  "TrExpBtcNov": {
+   "value": 21793977297559,
+   "text": "217{,}940",
+   "source": "stage03 by_type_sats.p2tr.exposed[2026-11]"
+  },
+  "PcTip": {
+   "value": 980056,
+   "text": "980{,}056",
+   "source": "stage06b_december_postcut.json window.postcut_end_height"
+  },
+  "PcDate": {
+   "value": "13 December 2026",
+   "text": "13 December 2026",
+   "source": "stage06b_december_postcut.json window.postcut_end_date"
+  },
+  "PcDecNineTip": {
+   "value": 979480,
+   "text": "979{,}480",
+   "source": "stage06b_december_postcut.json daily_checkpoints.2026-12-09.height"
+  },
+  "PcDays": {
+   "value": 13,
+   "text": "13",
+   "source": "stage06b_december_postcut.json window.full_utc_days"
+  },
+  "PcDecOneExpShare": {
+   "value": 0.359875,
+   "text": "35.99",
+   "source": "stage06b_december_postcut.json 2026-12-01 exposed_share"
+  },
+  "PcDecNineExpBtc": {
+   "value": 684520060182094,
+   "text": "6{,}845{,}201",
+   "source": "stage06b_december_postcut.json 2026-12-09 exposed_sats"
+  },
+  "PcDecNineExpMBtc": {
+   "value": 684520060182094,
+   "text": "6.85",
+   "source": "stage06b_december_postcut.json 2026-12-09 exposed_sats"
+  },
+  "PcDecNineExpShare": {
+   "value": 0.340165,
+   "text": "34.02",
+   "source": "stage06b_december_postcut.json 2026-12-09 exposed_share"
+  },
+  "PcDecNineDropBtc": {
+   "value": 39056502167231,
+   "text": "390{,}565",
+   "source": "stage06b_december_postcut.json -deltas.nov30_to_dec09.exposed_change_sats"
+  },
+  "PcExpBtc": {
+   "value": 635748849027127,
+   "text": "6{,}357{,}488",
+   "source": "stage06b_december_postcut.json 2026-12-13 exposed_sats"
+  },
+  "PcExpMBtc": {
+   "value": 635748849027127,
+   "text": "6.36",
+   "source": "stage06b_december_postcut.json 2026-12-13 exposed_sats"
+  },
+  "PcExpShare": {
+   "value": 0.315901,
+   "text": "31.59",
+   "source": "stage06b_december_postcut.json 2026-12-13 exposed_share"
+  },
+  "PcDropBtc": {
+   "value": 87827713322198,
+   "text": "878{,}277",
+   "source": "stage06b_december_postcut.json -deltas.nov30_to_dec13.exposed_change_sats"
+  },
+  "PcDropPp": {
+   "value": 4.3742,
+   "text": "4.37",
+   "source": "stage06b_december_postcut.json -deltas.nov30_to_dec13.exposed_share_pp"
+  },
+  "PcLateDropBtc": {
+   "value": 48771211154967,
+   "text": "487{,}712",
+   "source": "stage06b_december_postcut.json -deltas.dec09_to_dec13.exposed_change_sats"
+  },
+  "PcDormMBtc": {
+   "value": 360867985735664,
+   "text": "3.61",
+   "source": "stage06b_december_postcut.json 2026-12-13 dormant_exposed_sats"
+  },
+  "PcDormOfExp": {
+   "value": 0.567627,
+   "text": "56.8",
+   "source": "stage06b_december_postcut.json 2026-12-13 dormant_share_of_exposed"
+  },
+  "PcDormDropBtc": {
+   "value": 58128805339802,
+   "text": "581{,}288",
+   "source": "stage06b_december_postcut.json -deltas.nov30_to_dec13.dormant_exposed_change_sats"
+  },
+  "PcGeHundredDropBtc": {
+   "value": 81005792859220,
+   "text": "810{,}058",
+   "source": "stage06b_december_postcut.json -nov30_to_dec13 ge_100btc exposed change"
+  },
+  "PcGeHundredShareOfDrop": {
+   "value": 0.9223261063629014,
+   "text": "92.2",
+   "source": "stage06b_december_postcut.json ge_100btc share of total exposed drop"
+  },
+  "PcGeHundredExpOfBand": {
+   "value": 0.288611,
+   "text": "28.9",
+   "source": "stage06b_december_postcut.json 2026-12-13 ge_100btc exposed_share"
+  },
+  "PcLtOneDropBtc": {
+   "value": 174434977514,
+   "text": "1{,}744",
+   "source": "stage06b_december_postcut.json -nov30_to_dec13 lt_1btc exposed change"
+  },
+  "PcLtOneShareOfDrop": {
+   "value": 0.0019861040543556136,
+   "text": "0.2",
+   "source": "stage06b_december_postcut.json lt_1btc share of total exposed drop"
+  },
+  "PcHashDropBtc": {
+   "value": 80946037787720,
+   "text": "809{,}460",
+   "source": "stage06b_december_postcut.json sum of hash-type exposed drops Nov 30 -> Dec 13"
+  },
+  "PcHashShareOfDrop": {
+   "value": 0.921645739434973,
+   "text": "92.2",
+   "source": "stage06b_december_postcut.json hash-type share of total exposed drop"
+  },
+  "PcShDropBtc": {
+   "value": 56170511549194,
+   "text": "561{,}705",
+   "source": "stage06b_december_postcut.json -nov30_to_dec13 p2sh exposed change"
+  },
+  "PcPkhDropBtc": {
+   "value": 17919754097699,
+   "text": "179{,}198",
+   "source": "stage06b_december_postcut.json -nov30_to_dec13 p2pkh exposed change"
+  },
+  "PcWpkhDropBtc": {
+   "value": 4313617410672,
+   "text": "43{,}136",
+   "source": "stage06b_december_postcut.json -nov30_to_dec13 p2wpkh exposed change"
+  },
+  "PcWshDropBtc": {
+   "value": 2542154730155,
+   "text": "25{,}422",
+   "source": "stage06b_december_postcut.json -nov30_to_dec13 p2wsh exposed change"
+  },
+  "PcTrBtc": {
+   "value": 16937595429905,
+   "text": "169{,}376",
+   "source": "stage06b_december_postcut.json 2026-12-13 p2tr exposed_sats"
+  },
+  "PcTrDropBtc": {
+   "value": 4856381867654,
+   "text": "48{,}564",
+   "source": "stage06b_december_postcut.json -nov30_to_dec13 p2tr exposed change"
+  },
+  "PcTrDropPct": {
+   "value": 0.22283137223410485,
+   "text": "22.3",
+   "source": "stage06b_december_postcut.json p2tr drop / Nov 30 p2tr"
+  },
+  "PcTrPreLedgerDropBtc": {
+   "value": 2983058108931,
+   "text": "29{,}831",
+   "source": "stage06b_december_postcut.json -nov30_to_dec09 p2tr exposed change"
+  },
+  "PcTrPostLedgerDropBtc": {
+   "value": 1873323758723,
+   "text": "18{,}733",
+   "source": "stage06b_december_postcut.json -dec09_to_dec13 p2tr exposed change"
+  },
+  "PcPkBtc": {
+   "value": 169421879145540,
+   "text": "1{,}694{,}219",
+   "source": "stage06b_december_postcut.json 2026-12-13 p2pk exposed_sats"
+  },
+  "PcPkMBtc": {
+   "value": 169421879145540,
+   "text": "1.69",
+   "source": "stage06b_december_postcut.json 2026-12-13 p2pk exposed_sats"
+  },
+  "PcPkDropBtc": {
+   "value": 2025000015000,
+   "text": "20{,}250",
+   "source": "stage06b_december_postcut.json -nov30_to_dec13 p2pk exposed change"
+  },
+  "PcPkDropPct": {
+   "value": 0.011811238705044165,
+   "text": "1.2",
+   "source": "stage06b_december_postcut.json p2pk drop / Nov 30 p2pk"
+  },
+  "PcPkRemPct": {
+   "value": 0.9881887612949558,
+   "text": "98.8",
+   "source": "stage06b_december_postcut.json Dec 13 p2pk / Nov 30 p2pk"
+  },
+  "PcPkCbOutputs": {
+   "value": 405,
+   "text": "405",
+   "source": "stage06b_december_postcut.json dec02_13 p2pk 2009-2010 50-BTC coinbase outputs"
+  },
+  "PcPkCbBtc": {
+   "value": 2025000000000,
+   "text": "20{,}250",
+   "source": "stage06b_december_postcut.json dec02_13 p2pk 2009-2010 50-BTC coinbase sats"
+  },
+  "PcPkCbFreshPct": {
+   "value": 1.0,
+   "text": "100.0",
+   "source": "stage06b_december_postcut.json dec02_13 p2pk coinbase fresh_hash_share"
+  },
+  "PcPkCbWshPct": {
+   "value": 0.912543,
+   "text": "91.3",
+   "source": "stage06b_december_postcut.json dec02_13 p2pk coinbase to_p2wsh_share"
+  },
+  "PcPkCbWpkhPct": {
+   "value": 0.087457,
+   "text": "8.7",
+   "source": "stage06b_december_postcut.json dec02_13 p2pk coinbase to_p2wpkh_share"
+  }
+ }
+}

@@ -1,0 +1,27 @@
+\subsection{Limitations}
+\label{sec:limits}
+
+\textbf{The exposed stock is a lower bound for on-chain disclosure and says nothing about disclosure elsewhere.} Keys
+seen only as a hash in one serialization, and Taproot internal keys, are not matched. Where we count less than
+duncan0k, the shortfall is \XcGrossShortBtc~BTC, which suggests these limits concern hundreds of bitcoin, not
+millions, but the comparison does not bound them. Keys shared off the ledger, through extended public keys, wallet services
+or other chains, are invisible to us, as is exposure while a spend waits in the mempool. Nonstandard outputs are
+reported as \texttt{UNDETERMINED}, not counted.
+
+\textbf{A protective move is a measured destination, not a measured intention.} The outcome counts value sent to
+hash-based outputs whose key had not appeared by the end of the day. That is what a holder moving to safety would
+do, and it is also what an ordinary payment to a new address does. The difference-in-differences design compares
+exposed with unexposed dormant coins to remove the second, but it cannot tell a deliberate rotation from a sale.
+Dormancy is measured per output, not per holder.
+
+\textbf{The milestone dates are publication dates.} Holders may have learned of each milestone earlier, from previews
+or discussion, or later. Windows of four weeks and the first-week check are meant to cover both, but a reaction spread
+over months would not be detected.
+
+\textbf{Clusters are heuristics.} Common-input clustering can join unrelated spenders (for example in collaborative
+transactions that our CoinJoin rule misses) and split one holder who never co-spends. We report only cluster counts
+and concentration, which both errors move in known directions.
+
+\textbf{Events after the cut are outside the tests.} The pre-registered windows end with November 2026, so nothing
+that moved after block \PinTip{} enters an econometric estimate. Both the descriptive post-cut check
+(Section~\ref{sec:postcut}) and the census of no-soft-fork constructions stop at block \PinRqFive{} (\PcDate{}).

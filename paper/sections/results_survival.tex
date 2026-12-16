@@ -1,0 +1,48 @@
+\subsection{Format survival: value stays behind}
+\label{sec:res:survival}
+
+\textbf{Transactions moved to new output types within a few years; value did not.} SegWit, activated in August 2017,
+reached half of all transactions in \SwFiftyMonth{} and nine in ten in \SwNinetyMonth{}
+(Fig.~\ref{fig:survival}b). At the cut, \PreSegwitBtc{}~million~BTC, \PreSegwitShare\% of the supply, still sat in
+\texttt{P2PK}, \texttt{P2PKH} or \texttt{P2SH} outputs; \LegacyShare\% sat in \texttt{P2PK} and \texttt{P2PKH} alone.
+\texttt{P2SH} includes wrapped SegWit, so the first share overstates the value outside SegWit, but not the value in
+formats created before it. The two measures differ in kind, a share of new transactions against a share of the
+stock, and the gap between them is the finding: a format can carry most new transactions while old value stays
+where it is.
+
+\textbf{After a first dormant year, half of the stored value leaves within two years, but a tail stays for a
+decade.} Conditional on a first dormant year, half of the value in \texttt{P2PKH} outputs was spent within
+\CondHalfPkh~years, and half of the value in \texttt{P2WPKH} outputs within \CondHalfWpkh~years
+(Fig.~\ref{fig:survival}a). Five years after the
+dormant year, \CondFiveWpkh\% of the \texttt{P2WPKH} value and \CondFivePkh\% of the \texttt{P2PKH} value had not
+moved; for \texttt{P2PKH}, \CondTenPkh\% was still in place after ten. Script formats empty faster:
+\texttt{P2WSH} has a conditional half-life of \CondHalfWsh~years and \texttt{P2SH} of \CondHalfSh. Without the condition, pooled value half-lives are
+days for every hash-based format, because exchange and payment flows dominate them.
+
+\textbf{\texttt{P2PK} holds two populations.} Dormant \texttt{P2PK} value has not reached its half-life in
+\CondPkMaxYears~years of observation: \CondTenPk\% of it was still unspent ten years after the dormant year, and
+\CondPkCoinbasePct\% of that dormant value comes from coinbase outputs. Without coinbase outputs, dormant
+\texttt{P2PK} value has a half-life of \CondHalfPkNoCb~years. The exposed \texttt{P2PK} stock is therefore, almost
+entirely, early mining rewards that have never moved.
+
+\textbf{Counting outputs misleads.} \texttt{P2TR} is now the most common output type, with \TrUtxoM~million unspent
+outputs (\TrUtxoShare\% of all), yet it holds \TrBtc{}~BTC, \TrSupplyShare\% of the supply. Fig.~\ref{fig:vintage}
+shows, for each creation year and type, the share of dormant value that was still unspent at the cut.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig3_survival}
+\caption{(a) Share of value still unspent after a first dormant year, by output type, value-weighted Kaplan--Meier
+estimates censored at the cut; the dotted \texttt{P2PK} curve leaves out coinbase outputs. (b) SegWit share of
+transactions and the share of the supply held in \texttt{P2PK}, \texttt{P2PKH} and \texttt{P2SH} outputs, by month;
+the dotted line marks SegWit activation.}
+\label{fig:survival}
+\end{figure*}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig6_vintage}
+\caption{Share of dormant value still unspent at the cut, by creation year and output type: value in outputs
+that stayed unspent for a year after creation, value-weighted. Shaded cells: no such outputs.}
+\label{fig:vintage}
+\end{figure}

@@ -1,0 +1,63 @@
+\section{Background and related work}
+\label{sec:background}
+
+\subsection{How public keys reach the ledger}
+Every Bitcoin signature today is an ECDSA or Schnorr signature over the secp256k1 curve. Their security rests on
+the hardness of the elliptic-curve discrete logarithm: from a public key, nobody can compute the private key. Shor's
+algorithm, run on a large enough quantum computer, would remove that assumption. Babbush et al.\ estimate that a
+256-bit elliptic-curve key could be broken with fewer than \RefBabbushQubits{} logical qubits and fewer than
+\RefBabbushToffoliM{}~million Toffoli gates, in minutes on hardware with fewer than \RefBabbushPhysical{} physical
+qubits~\cite{babbush2026prxq}. No such machine exists; the estimates matter because they set how much warning holders
+may get.
+
+An attacker needs the public key. Some output types put it on the ledger when the coins arrive: pay-to-public-key
+(\texttt{P2PK}), bare multisignature, and Taproot (\texttt{P2TR}), whose 32-byte output key is itself a public key.
+The hash-based types (\texttt{P2PKH}, \texttt{P2WPKH}, \texttt{P2SH}, \texttt{P2WSH}) show only a hash of the key or
+script until the output is spent; the spend then publishes the key or script, and any other output that pays to
+the same hash is exposed from that block on. Keys also reach the ledger through other routes: a key reused across
+output types, a script revealed in one format and paid to in another, or a Taproot script path that names a key.
+BIP~360 calls exposure on the ledger \emph{long} exposure, and exposure while a spend waits in the mempool
+\emph{short} exposure~\cite{bip360}.
+
+BIP~362 turns these routes into four levels for an unspent output~\cite{bip362}: \texttt{EXPOSED\_AT\_REST} (a key
+or script it commits to is on the ledger, or its type shows the key), \texttt{EXPOSED\_ON\_SPEND} (a hash-based
+output whose key or script has never appeared), \texttt{NOT\_EXPOSED} (reserved for future output types that require
+a post-quantum signature), and \texttt{UNDETERMINED}. A level is assigned only when the data establish it; anything
+else is \texttt{UNDETERMINED}. We use these definitions, pinned to the draft's version~0.8.1, with one departure
+named in Section~\ref{sec:methods}.
+
+\subsection{Migration proposals}
+Moving coins to a post-quantum output type needs one first. BIP~360 specifies pay-to-Merkle-root (P2MR), an output
+with no key path~\cite{bip360}. On 2~December 2026 the U.S.\ National Security Agency issued an advisory urging an
+immediate push toward post-quantum cryptography following disclosures of cryptanalysis advances~\cite{nsa2026pqc}.
+The next day nine Bitcoin developers declared post-quantum signatures their top priority and set a target of late
+January 2027 for concrete proposals~\cite{delving2026joint}; four days later ten developers outlined a Merkle-tree output type
+combining hash-based (SHRINCS) leaves with a larger elliptic curve (P-521) that a soft fork could disable without
+disturbing the hash-based path~\cite{poinsot2026design}. BIP~361 proposes a sunset for the
+existing signatures in two phases: Phase~A, \RefBipThreeSixOneBlocks{} blocks after activation, permits sends only
+to post-quantum outputs; Phase~B, two years later, tightens the verification of ECDSA and Schnorr signatures behind a
+rescue protocol that lets a holder prove knowledge an attacker would lack, such as a BIP-32 seed~\cite{bip361}. Its authors add that no such protocol is believed possible for \texttt{P2PK}
+outputs, which they would leave to a separate proposal. Each
+proposal relies on holders moving their coins to a new output type.
+
+Three constructions avoid the soft fork altogether. StarkWare's QSB, Fireblocks' PQB and Espresso's PQSB make a
+script accept a spend only with hash-based one-time signatures, using existing opcodes: \texttt{OP\_CHECKSIG} lets the
+script read a digest of the transaction, and the signer grinds off-chain for a transaction whose digest satisfies a
+puzzle bound to hash commitments~\cite{levy2026qsb,fireblocks2026pqb,espresso2026pqsb}. PQSB's variant fits standard
+\texttt{P2WSH} relay. Each lock can be spent once.
+
+\subsection{Related measurements}
+Several groups count the exposed stock at a point in time. duncan0k published an exact key-level count at block
+\PinDuncan{} with code: \RefDuncanExposedBtc{} of \RefDuncanUnspentBtc{}~BTC (\RefDuncanShare\%) in outputs whose key or
+script is public, matching published keys in all six encodings~\cite{duncan2026delving}. A reply recounted it at block
+\PinShrid{} with a narrower, address-level rule~\cite{shridlock2026delving}. Bitcoin Years publishes a daily series since
+2009 at the address level (structural types, plus addresses that have spent and still hold coins), reporting
+\RefBYearsBtc{}~BTC (\RefBYearsShare\%) on 15 November 2026~\cite{bitcoinyears2026}. Glassnode publishes dated
+estimates without describing how it detects reuse~\cite{glassnode2026exposed}. St\"utz et al.\ match public keys
+rather than addresses to measure key reuse across six cryptocurrencies~\cite{stutz2026reuse}, the matching our
+key-level definition also needs. Tenev tests whether quantum theft of exposed coins could be told apart from their
+owners' ordinary spending, and finds that ordinary activity already reproduces the patterns a chain watcher would
+look for~\cite{tenev2026canary}.
+
+For migration speed, the reference point has been SegWit: Chaincode Labs measured how long SegWit took to reach
+most transactions~\cite{chaincode2025quantum}. That counts transactions, not the value that stays behind.

@@ -1,0 +1,63 @@
+\section{Discussion}
+\label{sec:discussion}
+
+\textbf{Most exposed value sits behind reused hashes, and the stock grew as keys were revealed.} At the \PinDate{}
+cut, \ExpHashOfExp\% of exposed value sat in hash-based outputs whose key or script was public because the same key or
+script appeared elsewhere on the ledger. That part of the stock needs no new output type to shrink: a wallet that does
+not reuse addresses keeps its hash-based outputs at the \texttt{EXPOSED\_ON\_SPEND} level. A migration plan that
+counts only the formats that publish keys, \texttt{P2PK} and \texttt{P2TR}, misses most of the exposed value.
+
+\textbf{Dormant coins set the pace of any migration.} At the cut, \ExpDormMBtc~million~BTC of the exposed stock had not
+moved for a year. Stored value in the common formats halves within about two years, but a tail stays for a decade,
+and dormant \texttt{P2PK} value barely moves at all. Transactions changed format within a few years of SegWit, but
+value did not, so migration measured in transactions will look faster than migration measured in value. The dormant
+\texttt{P2PK} stock, mostly early mining rewards, almost never moved to protected outputs around the milestones,
+and BIP~361's authors know of no rescue protocol for it.
+
+\textbf{Holders moved more coins around the milestones, but not measurably more of them to safety.} Total dormant
+spending of reused-key outputs rose after three milestones, and dormant Taproot spending after the BIP~361 merge,
+while protective spending showed no change that survives correction. After the merge, most of the dormant Taproot
+value that reached hash-based outputs went to keys that were already public. Moving coins is not the same as
+protecting them.
+
+\textbf{The constructions that need no soft fork are a fallback with conditions.} They work on mainnet today, but
+each spend executes ECDSA checks, and \NfDoubleSpentLocks{} one-time locks have already been spent more than once on
+mainnet. A sunset that tightens ECDSA verification would need to say how it treats these checks, and any payment that
+reaches a spent lock can be recovered only by breaking the one-time bound.
+
+\subsection{Post-cut observation: 1--13 December 2026}
+\label{sec:postcut}
+
+Immediately after our \PinDate{} primary cut, the U.S.\ National Security Agency urged an immediate push toward
+post-quantum cryptography on 2~December~\cite{nsa2026pqc}, followed by Bitcoin developer priority and upgrade-design
+statements on 3 and 7~December~\cite{delving2026joint,poinsot2026design}. To check whether those events shifted the
+exposed stock, we extend our exact key-level checkpoint across the \PcDays{} full UTC days from 1 to \PcDate{}
+(block~\PcTip{}), keeping this check strictly descriptive and outside the pre-registered tests (Table~\ref{tab:postcut}).
+
+\textbf{The exposed stock fell sharply, driven almost entirely by large outputs in reused hash-based formats.} After
+standing at \PcDecOneExpShare\% on 1~December, the exposed stock fell by \PcDecNineDropBtc~BTC through 9~December
+(block~\PcDecNineTip{}, \PcDecNineExpShare\%) and by \PcDropBtc~BTC (\PcDropPp{}~percentage points) through \PcDate{},
+ending at \PcExpMBtc~million~BTC (\PcExpShare\% of the supply). Reused hash-based formats accounted for
+\PcHashDropBtc~BTC (\PcHashShareOfDrop\%) of the net decline, led by \texttt{P2SH} (\PcShDropBtc~BTC) and
+\texttt{P2PKH} (\PcPkhDropBtc~BTC). Outputs of at least \RefBandHi~BTC accounted for \PcGeHundredDropBtc~BTC
+(\PcGeHundredShareOfDrop\% of the drop), lowering the exposed share of that size band from \BandGeHundredExpOfBand\%
+to \PcGeHundredExpOfBand\%, whereas outputs below \RefBandLo~BTC fell by \PcLtOneDropBtc~BTC (\PcLtOneShareOfDrop\%).
+
+\textbf{Early \texttt{P2PK} and dormant coins barely moved, and late \texttt{P2TR} outflows coincide with a wallet
+disclosure.} \texttt{P2PK} fell by \PcPkDropBtc~BTC (\PcPkDropPct\%), consisting almost entirely of
+\PcPkCbOutputs{} coinbase outputs of \RefSubsidyInitialBtc~BTC from 2009--2010 (\PcPkCbBtc~BTC), \PcPkCbFreshPct\% of whose value went
+to fresh hash-based outputs (\PcPkCbWshPct\% \texttt{P2WSH}, \PcPkCbWpkhPct\% \texttt{P2WPKH}); \PcPkRemPct\% of
+\texttt{P2PK} (\PcPkMBtc~million~BTC) remained unspent. \texttt{P2TR} fell by \PcTrDropBtc~BTC (\PcTrDropPct\%):
+\PcTrPreLedgerDropBtc~BTC through 9~December and \PcTrPostLedgerDropBtc~BTC during 10--13~December, after an unrelated
+10~December hardware-wallet Taproot key-reuse disclosure prevents attributing late \texttt{P2TR} outflows solely to
+post-quantum concern. Even after this wave, \PcDormMBtc~million~BTC of the remaining exposed stock (\PcDormOfExp\%)
+had not moved for a year.
+
+Together with our study of wallet vulnerability disclosures~\cite{kumar2026coldstorage}, the post-cut check sharpens
+both lessons of the primary series: distant technical milestones drew no detectable move to fresh keys, whereas an
+acute advisory coincided with rapid rotation of large reused hash-based holdings, showing both that address-reuse
+exposure can shrink without a soft fork and that roughly a third of the supply stays behind.
+
+\input{tables/table_postcut}
+
+\input{sections/discussion_limits}

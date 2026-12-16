@@ -1,0 +1,63 @@
+\pdfoutput=1
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage[hyphens]{url}
+\usepackage{hyperref}
+
+\input{numbers}
+
+\newcommand{\PaperTitle}{Who Moves Before the Sunset?}
+\newcommand{\PaperSubtitle}{Evidence from Bitcoin's Quantum-Exposed Supply, 2009--2026}
+
+\hypersetup{pdftitle={\PaperTitle{} \PaperSubtitle}, pdfauthor={Saurabh Kumar, Marisha Sahay}}
+
+\begin{document}
+
+\title{\PaperTitle\\
+{\LARGE \PaperSubtitle}}
+
+\author{
+\IEEEauthorblockN{Saurabh Kumar, Marisha Sahay}
+\IEEEauthorblockA{Bitcoin Data Labs\\
+\{sorukumar, marishasahay\}@bitcoindatalabs.org}
+}
+
+\maketitle
+\thispagestyle{plain}
+\pagestyle{plain}
+
+\begin{abstract}
+\input{sections/abstract}
+\end{abstract}
+
+\begin{IEEEkeywords}
+Bitcoin, post-quantum cryptography, cryptographic migration, public-key exposure, elliptic-curve cryptography,
+output types, survival analysis, difference-in-differences, measurement
+\end{IEEEkeywords}
+
+\input{sections/introduction}
+\input{sections/background}
+\input{sections/data}
+\input{sections/methods}
+\section{Results}
+\label{sec:results}
+\input{sections/results_validation}
+\input{sections/results_series}
+\input{sections/results_survival}
+\input{sections/results_milestones}
+\input{sections/results_exits}
+\input{sections/results_nofork}
+\input{sections/discussion}
+\input{sections/conclusion}
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}

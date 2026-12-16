@@ -1,0 +1,59 @@
+\subsection{The exposed stock, 2009--2026}
+\label{sec:res:series}
+
+\textbf{A little over a third of the supply sat in outputs whose key was already on the ledger.} At the cut, the
+exposed stock held \ExpBtc~BTC, \ExpShare\% of the supply. Outputs whose level cannot be determined add
+\UndetBtc~BTC; counting them as exposed would raise the share to \CeilShare\%. Because our matching misses some
+routes (Section~\ref{sec:limits}), the share is a lower bound for on-chain exposure. The remaining \OnSpendShare\% of the supply is exposed only while
+its own spend waits for confirmation.
+
+\textbf{Most of the exposed value sits behind hashes, not in formats that publish keys.} Hash-based outputs whose key or
+script was already public hold \ExpHashMBtc~million~BTC, \ExpHashOfExp\% of the stock. \texttt{P2WPKH} is the largest
+part, with \ExpWpkhMBtc~million~BTC, ahead of \texttt{P2PK} with \ExpPkMBtc~million (Fig.~\ref{fig:stock}a).
+\texttt{P2TR} holds \ExpTrMBtc~million. Within the hash-based formats, \ExpPkhOfType\% of the value in \texttt{P2PKH}
+outputs is exposed, and \ExpWshOfType\% of the value in \texttt{P2WSH} outputs.
+
+\textbf{The exposed share fell until 2021 and has risen since.} It stood at \ExpShareDecNine\% at the end
+of 2009, when nearly every output paid a public key, and reached its low of \ExpShareMin\% in \ExpShareMinMonth{}
+(Fig.~\ref{fig:stock}b). It has climbed back since then; Bitcoin Years' address-level series shows the same low and
+rise~\cite{bitcoinyears2026}. Between the end of 2023 and the cut, the exposed stock grew by \ExpChgMBtc~million~BTC
+while the supply grew by \SupplyChgMBtc~million.
+
+\textbf{The rise is in reused SegWit outputs, not in formats that publish keys.} Over those
+\FlowMonths{} months, exposed \texttt{P2WPKH} value grew by \ExpChgWpkhMBtc~million~BTC and exposed \texttt{P2WSH}
+value by \ExpChgWshMBtc~million. \texttt{P2TR} added \ExpChgTrMBtc~million. Exposed \texttt{P2PKH} and \texttt{P2SH}
+value fell by \ExpDropPkhMBtc{} and \ExpDropShMBtc~million. Unspent \texttt{P2PKH} value fell by
+\UnspDropPkhMBtc~million in the same period, while unspent \texttt{P2WPKH} value grew by \UnspChgWpkhMBtc~million.
+Exposure fell in the legacy formats, and grew by more in the SegWit formats.
+
+\textbf{The stock grows through outputs exposed in place, not through new payments to public keys.} The flows are
+what the key-level series adds. From January 2024 to November 2026, \FlowCMBtc~million~BTC entered the stock at
+creation, \FlowCHashShare\% of it as payments to hash-based keys or scripts that were already public, and
+\FlowXMBtc~million~BTC left it (Fig.~\ref{fig:flows}). Exposed value spent exceeded value exposed at creation by
+\FlowXMinusCMBtc~million~BTC. The stock grew because \FlowRMBtc~million~BTC became exposed after creation, when the key
+or script an unspent output commits to appeared elsewhere on the ledger, for example in the spend of another output
+paying the same key.
+
+\textbf{The stock turns over fast, but its dormant core does not.} Only \FlowXDormMBtc~million~BTC of the outflow had
+been unspent for a year. At the cut, \ExpDormMBtc~million~BTC of the exposed stock, \ExpDormOfExp\%, had not moved for
+at least a year, and \FlowRDormMBtc~million~BTC of dormant value had become exposed in place since January 2024.
+
+\textbf{Large outputs carry most of the exposed value.} Outputs of at least \RefBandHi~BTC hold
+\BandGeHundredExpMBtc~million~BTC of the stock, \BandGeHundredOfExp\% of it, and \BandGeHundredExpOfBand\% of all
+value in outputs of that size is exposed.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig1_exposed_stock}
+\caption{(a) Exposed stock at each month end by output type, under BIP~362's \texttt{EXPOSED\_AT\_REST} level.
+(b) The exposed stock as a share of the supply, and the part of it held in outputs unspent for at least a year.}
+\label{fig:stock}
+\end{figure*}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig2_flows}
+\caption{Monthly flows into and out of the exposed stock from 2017: value exposed at creation ($C$), value exposed
+after creation ($R$), and exposed value spent ($X$), all and dormant only. Symmetric log scale.}
+\label{fig:flows}
+\end{figure}

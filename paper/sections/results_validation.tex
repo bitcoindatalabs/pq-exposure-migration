@@ -1,0 +1,25 @@
+\subsection{Validation against independent counts}
+\label{sec:res:validation}
+
+\textbf{Our key-level count reproduces the published counts.} duncan0k, who also wrote BIP~362, notes that this
+reference count differs from the draft's \texttt{EXPOSED\_AT\_REST} level in both directions~\cite{duncan2026delving};
+it is a check on the matching, not a BIP~362 count. At block \PinDuncan{} the unspent value of each output
+type equals duncan0k's to the cent, except bare multisignature, which differs by less than a hundredth of a
+bitcoin (Table~\ref{tab:crosscheck}). Our exposed total is \XcDuncanOursBtc~BTC against duncan0k's
+\RefDuncanExposedBtc~BTC, a gap of \XcDuncanGapBtc~BTC or \XcDuncanGapPct\%. The type rows where we count less, \XcGrossShortBtc~BTC in all,
+fit the two limits of our index; the \texttt{P2WSH} row, where we count more, fits our matching of scripts across
+forms. We have not attributed the gap exactly. At block \PinShrid, our \texttt{P2PK}, \texttt{P2TR} and bare-multisignature
+totals equal those of a second, address-level count~\cite{shridlock2026delving}, and our total under the same
+address-level rule exceeds that count's stated floor by \XcShridGapBtc~BTC (\XcShridGapPct\%). On 30 November, the
+address-level series of Bitcoin Years reports \RefBYearsNovThirtyBtc~BTC~\cite{bitcoinyears2026}; our address-level
+count at block \PinTip{} is \XcNovAddrBtc~BTC.
+
+\textbf{Matching keys, not addresses, adds little value but closes known gaps.} At block \PinDuncan, the full rule adds
+\XcKeyUpliftBtc~BTC in \XcKeyUpliftOutputs{} outputs over counting only addresses that have themselves been spent
+from. Filtering Taproot script keys to those followed by a signature-checking opcode changes the count by
+\XcTapFilterOutputs{} outputs (\XcTapFilterBtc~BTC), and matching revealed leaf scripts against \texttt{P2SH} and
+\texttt{P2WSH} commitments adds \XcTapCrossOutputs{} output. At block \PinSec, \XcWhaleShare\% of the value in outputs
+of at least \RefBandHi~BTC is exposed under the full rule and \XcWhaleShareAddr\% under the address-level rule, which
+reproduces our earlier estimate from address reuse alone~\cite{kumar2026coldstorage}.
+
+\input{tables/table_crosscheck}

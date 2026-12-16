@@ -1,0 +1,40 @@
+\subsection{No-soft-fork constructions on mainnet}
+\label{sec:res:nofork}
+
+\textbf{The three constructions work on mainnet, at a scale too small to matter for exposure.} From block
+\RefRqFiveStart{} to block \PinRqFive{} (\PcDate{}) we find \NfBareOutputs{} bare nonstandard outputs that match the
+QSB, PQB and PQSB-legacy scripts and \NfSegwitSpends{} spends of PQSB-segwit locks across \NfDistinctWshLengths{}
+witness-script lengths through standard \texttt{P2WSH} relay (Table~\ref{tab:nofork}). Together they carried
+\NfTotalBtc~BTC. The first PQSB-segwit spend is in block \NfFirstSegwitHeight; activity peaked on 8 and 9~December
+with \NfDecEightSpends{} and \NfDecNineSpends{} spends (\NfDecEightNineSpends{} across those two days). The spends
+used \NfSegwitVbytes{}~vB, about \NfBlockEquiv{} full blocks, to move \NfSegwitBtc~BTC; the median input was
+\NfSegwitMedianSats~satoshi.
+
+\textbf{Each PQSB-segwit spend uses the full opcode budget, and every spend executes ECDSA checks.} Every PQSB-segwit
+spend sits at Bitcoin's consensus limit of \NfOpLimit{} counted operations (including a variant that reaches \NfOpLimit{} through the counted keys of \texttt{OP\_CHECKMULTISIGVERIFY}). Every script in the census contains
+signature-checking opcodes, and every spend executed them:
+the constructions read the transaction digest through \texttt{OP\_CHECKSIG}, and the hybrid variants add an ordinary
+signature. In PQSB, the keys that the distance puzzle checks are computed for each spend from its digest.
+
+\textbf{That puts them in the path of both sunset phases.} BIP~361's Phase~A permits sends only to post-quantum output
+types, so it would stop the creation of new locks of all three kinds, which are \texttt{P2WSH} or bare scripts. Its
+Phase~B tightens the verification of ECDSA and Schnorr signatures behind a rescue protocol in which the holder proves
+knowledge an attacker would lack~\cite{bip361}. The draft does not say how that applies to signature checks used for
+introspection. A PQSB holder's secrets can all come from one seed~\cite{espresso2026pqsb}, but the keys that the
+distance puzzle checks are computed from the transaction digest and nobody holds their private keys, so a proof of
+how a key was derived does not apply to them. A sunset that keeps these constructions spendable would need to say so.
+
+\textbf{The one-time property has already been broken in use.} Across the \NfDistinctLocks{} distinct PQSB-segwit
+locks spent by block \PinRqFive{}, \NfDoubleSpentLocks{} locks were spent more than once (\NfRepeatSpends{} repeat
+spends, with one lock spent \NfMaxSpendsLock{} times). Each repeat spend publishes a second set of openings for the
+same hash commitments, which the construction's authors note breaks its forgery bound~\cite{espresso2026pqsb}. In
+addition, \NfReusedLocks{} locks were paid more than once, leaving \NfReusePayments{} unspent outputs
+(\NfReuseSats~satoshi), \NfReuseAfterSpend{} of which arrived after the lock's first spend. Under BIP~362, those
+outputs are \texttt{EXPOSED\_AT\_REST}, and the \NfBareUnspent{} bare outputs still unspent are \texttt{UNDETERMINED}.
+
+\textbf{Where the value went.} The transactions that spent PQSB-segwit locks created \NfDestNonOpret{} outputs other
+than \texttt{OP\_RETURN}; \NfDestTr{} of them (\NfDestTrShare\%) are \texttt{P2TR}, whose key is on the ledger from
+the moment it is created. \texttt{P2TR} outputs also received \NfDestTrValShare\% of the non-\texttt{OP\_RETURN}
+output value, ahead of \texttt{P2WPKH} at \NfDestWpkhValShare\%.
+
+\input{tables/table_nofork}

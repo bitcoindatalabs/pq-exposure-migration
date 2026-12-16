@@ -1,0 +1,55 @@
+\subsection{Reaction to milestones}
+\label{sec:res:milestones}
+
+\textbf{No pre-registered test shows a change in protective outflows that survives correction.} After Holm's
+correction, \MsHolmRejections{} of the \MsTests{} primary tests reject the null of no change
+(Table~\ref{tab:milestones}, Fig.~\ref{fig:milestones}). The design detects only large changes: across the cells it
+can estimate, the minimum detectable increase at 80\% power ranges from \MsMdeMin\% to \MsMdeMax\%. The intervals are
+wide too, with upper ends reaching a ratio of \MsCiHiMax, so these results do not rule out increases of that size.
+
+\textbf{Dormant \texttt{P2PK} coins almost never moved to protected outputs.} In each of the four primary
+\texttt{P2PK} windows, dormant \texttt{P2PK} value reached a fresh hash-based output on at most \MsPkMaxDays{} days.
+The estimator still returns numbers for such series, but they are driven by one or two transactions, so we report
+the \MsSparseCells{} \texttt{P2PK} cells as too sparse to estimate. We set this reporting rule after seeing the first
+estimates; the estimates themselves are in the released data. The result matches the survival analysis: the dormant
+\texttt{P2PK} stock is mostly early mining rewards that have never moved.
+
+\textbf{Dormant Taproot coins moved more after the BIP~361 merge, but within the range of quiet periods.} The
+difference-in-differences ratio for dormant \texttt{P2TR} is \MsBipTrRatio{} ($p = \MsBipTrP$), and \MsBipTrHolm{}
+after Holm's correction. In \PbTrBipCount{} of \PbTrN{} placebo windows without a dated event, the \texttt{P2TR}
+estimate moved at least as far.
+
+\textbf{The joint window around Babbush et al.\ and the BIP~361 merge shows the largest change, but not a robust
+one.} Protective outflows of dormant Taproot coins rose by a ratio of \MsJointTrRatio{} against the control (95\%
+interval \MsJointTrLo--\MsJointTrHi, $p = \MsJointTrP$), above the cell's minimum detectable increase of
+\MsJointTrMde\%. Mean daily protective value went from \MsJointTrPreBtc~BTC to \MsJointTrPostBtc~BTC. Three checks
+weaken it. The joint window was registered in advance but is not in the Holm family; adding it would give an
+adjusted $p$ of \MsJointTrHolmThirteen. The regression of the daily log ratio with Newey--West errors gives
+\MsJointTrHacRatio{} ($p = \MsJointTrHacP$). And in \PbJointTrCount{} of \PbJointTrN{} placebo windows of the same
+length, the estimate moved at least as far. The ratio stays above one on a fixed cohort of coins already dormant
+when the window opened (\RbJointTrFixedRatio) and with the daily price return as a covariate
+(\RbJointTrPriceRatio), but falls to \RbJointTrDropTenRatio{} without the ten largest transactions.
+
+\textbf{Total dormant spending moved more than protective spending.} Among the secondary outcomes, which are not
+corrected for multiple testing, \ScSigCount{} of \ScCells{} cells have $p < 0.05$, \ScVinSigCount{} of them rises in total dormant spending
+(Table~\ref{tab:secondary}). Total
+dormant spending of reused-key outputs rose relative to the control after the NIST standards (\ScNistRhVinRatio,
+$p = \ScNistRhVinP$) and after Babbush et al.\ (\ScBabbushRhVinRatio, $p = \ScBabbushRhVinP$); after the BIP~361
+merge it rose for reused-key outputs (\ScBipRhVinRatio) and for dormant \texttt{P2TR} (\ScBipTrVinRatio). Protective
+spending of the same classes did not rise significantly: holders moved more coins around these dates, but not
+measurably more of them to fresh keys. The week-one windows show no significant change. Of the two dates added
+after we had seen monthly aggregates, the first public sunset proposal shows a protective ratio of \XpSunsetRhRatio{}
+($p = \XpSunsetRhP$) for reused-key outputs, which falls to \RbSunsetRhDropTenRatio{} without its ten largest
+transactions; we report it as exploratory and not robust.
+
+\input{tables/table_milestones}
+\input{tables/table_secondary}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig4_milestones}
+\caption{Difference-in-differences ratios of protective outflows (post over pre, treated over control) at the four
+pre-registered milestones and the joint window, with moving-block bootstrap 95\% intervals; dotted marks show each
+cell's minimum detectable increase. \texttt{P2PK} cells are too sparse to estimate and are omitted. Log scale.}
+\label{fig:milestones}
+\end{figure*}

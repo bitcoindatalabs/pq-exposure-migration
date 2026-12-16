@@ -1,0 +1,47 @@
+{
+  "btc_usd_daily": {
+    "file": "data/external/btc_usd_daily.csv",
+    "first_day": "2010-07-18",
+    "last_day": "2026-12-01",
+    "rows": 5981,
+    "sha256": "cea0bed8bfb63beca4cde07ef872e9f14cdc550661849e32388a6186a08fcde5",
+    "source": "Coin Metrics Community API v4 (PriceUSD, 1d, CC BY-NC 4.0; not redistributed)"
+  },
+  "daily_chain_controls": {
+    "file": "data/frozen/daily_chain_controls.csv",
+    "first_day": "2009-01-03",
+    "last_day": "2026-11-30",
+    "rows": 6536,
+    "sha256": "414e7701368ee07454c152203f5ecb520c8db426845497bf485392595589d4d2"
+  },
+  "estimator_parity": {
+    "ols_hac_did": 1.956158,
+    "parity_pass": true,
+    "ppml_fee_did": 2.0,
+    "synthetic_true_did": 2.0
+  },
+  "events_json_sha256": "1638ab0568799b59b4b0900c6c2af280b43c6c811065efba2e60aea89373cd72",
+  "pins": {
+    "chain_manifest_seq": 47,
+    "chain_manifest_sha256": "19112d479962ea76adddc7c836e099c2e42f120b0e438c71a0eb873b48b539cd",
+    "keys_manifest_seq": 10,
+    "keys_manifest_sha256": "da581278090b51e18559dd5a466c2e357ad9fe6f05f2a9255b2272788f9ee5d1",
+    "keys_tip": 979350,
+    "probe04_csv_parity": {
+      "probe_04_p2tr_destinations_monthly.csv": {
+        "match": true,
+        "sha256": "07564628ffb975a93a619d847cf0f5301e807cd280c3177ef3f75902161bde92"
+      },
+      "probe_04_pq_monthly_velocity.csv": {
+        "match": true,
+        "sha256": "31e862499386c2d79523cde4b74951a556425d5f7e92b623000a33f37afa05ad"
+      },
+      "probe_04_pq_whale_exposure.csv": {
+        "match": true,
+        "sha256": "56c1e5dafbae931b6e77e111e24e0aad980d0248fb3efc5f8475bc5e8a390538"
+      }
+    },
+    "utxo_977301_sha256": "e8e5e0d4832ff632cbd4fb5b9cf556915c898f5329dd3d94957e8db5613cadf6"
+  },
+  "stage": "00_frozen_extracts"
+}

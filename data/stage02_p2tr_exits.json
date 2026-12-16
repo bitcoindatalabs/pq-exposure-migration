@@ -1,0 +1,2294 @@
+{
+ "baseline_2024_01_2026_04": {
+  "allocated_btc_check": 39682.03365568,
+  "clusters_common_input": {
+   "clusters": 336332,
+   "hhi": 0.032488,
+   "top1_share": 0.126431,
+   "top3_share": 0.292904,
+   "top5_share": 0.333797
+  },
+  "clusters_common_input_and_funding": {
+   "clusters": 248813,
+   "hhi": 0.034352,
+   "top1_share": 0.126431,
+   "top3_share": 0.292904,
+   "top5_share": 0.361757
+  },
+  "coinjoin_like_excluded": {
+   "btc": 150.602076,
+   "txs": 8190
+  },
+  "destination_btc_value_weighted": {
+   "multisig": 0.00117053,
+   "other": 6.28e-06,
+   "p2pk": 1.508e-05,
+   "p2pkh": 1373.19849234,
+   "p2sh": 2035.66385248,
+   "p2tr": 30609.05999348,
+   "p2wpkh": 5093.8967979,
+   "p2wsh": 570.21332759
+  },
+  "destination_share_value_weighted": {
+   "multisig": 0.0,
+   "other": 0.0,
+   "p2pk": 0.0,
+   "p2pkh": 0.034605,
+   "p2sh": 0.051299,
+   "p2tr": 0.771358,
+   "p2wpkh": 0.128368,
+   "p2wsh": 0.01437
+  },
+  "dormant_p2tr_btc": 39682.034481,
+  "dormant_p2tr_inputs": 13249088,
+  "fresh_key_test": {
+   "fresh_as_of_spend_day_btc": 3525.91444275,
+   "fresh_as_of_spend_day_share_of_hash": 0.388617,
+   "fresh_through_cut_btc": 1450.62446059,
+   "fresh_through_cut_share_of_hash": 0.159884,
+   "to_hash_type_btc": 9072.9724703
+  },
+  "single_type_spend_btc": {
+   "mixed": 13212.08877348,
+   "other": 0.0,
+   "p2pkh": 654.45194222,
+   "p2sh": 989.47529977,
+   "p2tr": 21107.22109895,
+   "p2wpkh": 3527.32841811,
+   "p2wsh": 191.46894847
+  },
+  "txs": 688452
+ },
+ "cut_height": 978255,
+ "definitions": {
+  "allocation": "each transaction's dormant-P2TR input value split over all its non-OP_RETURN outputs by value",
+  "clusters": "connected components over the transactions' input scriptPubKeys (A) and, in addition, their inputs' funding transactions (B); concentration is over dormant-P2TR BTC",
+  "coinjoin_like": "n_in >= 5 and >= 3 outputs of one identical value >= 10000 sat (excluded before clustering)",
+  "dormant": ">= 365 UTC days between creation and spend day",
+  "fresh": "hash-type destination output whose key/script is not revealed on chain by the end of the spend day (primary) or through block 978,255 (strict)"
+ },
+ "elapsed_s": 25.1,
+ "focus_2026_05_2026_11": {
+  "allocated_btc_check": 29078.01512086,
+  "clusters_common_input": {
+   "clusters": 118161,
+   "hhi": 0.043367,
+   "top1_share": 0.114029,
+   "top3_share": 0.29269,
+   "top5_share": 0.442322
+  },
+  "clusters_common_input_and_funding": {
+   "clusters": 94087,
+   "hhi": 0.043609,
+   "top1_share": 0.114029,
+   "top3_share": 0.29269,
+   "top5_share": 0.442322
+  },
+  "coinjoin_like_excluded": {
+   "btc": 2760.12336039,
+   "txs": 1886
+  },
+  "destination_btc_value_weighted": {
+   "multisig": 0.00033385,
+   "other": 0.00116044,
+   "p2pk": 0.0,
+   "p2pkh": 610.51853848,
+   "p2sh": 454.25025563,
+   "p2tr": 10842.40097162,
+   "p2wpkh": 16892.1630958,
+   "p2wsh": 278.68076504
+  },
+  "destination_share_value_weighted": {
+   "multisig": 0.0,
+   "other": 0.0,
+   "p2pk": 0.0,
+   "p2pkh": 0.020996,
+   "p2sh": 0.015622,
+   "p2tr": 0.372873,
+   "p2wpkh": 0.580926,
+   "p2wsh": 0.009584
+  },
+  "dormant_p2tr_btc": 29078.01521643,
+  "dormant_p2tr_inputs": 3764004,
+  "fresh_key_test": {
+   "fresh_as_of_spend_day_btc": 6862.46684385,
+   "fresh_as_of_spend_day_share_of_hash": 0.376322,
+   "fresh_through_cut_btc": 5551.10886069,
+   "fresh_through_cut_share_of_hash": 0.30441,
+   "to_hash_type_btc": 18235.61265495
+  },
+  "single_type_spend_btc": {
+   "mixed": 4045.40696901,
+   "other": 0.00115753,
+   "p2pkh": 286.43500076,
+   "p2sh": 273.09062769,
+   "p2tr": 8062.44849987,
+   "p2wpkh": 16301.89975571,
+   "p2wsh": 108.73320586
+  },
+  "txs": 219237
+ },
+ "monthly": {
+  "2024-01": {
+   "allocated_btc_check": 674.79799297,
+   "clusters_common_input": {
+    "clusters": 1462,
+    "hhi": 0.205547,
+    "top1_share": 0.442953,
+    "top3_share": 0.541841,
+    "top5_share": 0.597403
+   },
+   "clusters_common_input_and_funding": {
+    "clusters": 1342,
+    "hhi": 0.20616,
+    "top1_share": 0.442953,
+    "top3_share": 0.541841,
+    "top5_share": 0.600421
+   },
+   "coinjoin_like_excluded": {
+    "btc": 0.0,
+    "txs": 0
+   },
+   "destination_btc_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 44.42375946,
+    "p2sh": 34.55196866,
+    "p2tr": 474.45574001,
+    "p2wpkh": 119.07230254,
+    "p2wsh": 2.29422229
+   },
+   "destination_share_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 0.065833,
+    "p2sh": 0.051203,
+    "p2tr": 0.703108,
+    "p2wpkh": 0.176456,
+    "p2wsh": 0.0034
+   },
+   "dormant_p2tr_btc": 674.79806297,
+   "dormant_p2tr_inputs": 3999,
+   "fresh_key_test": {
+    "fresh_as_of_spend_day_btc": 66.45730911,
+    "fresh_as_of_spend_day_share_of_hash": 0.331719,
+    "fresh_through_cut_btc": 19.3191677,
+    "fresh_through_cut_share_of_hash": 0.096431,
+    "to_hash_type_btc": 200.34225296
+   },
+   "single_type_spend_btc": {
+    "mixed": 479.32188297,
+    "other": 0.0,
+    "p2pkh": 24.92621602,
+    "p2sh": 10.81027073,
+    "p2tr": 58.94579427,
+    "p2wpkh": 100.19805717,
+    "p2wsh": 0.59584181
+   },
+   "txs": 1483
+  },
+  "2024-02": {
+   "allocated_btc_check": 554.89081649,
+   "clusters_common_input": {
+    "clusters": 3030,
+    "hhi": 0.223202,
+    "top1_share": 0.468597,
+    "top3_share": 0.51624,
+    "top5_share": 0.553652
+   },
+   "clusters_common_input_and_funding": {
+    "clusters": 2878,
+    "hhi": 0.223431,
+    "top1_share": 0.468597,
+    "top3_share": 0.51624,
+    "top5_share": 0.553652
+   },
+   "coinjoin_like_excluded": {
+    "btc": 0.04330491,
+    "txs": 9
+   },
+   "destination_btc_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 17.88462085,
+    "p2sh": 29.02169433,
+    "p2tr": 358.81053391,
+    "p2wpkh": 66.25134679,
+    "p2wsh": 82.92262061
+   },
+   "destination_share_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 0.032231,
+    "p2sh": 0.052302,
+    "p2tr": 0.646633,
+    "p2wpkh": 0.119395,
+    "p2wsh": 0.14944
+   },
+   "dormant_p2tr_btc": 554.89081649,
+   "dormant_p2tr_inputs": 7274,
+   "fresh_key_test": {
+    "fresh_as_of_spend_day_btc": 130.46715271,
+    "fresh_as_of_spend_day_share_of_hash": 0.665376,
+    "fresh_through_cut_btc": 26.25554154,
+    "fresh_through_cut_share_of_hash": 0.133902,
+    "to_hash_type_btc": 196.08028258
+   },
+   "single_type_spend_btc": {
+    "mixed": 422.77459178,
+    "other": 0.0,
+    "p2pkh": 10.53329999,
+    "p2sh": 13.97291976,
+    "p2tr": 46.82117793,
+    "p2wpkh": 53.43290999,
+    "p2wsh": 7.35591704
+   },
+   "txs": 3550
+  },
+  "2024-03": {
+   "allocated_btc_check": 509.70769072,
+   "clusters_common_input": {
+    "clusters": 8095,
+    "hhi": 0.034672,
+    "top1_share": 0.117877,
+    "top3_share": 0.263301,
+    "top5_share": 0.360419
+   },
+   "clusters_common_input_and_funding": {
+    "clusters": 7366,
+    "hhi": 0.03495,
+    "top1_share": 0.117877,
+    "top3_share": 0.263301,
+    "top5_share": 0.360419
+   },
+   "coinjoin_like_excluded": {
+    "btc": 0.64640799,
+    "txs": 73
+   },
+   "destination_btc_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 71.45685863,
+    "p2sh": 30.48778878,
+    "p2tr": 279.17837086,
+    "p2wpkh": 118.26199776,
+    "p2wsh": 10.32267469
+   },
+   "destination_share_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 0.140192,
+    "p2sh": 0.059814,
+    "p2tr": 0.547723,
+    "p2wpkh": 0.232019,
+    "p2wsh": 0.020252
+   },
+   "dormant_p2tr_btc": 509.70769072,
+   "dormant_p2tr_inputs": 18947,
+   "fresh_key_test": {
+    "fresh_as_of_spend_day_btc": 127.07526128,
+    "fresh_as_of_spend_day_share_of_hash": 0.551233,
+    "fresh_through_cut_btc": 10.32615073,
+    "fresh_through_cut_share_of_hash": 0.044793,
+    "to_hash_type_btc": 230.52931986
+   },
+   "single_type_spend_btc": {
+    "mixed": 330.78328646,
+    "other": 0.0,
+    "p2pkh": 29.80598198,
+    "p2sh": 14.0056315,
+    "p2tr": 57.80895991,
+    "p2wpkh": 75.43176323,
+    "p2wsh": 1.87206764
+   },
+   "txs": 10567
+  },
+  "2024-04": {
+   "allocated_btc_check": 343.74704808,
+   "clusters_common_input": {
+    "clusters": 3770,
+    "hhi": 0.029992,
+    "top1_share": 0.108481,
+    "top3_share": 0.225794,
+    "top5_share": 0.30449
+   },
+   "clusters_common_input_and_funding": {
+    "clusters": 3144,
+    "hhi": 0.030143,
+    "top1_share": 0.108481,
+    "top3_share": 0.225794,
+    "top5_share": 0.30449
+   },
+   "coinjoin_like_excluded": {
+    "btc": 2.48853725,
+    "txs": 196
+   },
+   "destination_btc_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 92.78863398,
+    "p2sh": 48.40734723,
+    "p2tr": 146.7913611,
+    "p2wpkh": 52.09957435,
+    "p2wsh": 3.66013142
+   },
+   "destination_share_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 0.269933,
+    "p2sh": 0.140823,
+    "p2tr": 0.427033,
+    "p2wpkh": 0.151564,
+    "p2wsh": 0.010648
+   },
+   "dormant_p2tr_btc": 343.74704808,
+   "dormant_p2tr_inputs": 12234,
+   "fresh_key_test": {
+    "fresh_as_of_spend_day_btc": 72.95854623,
+    "fresh_as_of_spend_day_share_of_hash": 0.370431,
+    "fresh_through_cut_btc": 25.59055768,
+    "fresh_through_cut_share_of_hash": 0.129931,
+    "to_hash_type_btc": 196.95568698
+   },
+   "single_type_spend_btc": {
+    "mixed": 170.16068765,
+    "other": 0.0,
+    "p2pkh": 80.97679347,
+    "p2sh": 33.23895955,
+    "p2tr": 30.290287,
+    "p2wpkh": 28.48400627,
+    "p2wsh": 0.59631414
+   },
+   "txs": 6642
+  },
+  "2024-05": {
+   "allocated_btc_check": 1387.51569626,
+   "clusters_common_input": {
+    "clusters": 2999,
+    "hhi": 0.528644,
+    "top1_share": 0.721172,
+    "top3_share": 0.824278,
+    "top5_share": 0.858894
+   },
+   "clusters_common_input_and_funding": {
+    "clusters": 2631,
+    "hhi": 0.528673,
+    "top1_share": 0.721172,
+    "top3_share": 0.824278,
+    "top5_share": 0.858894
+   },
+   "coinjoin_like_excluded": {
+    "btc": 0.88328583,
+    "txs": 93
+   },
+   "destination_btc_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 41.73885954,
+    "p2sh": 10.41022343,
+    "p2tr": 1098.11900906,
+    "p2wpkh": 218.52199649,
+    "p2wsh": 18.72560774
+   },
+   "destination_share_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 0.030082,
+    "p2sh": 0.007503,
+    "p2tr": 0.791428,
+    "p2wpkh": 0.157492,
+    "p2wsh": 0.013496
+   },
+   "dormant_p2tr_btc": 1387.51569626,
+   "dormant_p2tr_inputs": 19129,
+   "fresh_key_test": {
+    "fresh_as_of_spend_day_btc": 186.6815818,
+    "fresh_as_of_spend_day_share_of_hash": 0.645072,
+    "fresh_through_cut_btc": 115.61426166,
+    "fresh_through_cut_share_of_hash": 0.399501,
+    "to_hash_type_btc": 289.3966872
+   },
+   "single_type_spend_btc": {
+    "mixed": 1105.22376054,
+    "other": 0.0,
+    "p2pkh": 33.91252452,
+    "p2sh": 7.43453984,
+    "p2tr": 30.82230633,
+    "p2wpkh": 196.78923177,
+    "p2wsh": 13.33333326
+   },
+   "txs": 4514
+  },
+  "2024-06": {
+   "allocated_btc_check": 610.51204778,
+   "clusters_common_input": {
+    "clusters": 3712,
+    "hhi": 0.125527,
+    "top1_share": 0.279061,
+    "top3_share": 0.560304,
+    "top5_share": 0.648395
+   },
+   "clusters_common_input_and_funding": {
+    "clusters": 2769,
+    "hhi": 0.125772,
+    "top1_share": 0.279061,
+    "top3_share": 0.560304,
+    "top5_share": 0.648395
+   },
+   "coinjoin_like_excluded": {
+    "btc": 0.29131857,
+    "txs": 240
+   },
+   "destination_btc_value_weighted": {
+    "multisig": 1.524e-05,
+    "other": 6.28e-06,
+    "p2pk": 1.508e-05,
+    "p2pkh": 15.02099639,
+    "p2sh": 61.04514827,
+    "p2tr": 192.1277158,
+    "p2wpkh": 339.60763553,
+    "p2wsh": 2.71051519
+   },
+   "destination_share_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 0.024604,
+    "p2sh": 0.09999,
+    "p2tr": 0.314699,
+    "p2wpkh": 0.556267,
+    "p2wsh": 0.00444
+   },
+   "dormant_p2tr_btc": 610.51204778,
+   "dormant_p2tr_inputs": 17649,
+   "fresh_key_test": {
+    "fresh_as_of_spend_day_btc": 312.32870577,
+    "fresh_as_of_spend_day_share_of_hash": 0.746512,
+    "fresh_through_cut_btc": 36.1367156,
+    "fresh_through_cut_share_of_hash": 0.086372,
+    "to_hash_type_btc": 418.38429538
+   },
+   "single_type_spend_btc": {
+    "mixed": 171.39444111,
+    "other": 0.0,
+    "p2pkh": 8.30708951,
+    "p2sh": 6.1512189,
+    "p2tr": 123.6315826,
+    "p2wpkh": 299.34362391,
+    "p2wsh": 1.68409175
+   },
+   "txs": 6541
+  },
+  "2024-07": {
+   "allocated_btc_check": 275.69730972,
+   "clusters_common_input": {
+    "clusters": 4315,
+    "hhi": 0.080828,
+    "top1_share": 0.254344,
+    "top3_share": 0.381197,
+    "top5_share": 0.472353
+   },
+   "clusters_common_input_and_funding": {
+    "clusters": 3468,
+    "hhi": 0.082195,
+    "top1_share": 0.254344,
+    "top3_share": 0.381197,
+    "top5_share": 0.472353
+   },
+   "coinjoin_like_excluded": {
+    "btc": 0.4735202,
+    "txs": 449
+   },
+   "destination_btc_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 12.54130772,
+    "p2sh": 26.09201859,
+    "p2tr": 152.50047998,
+    "p2wpkh": 81.72599729,
+    "p2wsh": 2.83750614
+   },
+   "destination_share_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 0.045489,
+    "p2sh": 0.09464,
+    "p2tr": 0.553145,
+    "p2wpkh": 0.296434,
+    "p2wsh": 0.010292
+   },
+   "dormant_p2tr_btc": 275.69731518,
+   "dormant_p2tr_inputs": 65309,
+   "fresh_key_test": {
+    "fresh_as_of_spend_day_btc": 72.44377782,
+    "fresh_as_of_spend_day_share_of_hash": 0.588033,
+    "fresh_through_cut_btc": 15.42232675,
+    "fresh_through_cut_share_of_hash": 0.125184,
+    "to_hash_type_btc": 123.19682974
+   },
+   "single_type_spend_btc": {
+    "mixed": 157.39502899,
+    "other": 0.0,
+    "p2pkh": 9.18797603,
+    "p2sh": 7.44011285,
+    "p2tr": 34.65792681,
+    "p2wpkh": 66.35449909,
+    "p2wsh": 0.66177141
+   },
+   "txs": 9353
+  },
+  "2024-08": {
+   "allocated_btc_check": 170.22718724,
+   "clusters_common_input": {
+    "clusters": 6289,
+    "hhi": 0.01893,
+    "top1_share": 0.073476,
+    "top3_share": 0.17341,
+    "top5_share": 0.230809
+   },
+   "clusters_common_input_and_funding": {
+    "clusters": 5345,
+    "hhi": 0.023217,
+    "top1_share": 0.073476,
+    "top3_share": 0.199722,
+    "top5_share": 0.270471
+   },
+   "coinjoin_like_excluded": {
+    "btc": 0.10476563,
+    "txs": 386
+   },
+   "destination_btc_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 20.98470845,
+    "p2sh": 12.77136327,
+    "p2tr": 93.7394299,
+    "p2wpkh": 35.65822315,
+    "p2wsh": 7.07346247
+   },
+   "destination_share_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 0.123275,
+    "p2sh": 0.075025,
+    "p2tr": 0.550672,
+    "p2wpkh": 0.209474,
+    "p2wsh": 0.041553
+   },
+   "dormant_p2tr_btc": 170.22719104,
+   "dormant_p2tr_inputs": 249307,
+   "fresh_key_test": {
+    "fresh_as_of_spend_day_btc": 26.17025457,
+    "fresh_as_of_spend_day_share_of_hash": 0.34215,
+    "fresh_through_cut_btc": 6.9554073,
+    "fresh_through_cut_share_of_hash": 0.090935,
+    "to_hash_type_btc": 76.48775734
+   },
+   "single_type_spend_btc": {
+    "mixed": 99.174428,
+    "other": 0.0,
+    "p2pkh": 16.23455308,
+    "p2sh": 5.30722956,
+    "p2tr": 30.64487178,
+    "p2wpkh": 17.93126418,
+    "p2wsh": 0.93484444
+   },
+   "txs": 14793
+  },
+  "2024-09": {
+   "allocated_btc_check": 831.3296092,
+   "clusters_common_input": {
+    "clusters": 4710,
+    "hhi": 0.559192,
+    "top1_share": 0.745432,
+    "top3_share": 0.818571,
+    "top5_share": 0.843495
+   },
+   "clusters_common_input_and_funding": {
+    "clusters": 3672,
+    "hhi": 0.559383,
+    "top1_share": 0.745432,
+    "top3_share": 0.818571,
+    "top5_share": 0.847536
+   },
+   "coinjoin_like_excluded": {
+    "btc": 4.16802482,
+    "txs": 634
+   },
+   "destination_btc_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 5.73631466,
+    "p2sh": 14.79570074,
+    "p2tr": 751.50558003,
+    "p2wpkh": 53.84257041,
+    "p2wsh": 5.44944336
+   },
+   "destination_share_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 0.0069,
+    "p2sh": 0.017798,
+    "p2tr": 0.90398,
+    "p2wpkh": 0.064767,
+    "p2wsh": 0.006555
+   },
+   "dormant_p2tr_btc": 831.3296092,
+   "dormant_p2tr_inputs": 159319,
+   "fresh_key_test": {
+    "fresh_as_of_spend_day_btc": 45.73344271,
+    "fresh_as_of_spend_day_share_of_hash": 0.572928,
+    "fresh_through_cut_btc": 15.94460439,
+    "fresh_through_cut_share_of_hash": 0.199747,
+    "to_hash_type_btc": 79.82402917
+   },
+   "single_type_spend_btc": {
+    "mixed": 763.53309109,
+    "other": 0.0,
+    "p2pkh": 1.80773407,
+    "p2sh": 9.11380781,
+    "p2tr": 17.59763733,
+    "p2wpkh": 38.01319371,
+    "p2wsh": 1.26414519
+   },
+   "txs": 11027
+  },
+  "2024-10": {
+   "allocated_btc_check": 217.65644307,
+   "clusters_common_input": {
+    "clusters": 4329,
+    "hhi": 0.024512,
+    "top1_share": 0.094111,
+    "top3_share": 0.208035,
+    "top5_share": 0.289022
+   },
+   "clusters_common_input_and_funding": {
+    "clusters": 3368,
+    "hhi": 0.026513,
+    "top1_share": 0.094111,
+    "top3_share": 0.208035,
+    "top5_share": 0.301554
+   },
+   "coinjoin_like_excluded": {
+    "btc": 5.14090992,
+    "txs": 471
+   },
+   "destination_btc_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 13.97445179,
+    "p2sh": 22.07913615,
+    "p2tr": 108.1066867,
+    "p2wpkh": 66.83766718,
+    "p2wsh": 6.65850126
+   },
+   "destination_share_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 0.064204,
+    "p2sh": 0.10144,
+    "p2tr": 0.496685,
+    "p2wpkh": 0.307079,
+    "p2wsh": 0.030592
+   },
+   "dormant_p2tr_btc": 217.65644307,
+   "dormant_p2tr_inputs": 148712,
+   "fresh_key_test": {
+    "fresh_as_of_spend_day_btc": 46.03110873,
+    "fresh_as_of_spend_day_share_of_hash": 0.420184,
+    "fresh_through_cut_btc": 13.98360498,
+    "fresh_through_cut_share_of_hash": 0.127646,
+    "to_hash_type_btc": 109.54975637
+   },
+   "single_type_spend_btc": {
+    "mixed": 143.92018851,
+    "other": 0.0,
+    "p2pkh": 4.7533904,
+    "p2sh": 5.94747309,
+    "p2tr": 11.2056106,
+    "p2wpkh": 50.01417355,
+    "p2wsh": 1.81560692
+   },
+   "txs": 9409
+  },
+  "2024-11": {
+   "allocated_btc_check": 1189.29672419,
+   "clusters_common_input": {
+    "clusters": 8515,
+    "hhi": 0.042202,
+    "top1_share": 0.126178,
+    "top3_share": 0.302424,
+    "top5_share": 0.385991
+   },
+   "clusters_common_input_and_funding": {
+    "clusters": 6835,
+    "hhi": 0.043839,
+    "top1_share": 0.126178,
+    "top3_share": 0.302424,
+    "top5_share": 0.399203
+   },
+   "coinjoin_like_excluded": {
+    "btc": 0.50309482,
+    "txs": 439
+   },
+   "destination_btc_value_weighted": {
+    "multisig": 7.923e-05,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 123.65906883,
+    "p2sh": 202.72613132,
+    "p2tr": 673.03766092,
+    "p2wpkh": 183.92467268,
+    "p2wsh": 5.94911122
+   },
+   "destination_share_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 0.103977,
+    "p2sh": 0.170459,
+    "p2tr": 0.565912,
+    "p2wpkh": 0.15465,
+    "p2wsh": 0.005002
+   },
+   "dormant_p2tr_btc": 1189.29672965,
+   "dormant_p2tr_inputs": 233456,
+   "fresh_key_test": {
+    "fresh_as_of_spend_day_btc": 115.51324988,
+    "fresh_as_of_spend_day_share_of_hash": 0.223751,
+    "fresh_through_cut_btc": 36.60727816,
+    "fresh_through_cut_share_of_hash": 0.070909,
+    "to_hash_type_btc": 516.25898404
+   },
+   "single_type_spend_btc": {
+    "mixed": 950.9641124,
+    "other": 0.0,
+    "p2pkh": 97.66060187,
+    "p2sh": 22.69882156,
+    "p2tr": 20.67165536,
+    "p2wpkh": 95.8587471,
+    "p2wsh": 1.44279136
+   },
+   "txs": 15422
+  },
+  "2024-12": {
+   "allocated_btc_check": 5346.01092873,
+   "clusters_common_input": {
+    "clusters": 10059,
+    "hhi": 0.459405,
+    "top1_share": 0.670124,
+    "top3_share": 0.802093,
+    "top5_share": 0.837194
+   },
+   "clusters_common_input_and_funding": {
+    "clusters": 8074,
+    "hhi": 0.459443,
+    "top1_share": 0.670124,
+    "top3_share": 0.802093,
+    "top5_share": 0.837194
+   },
+   "coinjoin_like_excluded": {
+    "btc": 2.37139727,
+    "txs": 403
+   },
+   "destination_btc_value_weighted": {
+    "multisig": 0.00012848,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 51.17867777,
+    "p2sh": 493.72362147,
+    "p2tr": 4473.09824149,
+    "p2wpkh": 296.81149532,
+    "p2wsh": 31.19876419
+   },
+   "destination_share_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 0.009573,
+    "p2sh": 0.092354,
+    "p2tr": 0.836717,
+    "p2wpkh": 0.05552,
+    "p2wsh": 0.005836
+   },
+   "dormant_p2tr_btc": 5346.01092873,
+   "dormant_p2tr_inputs": 224755,
+   "fresh_key_test": {
+    "fresh_as_of_spend_day_btc": 157.30305924,
+    "fresh_as_of_spend_day_share_of_hash": 0.180205,
+    "fresh_through_cut_btc": 29.52472811,
+    "fresh_through_cut_share_of_hash": 0.033823,
+    "to_hash_type_btc": 872.91255876
+   },
+   "single_type_spend_btc": {
+    "mixed": 998.26173977,
+    "other": 0.0,
+    "p2pkh": 35.20483447,
+    "p2sh": 457.63591407,
+    "p2tr": 3717.26172181,
+    "p2wpkh": 109.3316174,
+    "p2wsh": 28.31510121
+   },
+   "txs": 22755
+  },
+  "2025-01": {
+   "allocated_btc_check": 1004.36247322,
+   "clusters_common_input": {
+    "clusters": 14176,
+    "hhi": 0.019908,
+    "top1_share": 0.054829,
+    "top3_share": 0.154419,
+    "top5_share": 0.23065
+   },
+   "clusters_common_input_and_funding": {
+    "clusters": 10617,
+    "hhi": 0.020923,
+    "top1_share": 0.054829,
+    "top3_share": 0.154419,
+    "top5_share": 0.23065
+   },
+   "coinjoin_like_excluded": {
+    "btc": 1.24623732,
+    "txs": 398
+   },
+   "destination_btc_value_weighted": {
+    "multisig": 6e-08,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 17.78893639,
+    "p2sh": 89.88110389,
+    "p2tr": 723.44502668,
+    "p2wpkh": 159.19448334,
+    "p2wsh": 14.05292287
+   },
+   "destination_share_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 0.017712,
+    "p2sh": 0.089491,
+    "p2tr": 0.720303,
+    "p2wpkh": 0.158503,
+    "p2wsh": 0.013992
+   },
+   "dormant_p2tr_btc": 1004.36247322,
+   "dormant_p2tr_inputs": 1223662,
+   "fresh_key_test": {
+    "fresh_as_of_spend_day_btc": 94.12186834,
+    "fresh_as_of_spend_day_share_of_hash": 0.335052,
+    "fresh_through_cut_btc": 49.23169129,
+    "fresh_through_cut_share_of_hash": 0.175253,
+    "to_hash_type_btc": 280.91744649
+   },
+   "single_type_spend_btc": {
+    "mixed": 545.93329611,
+    "other": 0.0,
+    "p2pkh": 9.28815355,
+    "p2sh": 17.71332586,
+    "p2tr": 324.15748655,
+    "p2wpkh": 102.57801716,
+    "p2wsh": 4.69219399
+   },
+   "txs": 25761
+  },
+  "2025-02": {
+   "allocated_btc_check": 380.9140219,
+   "clusters_common_input": {
+    "clusters": 10440,
+    "hhi": 0.051546,
+    "top1_share": 0.210904,
+    "top3_share": 0.285372,
+    "top5_share": 0.324041
+   },
+   "clusters_common_input_and_funding": {
+    "clusters": 7536,
+    "hhi": 0.107915,
+    "top1_share": 0.317097,
+    "top3_share": 0.391565,
+    "top5_share": 0.441451
+   },
+   "coinjoin_like_excluded": {
+    "btc": 12.85095175,
+    "txs": 347
+   },
+   "destination_btc_value_weighted": {
+    "multisig": 0.00011066,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 23.31039932,
+    "p2sh": 24.95386638,
+    "p2tr": 167.63174458,
+    "p2wpkh": 72.52862739,
+    "p2wsh": 92.48927357
+   },
+   "destination_share_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 0.061196,
+    "p2sh": 0.06551,
+    "p2tr": 0.440078,
+    "p2wpkh": 0.190407,
+    "p2wsh": 0.242809
+   },
+   "dormant_p2tr_btc": 380.9140219,
+   "dormant_p2tr_inputs": 641640,
+   "fresh_key_test": {
+    "fresh_as_of_spend_day_btc": 40.47036416,
+    "fresh_as_of_spend_day_share_of_hash": 0.18975,
+    "fresh_through_cut_btc": 12.76831212,
+    "fresh_through_cut_share_of_hash": 0.059866,
+    "to_hash_type_btc": 213.28216666
+   },
+   "single_type_spend_btc": {
+    "mixed": 268.4919403,
+    "other": 0.0,
+    "p2pkh": 6.79328046,
+    "p2sh": 8.61807994,
+    "p2tr": 48.5070918,
+    "p2wpkh": 46.08819685,
+    "p2wsh": 2.41543255
+   },
+   "txs": 19093
+  },
+  "2025-03": {
+   "allocated_btc_check": 602.3802038,
+   "clusters_common_input": {
+    "clusters": 11179,
+    "hhi": 0.044829,
+    "top1_share": 0.162122,
+    "top3_share": 0.31027,
+    "top5_share": 0.378717
+   },
+   "clusters_common_input_and_funding": {
+    "clusters": 7789,
+    "hhi": 0.058109,
+    "top1_share": 0.162122,
+    "top3_share": 0.371526,
+    "top5_share": 0.462365
+   },
+   "coinjoin_like_excluded": {
+    "btc": 24.57396753,
+    "txs": 345
+   },
+   "destination_btc_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 20.54176879,
+    "p2sh": 42.58004269,
+    "p2tr": 372.64858945,
+    "p2wpkh": 123.00058794,
+    "p2wsh": 43.60921493
+   },
+   "destination_share_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 0.034101,
+    "p2sh": 0.070686,
+    "p2tr": 0.618627,
+    "p2wpkh": 0.204191,
+    "p2wsh": 0.072395
+   },
+   "dormant_p2tr_btc": 602.3802038,
+   "dormant_p2tr_inputs": 563952,
+   "fresh_key_test": {
+    "fresh_as_of_spend_day_btc": 126.01412533,
+    "fresh_as_of_spend_day_share_of_hash": 0.548528,
+    "fresh_through_cut_btc": 34.66402809,
+    "fresh_through_cut_share_of_hash": 0.150889,
+    "to_hash_type_btc": 229.73161435
+   },
+   "single_type_spend_btc": {
+    "mixed": 347.00921083,
+    "other": 0.0,
+    "p2pkh": 5.09588374,
+    "p2sh": 30.77208841,
+    "p2tr": 178.12253017,
+    "p2wpkh": 37.48252818,
+    "p2wsh": 3.89796247
+   },
+   "txs": 21722
+  },
+  "2025-04": {
+   "allocated_btc_check": 473.0207636,
+   "clusters_common_input": {
+    "clusters": 14107,
+    "hhi": 0.037889,
+    "top1_share": 0.161068,
+    "top3_share": 0.251812,
+    "top5_share": 0.323578
+   },
+   "clusters_common_input_and_funding": {
+    "clusters": 10467,
+    "hhi": 0.108906,
+    "top1_share": 0.31597,
+    "top3_share": 0.399385,
+    "top5_share": 0.460465
+   },
+   "coinjoin_like_excluded": {
+    "btc": 6.25990666,
+    "txs": 343
+   },
+   "destination_btc_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 25.3628513,
+    "p2sh": 24.38194419,
+    "p2tr": 307.28583906,
+    "p2wpkh": 101.8422053,
+    "p2wsh": 14.14792375
+   },
+   "destination_share_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 0.053619,
+    "p2sh": 0.051545,
+    "p2tr": 0.649624,
+    "p2wpkh": 0.215302,
+    "p2wsh": 0.02991
+   },
+   "dormant_p2tr_btc": 473.0207636,
+   "dormant_p2tr_inputs": 554759,
+   "fresh_key_test": {
+    "fresh_as_of_spend_day_btc": 74.13214592,
+    "fresh_as_of_spend_day_share_of_hash": 0.447293,
+    "fresh_through_cut_btc": 36.66970288,
+    "fresh_through_cut_share_of_hash": 0.221255,
+    "to_hash_type_btc": 165.73492454
+   },
+   "single_type_spend_btc": {
+    "mixed": 266.37933409,
+    "other": 0.0,
+    "p2pkh": 11.00253602,
+    "p2sh": 10.13186836,
+    "p2tr": 112.79394039,
+    "p2wpkh": 63.34042298,
+    "p2wsh": 9.37266176
+   },
+   "txs": 25575
+  },
+  "2025-05": {
+   "allocated_btc_check": 538.98709498,
+   "clusters_common_input": {
+    "clusters": 22877,
+    "hhi": 0.009555,
+    "top1_share": 0.038484,
+    "top3_share": 0.099523,
+    "top5_share": 0.143896
+   },
+   "clusters_common_input_and_funding": {
+    "clusters": 14808,
+    "hhi": 0.021099,
+    "top1_share": 0.108285,
+    "top3_share": 0.184034,
+    "top5_share": 0.230588
+   },
+   "coinjoin_like_excluded": {
+    "btc": 2.27865347,
+    "txs": 474
+   },
+   "destination_btc_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 54.83083694,
+    "p2sh": 70.81261704,
+    "p2tr": 275.65932048,
+    "p2wpkh": 123.93749434,
+    "p2wsh": 13.74682619
+   },
+   "destination_share_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 0.101729,
+    "p2sh": 0.131381,
+    "p2tr": 0.51144,
+    "p2wpkh": 0.229945,
+    "p2wsh": 0.025505
+   },
+   "dormant_p2tr_btc": 538.98719221,
+   "dormant_p2tr_inputs": 1761676,
+   "fresh_key_test": {
+    "fresh_as_of_spend_day_btc": 119.7265639,
+    "fresh_as_of_spend_day_share_of_hash": 0.454667,
+    "fresh_through_cut_btc": 26.61430405,
+    "fresh_through_cut_share_of_hash": 0.101069,
+    "to_hash_type_btc": 263.3277745
+   },
+   "single_type_spend_btc": {
+    "mixed": 269.93785987,
+    "other": 0.0,
+    "p2pkh": 30.00661778,
+    "p2sh": 59.0766686,
+    "p2tr": 85.29935147,
+    "p2wpkh": 89.5600706,
+    "p2wsh": 5.10662389
+   },
+   "txs": 46455
+  },
+  "2025-06": {
+   "allocated_btc_check": 724.48535813,
+   "clusters_common_input": {
+    "clusters": 21226,
+    "hhi": 0.034823,
+    "top1_share": 0.138525,
+    "top3_share": 0.250427,
+    "top5_share": 0.338027
+   },
+   "clusters_common_input_and_funding": {
+    "clusters": 13665,
+    "hhi": 0.083305,
+    "top1_share": 0.229382,
+    "top3_share": 0.42395,
+    "top5_share": 0.522751
+   },
+   "coinjoin_like_excluded": {
+    "btc": 2.59441472,
+    "txs": 253
+   },
+   "destination_btc_value_weighted": {
+    "multisig": 5.282e-05,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 104.66150157,
+    "p2sh": 56.86635805,
+    "p2tr": 372.29718036,
+    "p2wpkh": 178.61107315,
+    "p2wsh": 12.04919218
+   },
+   "destination_share_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 0.144463,
+    "p2sh": 0.078492,
+    "p2tr": 0.513878,
+    "p2wpkh": 0.246535,
+    "p2wsh": 0.016631
+   },
+   "dormant_p2tr_btc": 724.48535813,
+   "dormant_p2tr_inputs": 1118778,
+   "fresh_key_test": {
+    "fresh_as_of_spend_day_btc": 81.39839753,
+    "fresh_as_of_spend_day_share_of_hash": 0.231122,
+    "fresh_through_cut_btc": 15.69858273,
+    "fresh_through_cut_share_of_hash": 0.044574,
+    "to_hash_type_btc": 352.18812495
+   },
+   "single_type_spend_btc": {
+    "mixed": 443.09307828,
+    "other": 0.0,
+    "p2pkh": 14.91449821,
+    "p2sh": 16.91729784,
+    "p2tr": 93.28470946,
+    "p2wpkh": 151.37041936,
+    "p2wsh": 4.90535498
+   },
+   "txs": 43692
+  },
+  "2025-07": {
+   "allocated_btc_check": 822.14716492,
+   "clusters_common_input": {
+    "clusters": 21409,
+    "hhi": 0.040666,
+    "top1_share": 0.141779,
+    "top3_share": 0.290441,
+    "top5_share": 0.340547
+   },
+   "clusters_common_input_and_funding": {
+    "clusters": 14811,
+    "hhi": 0.075166,
+    "top1_share": 0.234591,
+    "top3_share": 0.383253,
+    "top5_share": 0.433359
+   },
+   "coinjoin_like_excluded": {
+    "btc": 3.88591013,
+    "txs": 324
+   },
+   "destination_btc_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 66.4260216,
+    "p2sh": 59.07012684,
+    "p2tr": 492.65213428,
+    "p2wpkh": 190.42937885,
+    "p2wsh": 13.56950336
+   },
+   "destination_share_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 0.080796,
+    "p2sh": 0.071849,
+    "p2tr": 0.599226,
+    "p2wpkh": 0.231624,
+    "p2wsh": 0.016505
+   },
+   "dormant_p2tr_btc": 822.14721752,
+   "dormant_p2tr_inputs": 1027422,
+   "fresh_key_test": {
+    "fresh_as_of_spend_day_btc": 81.66529131,
+    "fresh_as_of_spend_day_share_of_hash": 0.24785,
+    "fresh_through_cut_btc": 20.92682044,
+    "fresh_through_cut_share_of_hash": 0.063512,
+    "to_hash_type_btc": 329.49503064
+   },
+   "single_type_spend_btc": {
+    "mixed": 579.52711583,
+    "other": 0.0,
+    "p2pkh": 29.10669075,
+    "p2sh": 37.15238188,
+    "p2tr": 60.38273656,
+    "p2wpkh": 111.94636433,
+    "p2wsh": 4.03192817
+   },
+   "txs": 45155
+  },
+  "2025-08": {
+   "allocated_btc_check": 1000.37805009,
+   "clusters_common_input": {
+    "clusters": 23926,
+    "hhi": 0.039102,
+    "top1_share": 0.111068,
+    "top3_share": 0.279295,
+    "top5_share": 0.393613
+   },
+   "clusters_common_input_and_funding": {
+    "clusters": 17317,
+    "hhi": 0.044437,
+    "top1_share": 0.111068,
+    "top3_share": 0.288649,
+    "top5_share": 0.413752
+   },
+   "coinjoin_like_excluded": {
+    "btc": 21.92676349,
+    "txs": 415
+   },
+   "destination_btc_value_weighted": {
+    "multisig": 4.767e-05,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 79.64494731,
+    "p2sh": 43.51046276,
+    "p2tr": 564.6949053,
+    "p2wpkh": 303.97846993,
+    "p2wsh": 8.54921711
+   },
+   "destination_share_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 0.079615,
+    "p2sh": 0.043494,
+    "p2tr": 0.564482,
+    "p2wpkh": 0.303864,
+    "p2wsh": 0.008546
+   },
+   "dormant_p2tr_btc": 1000.37805009,
+   "dormant_p2tr_inputs": 799820,
+   "fresh_key_test": {
+    "fresh_as_of_spend_day_btc": 221.55490908,
+    "fresh_as_of_spend_day_share_of_hash": 0.508523,
+    "fresh_through_cut_btc": 74.62149879,
+    "fresh_through_cut_share_of_hash": 0.171275,
+    "to_hash_type_btc": 435.68309712
+   },
+   "single_type_spend_btc": {
+    "mixed": 424.8920381,
+    "other": 0.0,
+    "p2pkh": 16.11210008,
+    "p2sh": 21.00628207,
+    "p2tr": 330.1300648,
+    "p2wpkh": 205.31582219,
+    "p2wsh": 2.92174285
+   },
+   "txs": 48981
+  },
+  "2025-09": {
+   "allocated_btc_check": 727.62439619,
+   "clusters_common_input": {
+    "clusters": 24704,
+    "hhi": 0.048138,
+    "top1_share": 0.143337,
+    "top3_share": 0.343548,
+    "top5_share": 0.400252
+   },
+   "clusters_common_input_and_funding": {
+    "clusters": 18820,
+    "hhi": 0.052023,
+    "top1_share": 0.143337,
+    "top3_share": 0.344274,
+    "top5_share": 0.435787
+   },
+   "coinjoin_like_excluded": {
+    "btc": 4.41889226,
+    "txs": 195
+   },
+   "destination_btc_value_weighted": {
+    "multisig": 0.00017945,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 113.03437748,
+    "p2sh": 36.89920477,
+    "p2tr": 394.78160967,
+    "p2wpkh": 163.90745017,
+    "p2wsh": 19.00157466
+   },
+   "destination_share_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 0.155347,
+    "p2sh": 0.050712,
+    "p2tr": 0.542562,
+    "p2wpkh": 0.225264,
+    "p2wsh": 0.026115
+   },
+   "dormant_p2tr_btc": 727.62450425,
+   "dormant_p2tr_inputs": 663573,
+   "fresh_key_test": {
+    "fresh_as_of_spend_day_btc": 50.15415659,
+    "fresh_as_of_spend_day_share_of_hash": 0.150684,
+    "fresh_through_cut_btc": 24.35051166,
+    "fresh_through_cut_share_of_hash": 0.073159,
+    "to_hash_type_btc": 332.84260707
+   },
+   "single_type_spend_btc": {
+    "mixed": 340.579711,
+    "other": 0.0,
+    "p2pkh": 23.10988883,
+    "p2sh": 15.44661254,
+    "p2tr": 207.85846021,
+    "p2wpkh": 130.93221822,
+    "p2wsh": 9.69761345
+   },
+   "txs": 41400
+  },
+  "2025-10": {
+   "allocated_btc_check": 1674.04164703,
+   "clusters_common_input": {
+    "clusters": 29476,
+    "hhi": 0.128594,
+    "top1_share": 0.300119,
+    "top3_share": 0.515592,
+    "top5_share": 0.575618
+   },
+   "clusters_common_input_and_funding": {
+    "clusters": 18058,
+    "hhi": 0.130291,
+    "top1_share": 0.300119,
+    "top3_share": 0.522595,
+    "top5_share": 0.588025
+   },
+   "coinjoin_like_excluded": {
+    "btc": 8.08483477,
+    "txs": 206
+   },
+   "destination_btc_value_weighted": {
+    "multisig": 1.789e-05,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 31.71453005,
+    "p2sh": 68.98618445,
+    "p2tr": 1343.8151812,
+    "p2wpkh": 193.38681272,
+    "p2wsh": 36.13892073
+   },
+   "destination_share_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 0.018945,
+    "p2sh": 0.041209,
+    "p2tr": 0.802737,
+    "p2wpkh": 0.115521,
+    "p2wsh": 0.021588
+   },
+   "dormant_p2tr_btc": 1674.04167325,
+   "dormant_p2tr_inputs": 912591,
+   "fresh_key_test": {
+    "fresh_as_of_spend_day_btc": 115.90577374,
+    "fresh_as_of_spend_day_share_of_hash": 0.350989,
+    "fresh_through_cut_btc": 54.7698742,
+    "fresh_through_cut_share_of_hash": 0.165856,
+    "to_hash_type_btc": 330.22644794
+   },
+   "single_type_spend_btc": {
+    "mixed": 404.68054698,
+    "other": 0.0,
+    "p2pkh": 21.3105935,
+    "p2sh": 17.32990337,
+    "p2tr": 1079.60902844,
+    "p2wpkh": 128.18702425,
+    "p2wsh": 22.92457671
+   },
+   "txs": 49578
+  },
+  "2025-11": {
+   "allocated_btc_check": 1749.65680783,
+   "clusters_common_input": {
+    "clusters": 18043,
+    "hhi": 0.094855,
+    "top1_share": 0.285889,
+    "top3_share": 0.409839,
+    "top5_share": 0.48903
+   },
+   "clusters_common_input_and_funding": {
+    "clusters": 13285,
+    "hhi": 0.100026,
+    "top1_share": 0.285889,
+    "top3_share": 0.441274,
+    "top5_share": 0.520465
+   },
+   "coinjoin_like_excluded": {
+    "btc": 0.72688749,
+    "txs": 247
+   },
+   "destination_btc_value_weighted": {
+    "multisig": 5.115e-05,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 72.52574407,
+    "p2sh": 87.55445964,
+    "p2tr": 1342.57428314,
+    "p2wpkh": 231.74912616,
+    "p2wsh": 15.25314367
+   },
+   "destination_share_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 0.041451,
+    "p2sh": 0.050041,
+    "p2tr": 0.767336,
+    "p2wpkh": 0.132454,
+    "p2wsh": 0.008718
+   },
+   "dormant_p2tr_btc": 1749.65682677,
+   "dormant_p2tr_inputs": 516843,
+   "fresh_key_test": {
+    "fresh_as_of_spend_day_btc": 100.29716069,
+    "fresh_as_of_spend_day_share_of_hash": 0.24638,
+    "fresh_through_cut_btc": 49.93758518,
+    "fresh_through_cut_share_of_hash": 0.122672,
+    "to_hash_type_btc": 407.08247355
+   },
+   "single_type_spend_btc": {
+    "mixed": 1086.55954282,
+    "other": 0.0,
+    "p2pkh": 17.22355025,
+    "p2sh": 45.78595798,
+    "p2tr": 428.05144818,
+    "p2wpkh": 162.59728824,
+    "p2wsh": 9.4390393
+   },
+   "txs": 35919
+  },
+  "2025-12": {
+   "allocated_btc_check": 1508.68759217,
+   "clusters_common_input": {
+    "clusters": 19618,
+    "hhi": 0.027763,
+    "top1_share": 0.093836,
+    "top3_share": 0.241829,
+    "top5_share": 0.310944
+   },
+   "clusters_common_input_and_funding": {
+    "clusters": 13415,
+    "hhi": 0.028924,
+    "top1_share": 0.093836,
+    "top3_share": 0.241829,
+    "top5_share": 0.314201
+   },
+   "coinjoin_like_excluded": {
+    "btc": 16.72204991,
+    "txs": 241
+   },
+   "destination_btc_value_weighted": {
+    "multisig": 9.511e-05,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 31.06618631,
+    "p2sh": 52.79272264,
+    "p2tr": 749.14460688,
+    "p2wpkh": 640.3444757,
+    "p2wsh": 35.33950553
+   },
+   "destination_share_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 0.020592,
+    "p2sh": 0.034992,
+    "p2tr": 0.496554,
+    "p2wpkh": 0.424438,
+    "p2wsh": 0.023424
+   },
+   "dormant_p2tr_btc": 1508.68764612,
+   "dormant_p2tr_inputs": 693531,
+   "fresh_key_test": {
+    "fresh_as_of_spend_day_btc": 516.45065239,
+    "fresh_as_of_spend_day_share_of_hash": 0.679949,
+    "fresh_through_cut_btc": 440.14963223,
+    "fresh_through_cut_share_of_hash": 0.579493,
+    "to_hash_type_btc": 759.54289018
+   },
+   "single_type_spend_btc": {
+    "mixed": 395.83474524,
+    "other": 0.0,
+    "p2pkh": 5.5279866,
+    "p2sh": 22.65580979,
+    "p2tr": 475.13563677,
+    "p2wpkh": 594.205613,
+    "p2wsh": 15.32785472
+   },
+   "txs": 34697
+  },
+  "2026-01": {
+   "allocated_btc_check": 4384.83162006,
+   "clusters_common_input": {
+    "clusters": 21252,
+    "hhi": 0.033623,
+    "top1_share": 0.045737,
+    "top3_share": 0.137206,
+    "top5_share": 0.228675
+   },
+   "clusters_common_input_and_funding": {
+    "clusters": 15141,
+    "hhi": 0.03406,
+    "top1_share": 0.045737,
+    "top3_share": 0.137206,
+    "top5_share": 0.228675
+   },
+   "coinjoin_like_excluded": {
+    "btc": 11.77512201,
+    "txs": 217
+   },
+   "destination_btc_value_weighted": {
+    "multisig": 0.00012064,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 29.76508567,
+    "p2sh": 54.73696233,
+    "p2tr": 4061.01609837,
+    "p2wpkh": 222.2238922,
+    "p2wsh": 17.08946084
+   },
+   "destination_share_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 0.006788,
+    "p2sh": 0.012483,
+    "p2tr": 0.926151,
+    "p2wpkh": 0.05068,
+    "p2wsh": 0.003897
+   },
+   "dormant_p2tr_btc": 4384.83194168,
+   "dormant_p2tr_inputs": 488205,
+   "fresh_key_test": {
+    "fresh_as_of_spend_day_btc": 149.5678473,
+    "fresh_as_of_spend_day_share_of_hash": 0.461892,
+    "fresh_through_cut_btc": 41.80158693,
+    "fresh_through_cut_share_of_hash": 0.129091,
+    "to_hash_type_btc": 323.81540104
+   },
+   "single_type_spend_btc": {
+    "mixed": 637.21536467,
+    "other": 0.0,
+    "p2pkh": 13.05936162,
+    "p2sh": 16.99504471,
+    "p2tr": 3577.69681589,
+    "p2wpkh": 129.56549348,
+    "p2wsh": 10.29986131
+   },
+   "txs": 34253
+  },
+  "2026-02": {
+   "allocated_btc_check": 1297.87690293,
+   "clusters_common_input": {
+    "clusters": 11855,
+    "hhi": 0.160698,
+    "top1_share": 0.387997,
+    "top3_share": 0.496334,
+    "top5_share": 0.563519
+   },
+   "clusters_common_input_and_funding": {
+    "clusters": 9286,
+    "hhi": 0.162495,
+    "top1_share": 0.387998,
+    "top3_share": 0.496335,
+    "top5_share": 0.585859
+   },
+   "coinjoin_like_excluded": {
+    "btc": 9.20767923,
+    "txs": 304
+   },
+   "destination_btc_value_weighted": {
+    "multisig": 2.195e-05,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 66.37834555,
+    "p2sh": 50.41279175,
+    "p2tr": 837.18526702,
+    "p2wpkh": 321.14140023,
+    "p2wsh": 22.75907642
+   },
+   "destination_share_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 0.051144,
+    "p2sh": 0.038843,
+    "p2tr": 0.645042,
+    "p2wpkh": 0.247436,
+    "p2wsh": 0.017536
+   },
+   "dormant_p2tr_btc": 1297.87691985,
+   "dormant_p2tr_inputs": 336146,
+   "fresh_key_test": {
+    "fresh_as_of_spend_day_btc": 116.33400689,
+    "fresh_as_of_spend_day_share_of_hash": 0.25252,
+    "fresh_through_cut_btc": 58.65396196,
+    "fresh_through_cut_share_of_hash": 0.127317,
+    "to_hash_type_btc": 460.69161396
+   },
+   "single_type_spend_btc": {
+    "mixed": 391.37042523,
+    "other": 0.0,
+    "p2pkh": 25.14908734,
+    "p2sh": 23.7228841,
+    "p2tr": 662.12578597,
+    "p2wpkh": 182.21313349,
+    "p2wsh": 13.29560372
+   },
+   "txs": 27370
+  },
+  "2026-03": {
+   "allocated_btc_check": 1647.50726355,
+   "clusters_common_input": {
+    "clusters": 26063,
+    "hhi": 0.036501,
+    "top1_share": 0.091108,
+    "top3_share": 0.218305,
+    "top5_share": 0.339782
+   },
+   "clusters_common_input_and_funding": {
+    "clusters": 16312,
+    "hhi": 0.045791,
+    "top1_share": 0.099411,
+    "top3_share": 0.256808,
+    "top5_share": 0.378719
+   },
+   "coinjoin_like_excluded": {
+    "btc": 1.10758382,
+    "txs": 239
+   },
+   "destination_btc_value_weighted": {
+    "multisig": 0.00018789,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 58.64953089,
+    "p2sh": 28.20478384,
+    "p2tr": 1326.22556143,
+    "p2wpkh": 213.53763781,
+    "p2wsh": 20.88956169
+   },
+   "destination_share_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 0.035599,
+    "p2sh": 0.01712,
+    "p2tr": 0.804989,
+    "p2wpkh": 0.129613,
+    "p2wsh": 0.012679
+   },
+   "dormant_p2tr_btc": 1647.50730315,
+   "dormant_p2tr_inputs": 371185,
+   "fresh_key_test": {
+    "fresh_as_of_spend_day_btc": 94.10590846,
+    "fresh_as_of_spend_day_share_of_hash": 0.292908,
+    "fresh_through_cut_btc": 37.91760919,
+    "fresh_through_cut_share_of_hash": 0.11802,
+    "to_hash_type_btc": 321.28151423
+   },
+   "single_type_spend_btc": {
+    "mixed": 570.09946063,
+    "other": 0.0,
+    "p2pkh": 23.18357292,
+    "p2sh": 7.4530416,
+    "p2tr": 923.30160678,
+    "p2wpkh": 116.50010503,
+    "p2wsh": 6.96951619
+   },
+   "txs": 40872
+  },
+  "2026-04": {
+   "allocated_btc_check": 9033.74280083,
+   "clusters_common_input": {
+    "clusters": 17479,
+    "hhi": 0.417493,
+    "top1_share": 0.553616,
+    "top3_share": 0.908072,
+    "top5_share": 0.917882
+   },
+   "clusters_common_input_and_funding": {
+    "clusters": 13241,
+    "hhi": 0.417549,
+    "top1_share": 0.553616,
+    "top3_share": 0.908072,
+    "top5_share": 0.920928
+   },
+   "coinjoin_like_excluded": {
+    "btc": 5.82765423,
+    "txs": 249
+   },
+   "destination_btc_value_weighted": {
+    "multisig": 6.228e-05,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 66.10917102,
+    "p2sh": 257.90807899,
+    "p2tr": 8476.53183583,
+    "p2wpkh": 221.46820318,
+    "p2wsh": 11.72544952
+   },
+   "destination_share_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 0.007318,
+    "p2sh": 0.028549,
+    "p2tr": 0.938319,
+    "p2wpkh": 0.024516,
+    "p2wsh": 0.001298
+   },
+   "dormant_p2tr_btc": 9033.74280629,
+   "dormant_p2tr_inputs": 415215,
+   "fresh_key_test": {
+    "fresh_as_of_spend_day_btc": 184.85182129,
+    "fresh_as_of_spend_day_share_of_hash": 0.331745,
+    "fresh_through_cut_btc": 120.16841427,
+    "fresh_through_cut_share_of_hash": 0.215661,
+    "to_hash_type_btc": 557.21090271
+   },
+   "single_type_spend_btc": {
+    "mixed": 447.57786423,
+    "other": 0.0,
+    "p2pkh": 50.25714516,
+    "p2sh": 44.9411535,
+    "p2tr": 8340.40487378,
+    "p2wpkh": 144.26261338,
+    "p2wsh": 6.29915624
+   },
+   "txs": 31873
+  },
+  "2026-05": {
+   "allocated_btc_check": 4007.61966366,
+   "clusters_common_input": {
+    "clusters": 17479,
+    "hhi": 0.081645,
+    "top1_share": 0.224677,
+    "top3_share": 0.413563,
+    "top5_share": 0.474071
+   },
+   "clusters_common_input_and_funding": {
+    "clusters": 12824,
+    "hhi": 0.081758,
+    "top1_share": 0.224677,
+    "top3_share": 0.413563,
+    "top5_share": 0.474071
+   },
+   "coinjoin_like_excluded": {
+    "btc": 6.31435056,
+    "txs": 257
+   },
+   "destination_btc_value_weighted": {
+    "multisig": 3.587e-05,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 30.70428078,
+    "p2sh": 139.24997332,
+    "p2tr": 2181.64944853,
+    "p2wpkh": 1631.06426596,
+    "p2wsh": 24.9516592
+   },
+   "destination_share_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 0.007661,
+    "p2sh": 0.034746,
+    "p2tr": 0.544375,
+    "p2wpkh": 0.406991,
+    "p2wsh": 0.006226
+   },
+   "dormant_p2tr_btc": 4007.61970517,
+   "dormant_p2tr_inputs": 359883,
+   "fresh_key_test": {
+    "fresh_as_of_spend_day_btc": 1651.01684196,
+    "fresh_as_of_spend_day_share_of_hash": 0.904186,
+    "fresh_through_cut_btc": 1548.36862216,
+    "fresh_through_cut_share_of_hash": 0.84797,
+    "to_hash_type_btc": 1825.97017926
+   },
+   "single_type_spend_btc": {
+    "mixed": 506.37806519,
+    "other": 0.0,
+    "p2pkh": 18.79836067,
+    "p2sh": 129.3570648,
+    "p2tr": 1830.44532178,
+    "p2wpkh": 1507.22075986,
+    "p2wsh": 15.42013287
+   },
+   "txs": 31094
+  },
+  "2026-06": {
+   "allocated_btc_check": 1829.62719239,
+   "clusters_common_input": {
+    "clusters": 11675,
+    "hhi": 0.070759,
+    "top1_share": 0.242766,
+    "top3_share": 0.341274,
+    "top5_share": 0.393835
+   },
+   "clusters_common_input_and_funding": {
+    "clusters": 9249,
+    "hhi": 0.071158,
+    "top1_share": 0.242766,
+    "top3_share": 0.341274,
+    "top5_share": 0.393835
+   },
+   "coinjoin_like_excluded": {
+    "btc": 2.35744067,
+    "txs": 224
+   },
+   "destination_btc_value_weighted": {
+    "multisig": 1.048e-05,
+    "other": 0.00115206,
+    "p2pk": 0.0,
+    "p2pkh": 61.72549342,
+    "p2sh": 82.97227259,
+    "p2tr": 598.30619432,
+    "p2wpkh": 1053.80441229,
+    "p2wsh": 32.81765722
+   },
+   "destination_share_value_weighted": {
+    "multisig": 0.0,
+    "other": 1e-06,
+    "p2pk": 0.0,
+    "p2pkh": 0.033737,
+    "p2sh": 0.045349,
+    "p2tr": 0.32701,
+    "p2wpkh": 0.575967,
+    "p2wsh": 0.017937
+   },
+   "dormant_p2tr_btc": 1829.62721423,
+   "dormant_p2tr_inputs": 267368,
+   "fresh_key_test": {
+    "fresh_as_of_spend_day_btc": 942.12766986,
+    "fresh_as_of_spend_day_share_of_hash": 0.765136,
+    "fresh_through_cut_btc": 872.75387339,
+    "fresh_through_cut_share_of_hash": 0.708795,
+    "to_hash_type_btc": 1231.31983553
+   },
+   "single_type_spend_btc": {
+    "mixed": 453.86154294,
+    "other": 0.00115206,
+    "p2pkh": 14.71469464,
+    "p2sh": 28.79092269,
+    "p2tr": 328.27007085,
+    "p2wpkh": 1000.70915714,
+    "p2wsh": 3.27967391
+   },
+   "txs": 21256
+  },
+  "2026-07": {
+   "allocated_btc_check": 12209.02472195,
+   "clusters_common_input": {
+    "clusters": 11538,
+    "hhi": 0.141709,
+    "top1_share": 0.20488,
+    "top3_share": 0.581871,
+    "top5_share": 0.770368
+   },
+   "clusters_common_input_and_funding": {
+    "clusters": 9178,
+    "hhi": 0.141721,
+    "top1_share": 0.20488,
+    "top3_share": 0.581871,
+    "top5_share": 0.770368
+   },
+   "coinjoin_like_excluded": {
+    "btc": 1.88746426,
+    "txs": 196
+   },
+   "destination_btc_value_weighted": {
+    "multisig": 0.00013223,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 54.07809642,
+    "p2sh": 48.17854165,
+    "p2tr": 2486.03034873,
+    "p2wpkh": 9586.22228658,
+    "p2wsh": 34.51531635
+   },
+   "destination_share_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 0.004429,
+    "p2sh": 0.003946,
+    "p2tr": 0.203622,
+    "p2wpkh": 0.785175,
+    "p2wsh": 0.002827
+   },
+   "dormant_p2tr_btc": 12209.02472195,
+   "dormant_p2tr_inputs": 266751,
+   "fresh_key_test": {
+    "fresh_as_of_spend_day_btc": 127.1802912,
+    "fresh_as_of_spend_day_share_of_hash": 0.01308,
+    "fresh_through_cut_btc": 76.48697625,
+    "fresh_through_cut_share_of_hash": 0.007867,
+    "to_hash_type_btc": 9722.994241
+   },
+   "single_type_spend_btc": {
+    "mixed": 878.13282684,
+    "other": 0.0,
+    "p2pkh": 9.44096094,
+    "p2sh": 24.37406073,
+    "p2tr": 1760.63914777,
+    "p2wpkh": 9514.0574384,
+    "p2wsh": 22.38028727
+   },
+   "txs": 21602
+  },
+  "2026-08": {
+   "allocated_btc_check": 1430.36888213,
+   "clusters_common_input": {
+    "clusters": 16845,
+    "hhi": 0.041369,
+    "top1_share": 0.129335,
+    "top3_share": 0.324903,
+    "top5_share": 0.375227
+   },
+   "clusters_common_input_and_funding": {
+    "clusters": 13833,
+    "hhi": 0.042824,
+    "top1_share": 0.129335,
+    "top3_share": 0.324903,
+    "top5_share": 0.392976
+   },
+   "coinjoin_like_excluded": {
+    "btc": 7.71097521,
+    "txs": 330
+   },
+   "destination_btc_value_weighted": {
+    "multisig": 0.00015527,
+    "other": 2.41e-06,
+    "p2pk": 0.0,
+    "p2pkh": 139.64625271,
+    "p2sh": 42.09713662,
+    "p2tr": 819.69314326,
+    "p2wpkh": 385.06605864,
+    "p2wsh": 43.86613321
+   },
+   "destination_share_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 0.09763,
+    "p2sh": 0.029431,
+    "p2tr": 0.573064,
+    "p2wpkh": 0.269208,
+    "p2wsh": 0.030668
+   },
+   "dormant_p2tr_btc": 1430.36888213,
+   "dormant_p2tr_inputs": 478733,
+   "fresh_key_test": {
+    "fresh_as_of_spend_day_btc": 246.90641654,
+    "fresh_as_of_spend_day_share_of_hash": 0.404317,
+    "fresh_through_cut_btc": 136.01583868,
+    "fresh_through_cut_share_of_hash": 0.22273,
+    "to_hash_type_btc": 610.67558118
+   },
+   "single_type_spend_btc": {
+    "mixed": 387.52106365,
+    "other": 0.0,
+    "p2pkh": 126.33802827,
+    "p2sh": 25.86946542,
+    "p2tr": 558.87870915,
+    "p2wpkh": 319.81349176,
+    "p2wsh": 11.94812388
+   },
+   "txs": 30767
+  },
+  "2026-09": {
+   "allocated_btc_check": 2910.70318986,
+   "clusters_common_input": {
+    "clusters": 18045,
+    "hhi": 0.194631,
+    "top1_share": 0.425828,
+    "top3_share": 0.553783,
+    "top5_share": 0.601608
+   },
+   "clusters_common_input_and_funding": {
+    "clusters": 14210,
+    "hhi": 0.195747,
+    "top1_share": 0.425828,
+    "top3_share": 0.55888,
+    "top5_share": 0.616682
+   },
+   "coinjoin_like_excluded": {
+    "btc": 3.42536201,
+    "txs": 280
+   },
+   "destination_btc_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 117.41290869,
+    "p2sh": 48.26124005,
+    "p2tr": 2249.92940266,
+    "p2wpkh": 443.86426349,
+    "p2wsh": 51.23537498
+   },
+   "destination_share_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 0.040338,
+    "p2sh": 0.016581,
+    "p2tr": 0.772985,
+    "p2wpkh": 0.152494,
+    "p2wsh": 0.017602
+   },
+   "dormant_p2tr_btc": 2910.70319916,
+   "dormant_p2tr_inputs": 438685,
+   "fresh_key_test": {
+    "fresh_as_of_spend_day_btc": 262.86501619,
+    "fresh_as_of_spend_day_share_of_hash": 0.397814,
+    "fresh_through_cut_btc": 228.98717488,
+    "fresh_through_cut_share_of_hash": 0.346544,
+    "to_hash_type_btc": 660.7737872
+   },
+   "single_type_spend_btc": {
+    "mixed": 451.29673545,
+    "other": 0.0,
+    "p2pkh": 38.96883757,
+    "p2sh": 26.25346497,
+    "p2tr": 1992.2669217,
+    "p2wpkh": 386.07633215,
+    "p2wsh": 15.84090732
+   },
+   "txs": 33089
+  },
+  "2026-10": {
+   "allocated_btc_check": 5029.99973053,
+   "clusters_common_input": {
+    "clusters": 21096,
+    "hhi": 0.07353,
+    "top1_share": 0.217821,
+    "top3_share": 0.407327,
+    "top5_share": 0.48327
+   },
+   "clusters_common_input_and_funding": {
+    "clusters": 17207,
+    "hhi": 0.07518,
+    "top1_share": 0.217821,
+    "top3_share": 0.407327,
+    "top5_share": 0.4901
+   },
+   "coinjoin_like_excluded": {
+    "btc": 2734.53966857,
+    "txs": 396
+   },
+   "destination_btc_value_weighted": {
+    "multisig": 0.0,
+    "other": 5.47e-06,
+    "p2pk": 0.0,
+    "p2pkh": 74.47410858,
+    "p2sh": 43.43583909,
+    "p2tr": 1530.85530166,
+    "p2wpkh": 3333.1695894,
+    "p2wsh": 48.06488633
+   },
+   "destination_share_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 0.014806,
+    "p2sh": 0.008635,
+    "p2tr": 0.304345,
+    "p2wpkh": 0.662658,
+    "p2wsh": 0.009556
+   },
+   "dormant_p2tr_btc": 5029.99975345,
+   "dormant_p2tr_inputs": 924457,
+   "fresh_key_test": {
+    "fresh_as_of_spend_day_btc": 3222.54733147,
+    "fresh_as_of_spend_day_share_of_hash": 0.920953,
+    "fresh_through_cut_btc": 2457.3974202,
+    "fresh_through_cut_share_of_hash": 0.702285,
+    "to_hash_type_btc": 3499.1444234
+   },
+   "single_type_spend_btc": {
+    "mixed": 531.4557529,
+    "other": 5.47e-06,
+    "p2pkh": 62.83833975,
+    "p2sh": 16.46866803,
+    "p2tr": 1124.07322332,
+    "p2wpkh": 3278.13509282,
+    "p2wsh": 17.02867116
+   },
+   "txs": 40343
+  },
+  "2026-11": {
+   "allocated_btc_check": 1660.67174034,
+   "clusters_common_input": {
+    "clusters": 26564,
+    "hhi": 0.034189,
+    "top1_share": 0.105798,
+    "top3_share": 0.273268,
+    "top5_share": 0.357304
+   },
+   "clusters_common_input_and_funding": {
+    "clusters": 21020,
+    "hhi": 0.036221,
+    "top1_share": 0.105798,
+    "top3_share": 0.273268,
+    "top5_share": 0.369195
+   },
+   "coinjoin_like_excluded": {
+    "btc": 3.88809911,
+    "txs": 203
+   },
+   "destination_btc_value_weighted": {
+    "multisig": 0.0,
+    "other": 5e-07,
+    "p2pk": 0.0,
+    "p2pkh": 132.47739787,
+    "p2sh": 50.05525231,
+    "p2tr": 975.93713246,
+    "p2wpkh": 458.97221944,
+    "p2wsh": 43.22973776
+   },
+   "destination_share_value_weighted": {
+    "multisig": 0.0,
+    "other": 0.0,
+    "p2pk": 0.0,
+    "p2pkh": 0.079773,
+    "p2sh": 0.030142,
+    "p2tr": 0.587676,
+    "p2wpkh": 0.276377,
+    "p2wsh": 0.026031
+   },
+   "dormant_p2tr_btc": 1660.67174034,
+   "dormant_p2tr_inputs": 1028127,
+   "fresh_key_test": {
+    "fresh_as_of_spend_day_btc": 409.82327661,
+    "fresh_as_of_spend_day_share_of_hash": 0.598514,
+    "fresh_through_cut_btc": 231.09895513,
+    "fresh_through_cut_share_of_hash": 0.337501,
+    "to_hash_type_btc": 684.73460738
+   },
+   "single_type_spend_btc": {
+    "mixed": 836.76098204,
+    "other": 0.0,
+    "p2pkh": 15.33577892,
+    "p2sh": 21.97698105,
+    "p2tr": 467.8751053,
+    "p2wpkh": 295.88748358,
+    "p2wsh": 22.83540945
+   },
+   "txs": 41086
+  }
+ },
+ "stage": "02_p2tr_exits",
+ "window_2024_01_2026_11": {
+  "allocated_btc_check": 68760.04877654,
+  "clusters_common_input": {
+   "clusters": 442526,
+   "hhi": 0.018637,
+   "top1_share": 0.075901,
+   "top3_share": 0.175854,
+   "top5_share": 0.259394
+  },
+  "clusters_common_input_and_funding": {
+   "clusters": 335789,
+   "hhi": 0.019669,
+   "top1_share": 0.075901,
+   "top3_share": 0.175854,
+   "top5_share": 0.259394
+  },
+  "coinjoin_like_excluded": {
+   "btc": 2910.72543639,
+   "txs": 10076
+  },
+  "destination_btc_value_weighted": {
+   "multisig": 0.00150437,
+   "other": 0.00116673,
+   "p2pk": 1.508e-05,
+   "p2pkh": 1983.71703082,
+   "p2sh": 2489.9141081,
+   "p2tr": 41451.4609651,
+   "p2wpkh": 21986.0598937,
+   "p2wsh": 848.89409264
+  },
+  "destination_share_value_weighted": {
+   "multisig": 0.0,
+   "other": 0.0,
+   "p2pk": 0.0,
+   "p2pkh": 0.02885,
+   "p2sh": 0.036212,
+   "p2tr": 0.602842,
+   "p2wpkh": 0.31975,
+   "p2wsh": 0.012346
+  },
+  "dormant_p2tr_btc": 68760.04969743,
+  "dormant_p2tr_inputs": 17013092,
+  "fresh_key_test": {
+   "fresh_as_of_spend_day_btc": 10388.38128659,
+   "fresh_as_of_spend_day_share_of_hash": 0.380407,
+   "fresh_through_cut_btc": 7001.73332128,
+   "fresh_through_cut_share_of_hash": 0.256393,
+   "to_hash_type_btc": 27308.58512526
+  },
+  "single_type_spend_btc": {
+   "mixed": 17257.49574249,
+   "other": 0.00115753,
+   "p2pkh": 940.88694298,
+   "p2sh": 1262.56592746,
+   "p2tr": 29169.66959882,
+   "p2wpkh": 19829.22817382,
+   "p2wsh": 300.20215433
+  },
+  "txs": 907689
+ }
+}

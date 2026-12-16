@@ -1,0 +1,48 @@
+# Copy to the public repo at graduation. Fill the two remaining placeholders (date-released and the arXiv ID in
+# preferred-citation) once the arXiv ID is known (VISIBILITY_GUIDE.md §4), then run `cffconvert --validate`.
+# Models: bitcoindatalabs/cold-storage-key-rotation and bitcoindatalabs/mempool-policy-adoption.
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "Code and Aggregate Data for: Who Moves Before the Sunset? Evidence from Bitcoin's Quantum-Exposed Supply, 2009-2026"
+type: software
+authors:
+  - family-names: Kumar
+    given-names: Saurabh
+    affiliation: Bitcoin Data Labs
+    orcid: "https://orcid.org/0009-0004-7944-3492"
+  - family-names: Sahay
+    given-names: Marisha
+    affiliation: Bitcoin Data Labs
+    orcid: "https://orcid.org/0009-0008-7435-1627"
+repository-code: "https://github.com/bitcoindatalabs/pq-exposure-migration"
+url: "https://bitcoindatalabs.org/research.html#pq-exposure-migration"
+license: MIT
+version: v1.0-arxiv
+date-released: <YYYY-MM-DD>
+keywords:
+  - Bitcoin
+  - post-quantum cryptography
+  - cryptographic migration
+  - public-key exposure
+  - elliptic-curve cryptography
+  - output types
+  - survival analysis
+  - difference-in-differences
+  - measurement
+preferred-citation:
+  type: article
+  title: "Who Moves Before the Sunset? Evidence from Bitcoin's Quantum-Exposed Supply, 2009-2026"
+  authors:
+    - family-names: Kumar
+      given-names: Saurabh
+      affiliation: Bitcoin Data Labs
+      orcid: "https://orcid.org/0009-0004-7944-3492"
+    - family-names: Sahay
+      given-names: Marisha
+      affiliation: Bitcoin Data Labs
+      orcid: "https://orcid.org/0009-0008-7435-1627"
+  journal: "arXiv preprint arXiv:<YYMM.NNNNN>"
+  year: 2026
+  month: 12
+  doi: 10.48550/arXiv.<YYMM.NNNNN>
+  url: "https://arxiv.org/abs/<YYMM.NNNNN>"

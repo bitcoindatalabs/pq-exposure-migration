@@ -1,0 +1,37 @@
+\subsection{Who spent dormant Taproot coins}
+\label{sec:res:exits}
+
+\textbf{Spending of dormant Taproot coins grew with the dormant Taproot stock, and only modestly faster.} From May to
+November 2026, \ExFocusBtc~BTC of dormant \texttt{P2TR} outputs were spent, in \ExFocusTxs{} transactions, or
+\ExFocusPerMonthBtc~BTC a month against \ExBasePerMonthBtc~BTC in the \ExBaseMonths{} months before
+(Fig.~\ref{fig:exits}). Over the same time the dormant \texttt{P2TR} stock more than doubled, from an average of
+\ExBaseStockAvgBtc~BTC to \ExFocusStockAvgBtc~BTC. Per bitcoin of dormant stock, \ExFocusRatePct\% was spent each month
+after the merge against \ExBaseRatePct\% before, a ratio of \ExRateStockRatio. The rate was already
+\ExJanAprRatePct\% from January to April 2026, before and around the merge. One month, \ExPeakMonth, holds
+\ExJulShareOfFocus\% of the value spent after the merge.
+
+\textbf{Most of the value now goes to hash-based outputs, but mostly to keys that are already public.} After the
+merge, \ExFocusToHashShare\% of the dormant value went to hash-based outputs, against \ExBaseToHashShare\% before;
+\texttt{P2WPKH} alone took \ExFocusDestWpkh\%. Of the value sent to hash-based outputs, \ExFocusFreshDay\% went to keys
+or scripts that had not appeared on the ledger by the end of the spend day, and \ExFocusFreshCut\% to ones still
+unpublished at the cut. The remaining \ExFocusNotFreshDay\% went to keys that were already public, which leaves the
+coins exposed. In \ExPeakMonth, \ExPeakDestWpkh\% of the value went to \texttt{P2WPKH} outputs and \ExPeakFreshDay\% of
+the hash-bound value to fresh keys.
+
+\textbf{Concentration did not rise.} The common-input heuristic groups the transactions after the merge into
+\ExFocusClustersA{} clusters, after setting aside \ExFocusCjTxs{} CoinJoin-like transactions that spent
+\ExFocusCjBtc~BTC, against \ExBaseCjBtc~BTC in the longer period before. The three largest clusters spent
+\ExFocusTopThreeA\% of the dormant value, the same share as before (\ExBaseTopThreeA\%); the five largest spent
+\ExFocusTopFiveA\%, against \ExBaseTopFiveA\%. Adding common funding transactions merges clusters to
+\ExFocusClustersB{} but leaves the top shares unchanged. Neither reading of our pre-registered claim rule fits
+cleanly: the spending is not confined to a few spenders, and it is not a broad move to fresh keys. The motive is not
+observable.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig5_p2tr_exits}
+\caption{Dormant \texttt{P2TR} value spent each month from January 2024, allocated to the output types of the
+spending transactions in proportion to output value, and the share of each month's value spent by its largest
+common-input cluster (right axis).}
+\label{fig:exits}
+\end{figure}

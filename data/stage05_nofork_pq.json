@@ -1,0 +1,583 @@
+{
+  "bare_pq_by_family": {
+    "pqb_proto_4887": {
+      "ecc_ops": [
+        4
+      ],
+      "first_utc": "2026-10-06 14:58:04 UTC",
+      "last_utc": "2026-10-13 14:58:14 UTC",
+      "lock_vsize_median": 4977,
+      "max_height": 971259,
+      "min_height": 970187,
+      "n_outputs": 2,
+      "n_spent": 2,
+      "n_unspent": 0,
+      "nonpush_ops": [
+        179
+      ],
+      "script_bytes": [
+        4887
+      ],
+      "spend_vsize_median": 1596,
+      "spends_input_keys_has_ecdsa": 2,
+      "spends_input_keys_has_pk": 2,
+      "spent_sats": 91607,
+      "total_btc": 0.00091607,
+      "total_sats": 91607,
+      "unspent_btc": 0.0,
+      "unspent_sats": 0
+    },
+    "pqb_proto_4908": {
+      "ecc_ops": [
+        5
+      ],
+      "first_utc": "2026-10-22 22:38:20 UTC",
+      "last_utc": "2026-11-16 11:22:47 UTC",
+      "lock_vsize_median": 4998,
+      "max_height": 976116,
+      "min_height": 972666,
+      "n_outputs": 11,
+      "n_spent": 11,
+      "n_unspent": 0,
+      "nonpush_ops": [
+        180
+      ],
+      "script_bytes": [
+        4908
+      ],
+      "spend_vsize_median": 1577,
+      "spends_input_keys_has_ecdsa": 11,
+      "spends_input_keys_has_pk": 11,
+      "spent_sats": 504050,
+      "total_btc": 0.0050405,
+      "total_sats": 504050,
+      "unspent_btc": 0.0,
+      "unspent_sats": 0
+    },
+    "pqb_v1_4696": {
+      "ecc_ops": [
+        6
+      ],
+      "first_utc": "2026-11-14 15:37:08 UTC",
+      "last_utc": "2026-12-09 23:18:45 UTC",
+      "lock_vsize_median": 4786,
+      "max_height": 979479,
+      "min_height": 975813,
+      "n_outputs": 20,
+      "n_spent": 19,
+      "n_unspent": 1,
+      "nonpush_ops": [
+        180
+      ],
+      "script_bytes": [
+        4696
+      ],
+      "spend_vsize_median": 1554,
+      "spends_input_keys_has_ecdsa": 19,
+      "spends_input_keys_has_pk": 19,
+      "spent_sats": 996339,
+      "total_btc": 0.01011339,
+      "total_sats": 1011339,
+      "unspent_btc": 0.00015,
+      "unspent_sats": 15000
+    },
+    "qsb_9923": {
+      "ecc_ops": [
+        5
+      ],
+      "first_utc": "2026-07-16 17:16:53 UTC",
+      "last_utc": "2026-11-27 01:07:21 UTC",
+      "lock_vsize_median": 10044,
+      "max_height": 977737,
+      "min_height": 958306,
+      "n_outputs": 5,
+      "n_spent": 4,
+      "n_unspent": 1,
+      "nonpush_ops": [
+        181
+      ],
+      "script_bytes": [
+        9923
+      ],
+      "spend_vsize_median": 1322,
+      "spends_input_keys_has_ecdsa": 0,
+      "spends_input_keys_has_pk": 4,
+      "spent_sats": 360000,
+      "total_btc": 0.0037,
+      "total_sats": 370000,
+      "unspent_btc": 0.0001,
+      "unspent_sats": 10000
+    },
+    "qsb_variant_9kb": {
+      "ecc_ops": [
+        6,
+        8,
+        9,
+        11,
+        14,
+        17
+      ],
+      "first_utc": "2026-11-23 13:31:21 UTC",
+      "last_utc": "2026-12-10 14:43:15 UTC",
+      "lock_vsize_median": 10077,
+      "max_height": 979562,
+      "min_height": 977209,
+      "n_outputs": 7,
+      "n_spent": 5,
+      "n_unspent": 2,
+      "nonpush_ops": [
+        179,
+        180,
+        181,
+        182,
+        183
+      ],
+      "script_bytes": [
+        8623,
+        9846,
+        9937,
+        9954,
+        9987,
+        9999
+      ],
+      "spend_vsize_median": 1748,
+      "spends_input_keys_has_ecdsa": 5,
+      "spends_input_keys_has_pk": 1,
+      "spent_sats": 384917,
+      "total_btc": 0.00472712,
+      "total_sats": 472712,
+      "unspent_btc": 0.00087795,
+      "unspent_sats": 87795
+    }
+  },
+  "completeness_checks": {
+    "bare_nonstandard_ge1500_total": 45,
+    "bare_unverified_classes": 0,
+    "p2wsh_1500_3600_with_1_ecdsa_gt2wit_since_978000": 0,
+    "p2wsh_1500_3600_with_2_to_9_ecdsa_since_978000": 0,
+    "p2wsh_excluded_classical_100of100": 1,
+    "p2wsh_ge1000_ge10ecdsa_total": 5525
+  },
+  "headline_totals": {
+    "bare_pq_btc": 0.02449708,
+    "bare_pq_outputs": 45,
+    "bare_pq_sats": 2449708,
+    "bare_pq_spent": 41,
+    "bare_pq_unspent": 4,
+    "bare_pq_unspent_btc": 0.00112795,
+    "bare_pq_unspent_sats": 112795,
+    "bare_spends_flagged_by_input_keys_ecdsa": 37,
+    "bare_spends_flagged_by_input_keys_pk": 37,
+    "combined_btc": 0.20981934,
+    "combined_outputs_and_spends": 5569,
+    "combined_sats": 20981934,
+    "p2wsh_pqsb_btc": 0.18532226,
+    "p2wsh_pqsb_chained_from_pqsb": 36,
+    "p2wsh_pqsb_distinct_funding_txs": 1843,
+    "p2wsh_pqsb_flagged_by_input_keys_ecdsa": 5524,
+    "p2wsh_pqsb_flagged_by_input_keys_script_key": 5524,
+    "p2wsh_pqsb_full_block_equivalents": 6.2395,
+    "p2wsh_pqsb_median_sats": 1500,
+    "p2wsh_pqsb_non_opret_dest_p2tr_share": 0.7649,
+    "p2wsh_pqsb_sats": 18532226,
+    "p2wsh_pqsb_spends": 5524,
+    "p2wsh_pqsb_total_vbytes": 6239504,
+    "pct_p2wsh_at_201_op_consensus_cap": 100.0,
+    "pct_using_ecc_opcodes": 100.0
+  },
+  "lock_reuse_pqsb_segwit": {
+    "distinct_locks_spent": 5517,
+    "distinct_locks_spent_more_than_once": 6,
+    "distinct_spending_txs": 5521,
+    "locks_paid_more_than_once": 9,
+    "locks_spent_more_than_once": 6,
+    "max_payments_to_one_lock": 111,
+    "max_spends_of_one_lock": 3,
+    "outputs_paid_after_lock_spend": 113,
+    "outputs_paying_spent_locks": 5646,
+    "outputs_per_lock_histogram": {
+      "1": 5508,
+      "11": 1,
+      "111": 1,
+      "2": 5,
+      "3": 2
+    },
+    "outputs_spent": 5524,
+    "outputs_unspent_at_end": 122,
+    "pqsb_segwit_spends": 5524,
+    "repeat_spends_of_spent_locks": 7,
+    "sats_paid_after_lock_spend": 422971,
+    "sats_unspent_at_end": 398349,
+    "spends_per_lock_histogram": {
+      "1": 5511,
+      "2": 5,
+      "3": 1
+    }
+  },
+  "p2wsh_pqsb_by_family": {
+    "pqsb_segwit_1985": {
+      "first_utc": "2026-12-03 00:04:34 UTC",
+      "input_keys_has_ecdsa": 5459,
+      "input_keys_has_script_key": 5459,
+      "last_utc": "2026-12-13 22:27:04 UTC",
+      "max_height": 980043,
+      "min_height": 978542,
+      "n_spends": 5459,
+      "spend_vsize_median": 1072,
+      "total_btc": 0.16542435,
+      "total_sats": 16542435,
+      "total_vsize": 6161289,
+      "value_sats_max": 430004,
+      "value_sats_median": 1500,
+      "value_sats_min": 330
+    },
+    "pqsb_segwit_2036": {
+      "first_utc": "2026-12-10 11:36:23 UTC",
+      "input_keys_has_ecdsa": 2,
+      "input_keys_has_script_key": 2,
+      "last_utc": "2026-12-12 04:03:03 UTC",
+      "max_height": 979750,
+      "min_height": 979538,
+      "n_spends": 2,
+      "spend_vsize_median": 1077,
+      "total_btc": 0.00018545,
+      "total_sats": 18545,
+      "total_vsize": 2142,
+      "value_sats_max": 10000,
+      "value_sats_median": 10000,
+      "value_sats_min": 8545
+    },
+    "pqsb_segwit_2165": {
+      "first_utc": "2026-11-30 20:23:58 UTC",
+      "input_keys_has_ecdsa": 3,
+      "input_keys_has_script_key": 3,
+      "last_utc": "2026-12-01 11:45:36 UTC",
+      "max_height": 978324,
+      "min_height": 978237,
+      "n_spends": 3,
+      "spend_vsize_median": 1120,
+      "total_btc": 0.00155617,
+      "total_sats": 155617,
+      "total_vsize": 3360,
+      "value_sats_max": 95317,
+      "value_sats_median": 40000,
+      "value_sats_min": 20300
+    },
+    "pqsb_segwit_2176": {
+      "first_utc": "2026-12-06 16:48:44 UTC",
+      "input_keys_has_ecdsa": 1,
+      "input_keys_has_script_key": 1,
+      "last_utc": "2026-12-06 16:48:44 UTC",
+      "max_height": 979034,
+      "min_height": 979034,
+      "n_spends": 1,
+      "spend_vsize_median": 1076,
+      "total_btc": 5e-05,
+      "total_sats": 5000,
+      "total_vsize": 1076,
+      "value_sats_max": 5000,
+      "value_sats_median": 5000,
+      "value_sats_min": 5000
+    },
+    "pqsb_segwit_2205": {
+      "first_utc": "2026-12-02 10:11:52 UTC",
+      "input_keys_has_ecdsa": 1,
+      "input_keys_has_script_key": 1,
+      "last_utc": "2026-12-02 10:11:52 UTC",
+      "max_height": 978456,
+      "min_height": 978456,
+      "n_spends": 1,
+      "spend_vsize_median": 1130,
+      "total_btc": 0.00031559,
+      "total_sats": 31559,
+      "total_vsize": 1130,
+      "value_sats_max": 31559,
+      "value_sats_median": 31559,
+      "value_sats_min": 31559
+    },
+    "pqsb_segwit_2526": {
+      "first_utc": "2026-12-08 01:15:40 UTC",
+      "input_keys_has_ecdsa": 1,
+      "input_keys_has_script_key": 1,
+      "last_utc": "2026-12-08 01:15:40 UTC",
+      "max_height": 979222,
+      "min_height": 979222,
+      "n_spends": 1,
+      "spend_vsize_median": 1213,
+      "total_btc": 0.00015,
+      "total_sats": 15000,
+      "total_vsize": 1213,
+      "value_sats_max": 15000,
+      "value_sats_median": 15000,
+      "value_sats_min": 15000
+    },
+    "pqsb_segwit_2629": {
+      "first_utc": "2026-12-03 17:54:36 UTC",
+      "input_keys_has_ecdsa": 1,
+      "input_keys_has_script_key": 1,
+      "last_utc": "2026-12-03 17:54:36 UTC",
+      "max_height": 978653,
+      "min_height": 978653,
+      "n_spends": 1,
+      "spend_vsize_median": 1173,
+      "total_btc": 0.00048672,
+      "total_sats": 48672,
+      "total_vsize": 1173,
+      "value_sats_max": 48672,
+      "value_sats_median": 48672,
+      "value_sats_min": 48672
+    },
+    "pqsb_segwit_2686": {
+      "first_utc": "2026-12-07 23:53:50 UTC",
+      "input_keys_has_ecdsa": 49,
+      "input_keys_has_script_key": 49,
+      "last_utc": "2026-12-13 22:27:04 UTC",
+      "max_height": 980043,
+      "min_height": 979214,
+      "n_spends": 49,
+      "spend_vsize_median": 1192,
+      "total_btc": 0.01569538,
+      "total_sats": 1569538,
+      "total_vsize": 63836,
+      "value_sats_max": 287144,
+      "value_sats_median": 20000,
+      "value_sats_min": 1500
+    },
+    "pqsb_segwit_2848": {
+      "first_utc": "2026-12-09 12:48:39 UTC",
+      "input_keys_has_ecdsa": 6,
+      "input_keys_has_script_key": 6,
+      "last_utc": "2026-12-13 23:29:13 UTC",
+      "max_height": 980053,
+      "min_height": 979426,
+      "n_spends": 6,
+      "spend_vsize_median": 1284,
+      "total_btc": 0.00106981,
+      "total_sats": 106981,
+      "total_vsize": 10128,
+      "value_sats_max": 30001,
+      "value_sats_median": 21000,
+      "value_sats_min": 10000
+    },
+    "pqsb_segwit_3595": {
+      "first_utc": "2026-12-07 04:12:04 UTC",
+      "input_keys_has_ecdsa": 1,
+      "input_keys_has_script_key": 1,
+      "last_utc": "2026-12-07 04:12:04 UTC",
+      "max_height": 979112,
+      "min_height": 979112,
+      "n_spends": 1,
+      "spend_vsize_median": 1415,
+      "total_btc": 0.00038879,
+      "total_sats": 38879,
+      "total_vsize": 1415,
+      "value_sats_max": 38879,
+      "value_sats_median": 38879,
+      "value_sats_min": 38879
+    }
+  },
+  "p2wsh_pqsb_daily": {
+    "2026-11-30": {
+      "n_spends": 2,
+      "total_sats": 135317,
+      "total_vsize": 2240
+    },
+    "2026-12-01": {
+      "n_spends": 1,
+      "total_sats": 20300,
+      "total_vsize": 1120
+    },
+    "2026-12-02": {
+      "n_spends": 1,
+      "total_sats": 31559,
+      "total_vsize": 1130
+    },
+    "2026-12-03": {
+      "n_spends": 2,
+      "total_sats": 80286,
+      "total_vsize": 2233
+    },
+    "2026-12-04": {
+      "n_spends": 1,
+      "total_sats": 83653,
+      "total_vsize": 1060
+    },
+    "2026-12-05": {
+      "n_spends": 19,
+      "total_sats": 161954,
+      "total_vsize": 20987
+    },
+    "2026-12-06": {
+      "n_spends": 373,
+      "total_sats": 2071192,
+      "total_vsize": 404227
+    },
+    "2026-12-07": {
+      "n_spends": 191,
+      "total_sats": 1715082,
+      "total_vsize": 232431
+    },
+    "2026-12-08": {
+      "n_spends": 2273,
+      "total_sats": 5582751,
+      "total_vsize": 2582231
+    },
+    "2026-12-09": {
+      "n_spends": 1812,
+      "total_sats": 5197728,
+      "total_vsize": 2017432
+    },
+    "2026-12-10": {
+      "n_spends": 240,
+      "total_sats": 2073532,
+      "total_vsize": 283008
+    },
+    "2026-12-11": {
+      "n_spends": 64,
+      "total_sats": 283022,
+      "total_vsize": 73630
+    },
+    "2026-12-12": {
+      "n_spends": 99,
+      "total_sats": 572539,
+      "total_vsize": 116722
+    },
+    "2026-12-13": {
+      "n_spends": 446,
+      "total_sats": 523311,
+      "total_vsize": 508311
+    }
+  },
+  "p2wsh_pqsb_destinations": {
+    "op_return": {
+      "n_outputs": 55,
+      "total_btc": 2e-07,
+      "total_sats": 20
+    },
+    "p2a": {
+      "n_outputs": 9,
+      "total_btc": 2.16e-05,
+      "total_sats": 2160
+    },
+    "p2sh": {
+      "n_outputs": 9,
+      "total_btc": 0.00062338,
+      "total_sats": 62338
+    },
+    "p2tr": {
+      "n_outputs": 6555,
+      "total_btc": 0.42911501,
+      "total_sats": 42911501
+    },
+    "p2wpkh": {
+      "n_outputs": 1696,
+      "total_btc": 0.12202906,
+      "total_sats": 12202906
+    },
+    "p2wsh": {
+      "n_outputs": 301,
+      "total_btc": 0.01383938,
+      "total_sats": 1383938
+    }
+  },
+  "pins": {
+    "chain_manifest_seq": 92,
+    "chain_manifest_sha256": "995692a24ae4f4154f74c92a1df91569b667a7f567ee33b0f23c66d557339a85",
+    "keys_manifest_seq": 49,
+    "keys_manifest_sha256": "6315838c13dbd7aae7d8dffe1a96c6b83fbabbd797e03f98606c252ad45e7fe3",
+    "keys_tip": 980164,
+    "protocol_pins": {
+      "babbush_prx_quantum_doi": "10.1103/j3xf-bw18",
+      "bip_360_commit": "59520473c15b",
+      "bip_361_commit": "da7cc678d522",
+      "bip_362_pr2294_commit": "89b9ef8ea235",
+      "bitcoin_years_zenodo": "10.5281/zenodo.24287389",
+      "espresso_pqsb_delving": "delvingbitcoin.org/t/practical-quantum-safe-bitcoin/3228",
+      "fireblocks_pqb_commit": "e99da3d2ed5d"
+    }
+  },
+  "published_benchmark_vectors": {
+    "pqb_lock": {
+      "family": "pqb_v1_4696",
+      "height": 975813,
+      "input_keys_spend_has_ecdsa": true,
+      "input_keys_spend_has_pk": true,
+      "lock_vsize": 4786,
+      "lock_weight": 19141,
+      "spend_vsize": 1508,
+      "spend_weight": 6032,
+      "spent_height": 975838,
+      "txid": "7bad128d9968b6256977061ea896b838fd2564a51d1dd6ecc9c95bc4c0d66788",
+      "utc": "2026-11-14 15:37:08 UTC",
+      "value_sats": 17730,
+      "verified_profile": {
+        "ecc_ops": 6,
+        "family": "pqb_v1_4696",
+        "nonpush_ops": 180,
+        "op_checkmultisig": 1,
+        "op_checksig": 3,
+        "op_checksigverify": 2,
+        "op_hash160": 9,
+        "push_20": 154,
+        "push_9": 109
+      }
+    },
+    "pqsb_spend": {
+      "family": "pqsb_segwit_2205",
+      "funded_height": 978454,
+      "height": 978456,
+      "input_keys_has_ecdsa": true,
+      "input_keys_n_script_keys": 1,
+      "prev_script_type": "p2wsh",
+      "spend_vsize": 1130,
+      "spend_weight": 4518,
+      "txid": "aa73b4816285c47069c989753a756c0afe24924a7140fd4456d8c1459e3bc8b7",
+      "utc": "2026-12-02 10:11:52 UTC",
+      "value_sats": 31559,
+      "verified_profile": {
+        "ecc_ops": 41,
+        "family": "pqsb_segwit_2205",
+        "n_ecdsa_sigs": 21,
+        "nonpush_ops": 201,
+        "op_checksig": 1,
+        "op_checksigverify": 40,
+        "op_codeseparator": 10,
+        "op_hash160": 10,
+        "push_20": 90,
+        "wit_items": 52
+      },
+      "witness_items": 52,
+      "witness_len": 4133
+    },
+    "qsb_lock": {
+      "family": "qsb_9923",
+      "height": 958306,
+      "input_keys_spend_has_ecdsa": false,
+      "input_keys_spend_has_pk": true,
+      "lock_vsize": 10044,
+      "lock_weight": 40173,
+      "spend_vsize": 1321,
+      "spend_weight": 5282,
+      "spent_height": 964199,
+      "txid": "43d8d42e3c2b986cd3791eae6ee09775eab2b16b78705305ded2e7b45a23c8b4",
+      "utc": "2026-07-16 17:16:53 UTC",
+      "value_sats": 10000,
+      "verified_profile": {
+        "ecc_ops": 5,
+        "family": "qsb_9923",
+        "nonpush_ops": 181,
+        "op_checkmultisig": 1,
+        "op_checksig": 0,
+        "op_checksigverify": 4,
+        "op_hash160": 15,
+        "push_20": 300,
+        "push_9": 300
+      }
+    }
+  },
+  "scan_range": {
+    "end_height": 980056,
+    "start_height": 958000
+  },
+  "stage": "05_nofork_pq_audit"
+}

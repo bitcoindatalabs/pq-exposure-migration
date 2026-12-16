@@ -1,0 +1,2990 @@
+{
+  "checkpoints": {
+    "duncan_975019": {
+      "ablations": {
+        "delta_incl_gt200_noninscr_tap_minus_primary": {
+          "btc": 0.00313575,
+          "sats": 313575,
+          "utxos": 8
+        },
+        "delta_incl_tap_cross_scripts_minus_primary": {
+          "btc": 5.5e-05,
+          "sats": 5500,
+          "utxos": 1
+        },
+        "delta_incl_unfilt_tap_keys_minus_primary": {
+          "btc": 0.00488807,
+          "sats": 488807,
+          "utxos": 18
+        },
+        "delta_own_spent_only_minus_primary": {
+          "btc": -5000.29682718,
+          "sats": -500029682718,
+          "utxos": -247541
+        },
+        "delta_primary_no_own_fallback_minus_primary": {
+          "btc": 0.0,
+          "sats": 0,
+          "utxos": 0
+        }
+      },
+      "by_type": {
+        "multisig": {
+          "incl_gt200_noninscr_tap": {
+            "btc": 68.36552588,
+            "sats": 6836552588,
+            "share_of_type": 1.0,
+            "utxos": 2618495
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 68.36552588,
+            "sats": 6836552588,
+            "share_of_type": 1.0,
+            "utxos": 2618495
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 68.36552588,
+            "sats": 6836552588,
+            "share_of_type": 1.0,
+            "utxos": 2618495
+          },
+          "own_spent_only": {
+            "btc": 68.36552588,
+            "sats": 6836552588,
+            "share_of_type": 1.0,
+            "utxos": 2618495
+          },
+          "primary_bip362": {
+            "btc": 68.36552588,
+            "sats": 6836552588,
+            "share_of_type": 1.0,
+            "utxos": 2618495
+          },
+          "primary_no_own_fallback": {
+            "btc": 68.36552588,
+            "sats": 6836552588,
+            "share_of_type": 1.0,
+            "utxos": 2618495
+          },
+          "unspent_btc": 68.36552588,
+          "unspent_sats": 6836552588,
+          "unspent_utxos": 2618495
+        },
+        "nonstandard": {
+          "incl_gt200_noninscr_tap": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "own_spent_only": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "primary_bip362": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "primary_no_own_fallback": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "unspent_btc": 2617.60760111,
+          "unspent_sats": 261760760111,
+          "unspent_utxos": 20340
+        },
+        "other_combined": {
+          "note": "nonstandard + witness_unknown + p2a (UNDETERMINED in BIP-362; 0% in duncan0k/shridlock exposed totals)",
+          "unspent_btc": 2618.14531872,
+          "unspent_sats": 261814531872,
+          "unspent_utxos": 117459
+        },
+        "p2a": {
+          "incl_gt200_noninscr_tap": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "own_spent_only": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "primary_bip362": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "primary_no_own_fallback": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "unspent_btc": 0.0,
+          "unspent_sats": 0,
+          "unspent_utxos": 0
+        },
+        "p2pk": {
+          "incl_gt200_noninscr_tap": {
+            "btc": 1714618.81151705,
+            "sats": 171461881151705,
+            "share_of_type": 1.0,
+            "utxos": 44972
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 1714618.81151705,
+            "sats": 171461881151705,
+            "share_of_type": 1.0,
+            "utxos": 44972
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 1714618.81151705,
+            "sats": 171461881151705,
+            "share_of_type": 1.0,
+            "utxos": 44972
+          },
+          "own_spent_only": {
+            "btc": 1714618.81151705,
+            "sats": 171461881151705,
+            "share_of_type": 1.0,
+            "utxos": 44972
+          },
+          "primary_bip362": {
+            "btc": 1714618.81151705,
+            "sats": 171461881151705,
+            "share_of_type": 1.0,
+            "utxos": 44972
+          },
+          "primary_no_own_fallback": {
+            "btc": 1714618.81151705,
+            "sats": 171461881151705,
+            "share_of_type": 1.0,
+            "utxos": 44972
+          },
+          "unspent_btc": 1714618.81151705,
+          "unspent_sats": 171461881151705,
+          "unspent_utxos": 44972
+        },
+        "p2pkh": {
+          "cross_type_uplift_over_own_spent": {
+            "btc": 984.94457746,
+            "sats": 98494457746,
+            "utxos": 227335
+          },
+          "distinct_exposed_own_spent_programs": 3946905,
+          "distinct_exposed_primary_programs": 3990207,
+          "distinct_unspent_programs": 21105963,
+          "incl_gt200_noninscr_tap": {
+            "btc": 1161815.62475127,
+            "sats": 116181562475127,
+            "share_of_type": 0.25805,
+            "utxos": 17351031
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 1161815.62475127,
+            "sats": 116181562475127,
+            "share_of_type": 0.25805,
+            "utxos": 17351031
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 1161815.62499359,
+            "sats": 116181562499359,
+            "share_of_type": 0.25805,
+            "utxos": 17351039
+          },
+          "own_spent_only": {
+            "btc": 1160830.68017381,
+            "sats": 116083068017381,
+            "share_of_type": 0.257831,
+            "utxos": 17123696
+          },
+          "primary_bip362": {
+            "btc": 1161815.62475127,
+            "sats": 116181562475127,
+            "share_of_type": 0.25805,
+            "utxos": 17351031
+          },
+          "primary_no_own_fallback": {
+            "btc": 1161815.62475127,
+            "sats": 116181562475127,
+            "share_of_type": 0.25805,
+            "utxos": 17351031
+          },
+          "unspent_btc": 4502293.80740877,
+          "unspent_sats": 450229380740877,
+          "unspent_utxos": 43720752
+        },
+        "p2sh": {
+          "cross_type_uplift_over_own_spent": {
+            "btc": 533.73995791,
+            "sats": 53373995791,
+            "utxos": 6463
+          },
+          "distinct_exposed_own_spent_programs": 1098228,
+          "distinct_exposed_primary_programs": 1102552,
+          "distinct_unspent_programs": 6104553,
+          "incl_gt200_noninscr_tap": {
+            "btc": 1177666.07927523,
+            "sats": 117766607927523,
+            "share_of_type": 0.320177,
+            "utxos": 5373889
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 1177666.07933023,
+            "sats": 117766607933023,
+            "share_of_type": 0.320177,
+            "utxos": 5373890
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 1177666.07927523,
+            "sats": 117766607927523,
+            "share_of_type": 0.320177,
+            "utxos": 5373889
+          },
+          "own_spent_only": {
+            "btc": 1177132.33931732,
+            "sats": 117713233931732,
+            "share_of_type": 0.320032,
+            "utxos": 5367426
+          },
+          "p2sh_cross_script_only": {
+            "btc": 1.68479046,
+            "sats": 168479046,
+            "utxos": 227
+          },
+          "p2sh_wrap_only": {
+            "btc": 532.05516745,
+            "sats": 53205516745,
+            "utxos": 6236
+          },
+          "primary_bip362": {
+            "btc": 1177666.07927523,
+            "sats": 117766607927523,
+            "share_of_type": 0.320177,
+            "utxos": 5373889
+          },
+          "primary_no_own_fallback": {
+            "btc": 1177666.07927523,
+            "sats": 117766607927523,
+            "share_of_type": 0.320177,
+            "utxos": 5373889
+          },
+          "unspent_btc": 3678167.09519,
+          "unspent_sats": 367816709519000,
+          "unspent_utxos": 11715505
+        },
+        "p2tr": {
+          "incl_gt200_noninscr_tap": {
+            "btc": 222545.28090965,
+            "sats": 22254528090965,
+            "share_of_type": 1.0,
+            "utxos": 53016095
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 222545.28090965,
+            "sats": 22254528090965,
+            "share_of_type": 1.0,
+            "utxos": 53016095
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 222545.28090965,
+            "sats": 22254528090965,
+            "share_of_type": 1.0,
+            "utxos": 53016095
+          },
+          "own_spent_only": {
+            "btc": 222545.28090965,
+            "sats": 22254528090965,
+            "share_of_type": 1.0,
+            "utxos": 53016095
+          },
+          "primary_bip362": {
+            "btc": 222545.28090965,
+            "sats": 22254528090965,
+            "share_of_type": 1.0,
+            "utxos": 53016095
+          },
+          "primary_no_own_fallback": {
+            "btc": 222545.28090965,
+            "sats": 22254528090965,
+            "share_of_type": 1.0,
+            "utxos": 53016095
+          },
+          "unspent_btc": 222545.28090965,
+          "unspent_sats": 22254528090965,
+          "unspent_utxos": 53016095
+        },
+        "p2wpkh": {
+          "cross_type_uplift_over_own_spent": {
+            "btc": 501.85605651,
+            "sats": 50185605651,
+            "utxos": 13451
+          },
+          "distinct_exposed_own_spent_programs": 3849544,
+          "distinct_exposed_primary_programs": 3858247,
+          "distinct_unspent_programs": 23668481,
+          "incl_gt200_noninscr_tap": {
+            "btc": 2137826.03122463,
+            "sats": 213782603122463,
+            "share_of_type": 0.257257,
+            "utxos": 21494788
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 2137826.02808888,
+            "sats": 213782602808888,
+            "share_of_type": 0.257257,
+            "utxos": 21494780
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 2137826.03273463,
+            "sats": 213782603273463,
+            "share_of_type": 0.257257,
+            "utxos": 21494790
+          },
+          "own_spent_only": {
+            "btc": 2137324.17203237,
+            "sats": 213732417203237,
+            "share_of_type": 0.257197,
+            "utxos": 21481329
+          },
+          "primary_bip362": {
+            "btc": 2137826.02808888,
+            "sats": 213782602808888,
+            "share_of_type": 0.257257,
+            "utxos": 21494780
+          },
+          "primary_no_own_fallback": {
+            "btc": 2137826.02808888,
+            "sats": 213782602808888,
+            "share_of_type": 0.257257,
+            "utxos": 21494780
+          },
+          "unspent_btc": 8310066.70596942,
+          "unspent_sats": 831006670596942,
+          "unspent_utxos": 49586772
+        },
+        "p2wsh": {
+          "cross_type_uplift_over_own_spent": {
+            "btc": 2979.7562353,
+            "sats": 297975623530,
+            "utxos": 292
+          },
+          "distinct_exposed_own_spent_programs": 94417,
+          "distinct_exposed_primary_programs": 94561,
+          "distinct_unspent_programs": 1207164,
+          "incl_gt200_noninscr_tap": {
+            "btc": 749583.85931776,
+            "sats": 74958385931776,
+            "share_of_type": 0.446492,
+            "utxos": 464244
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 749583.85931776,
+            "sats": 74958385931776,
+            "share_of_type": 0.446492,
+            "utxos": 464244
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 749583.85931776,
+            "sats": 74958385931776,
+            "share_of_type": 0.446492,
+            "utxos": 464244
+          },
+          "own_spent_only": {
+            "btc": 746604.10308246,
+            "sats": 74660410308246,
+            "share_of_type": 0.444717,
+            "utxos": 463952
+          },
+          "primary_bip362": {
+            "btc": 749583.85931776,
+            "sats": 74958385931776,
+            "share_of_type": 0.446492,
+            "utxos": 464244
+          },
+          "primary_no_own_fallback": {
+            "btc": 749583.85931776,
+            "sats": 74958385931776,
+            "share_of_type": 0.446492,
+            "utxos": 464244
+          },
+          "unspent_btc": 1678829.15190045,
+          "unspent_sats": 167882915190045,
+          "unspent_utxos": 2838697
+        },
+        "witness_unknown": {
+          "incl_gt200_noninscr_tap": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "own_spent_only": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "primary_bip362": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "primary_no_own_fallback": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "unspent_btc": 0.53771761,
+          "unspent_sats": 53771761,
+          "unspent_utxos": 97119
+        }
+      },
+      "by_value_band": {
+        "1_to_100btc": {
+          "own_spent_only_btc": 2740592.54458642,
+          "own_spent_only_share": 0.401131,
+          "primary_bip362_btc": 2742381.66011019,
+          "primary_bip362_share": 0.401392,
+          "primary_bip362_utxos": 207865,
+          "unspent_btc": 6832170.25228873,
+          "unspent_utxos": 1051150
+        },
+        "ge_100btc": {
+          "own_spent_only_btc": 4115168.20080012,
+          "own_spent_only_share": 0.355157,
+          "primary_bip362_btc": 4117914.74285795,
+          "primary_bip362_share": 0.355394,
+          "primary_bip362_utxos": 6727,
+          "unspent_btc": 11586897.46105593,
+          "unspent_utxos": 23103
+        },
+        "lt_1btc": {
+          "own_spent_only_btc": 303363.007172,
+          "own_spent_only_share": 0.17949,
+          "primary_bip362_btc": 303827.64641758,
+          "primary_bip362_share": 0.179765,
+          "primary_bip362_utxos": 100148914,
+          "unspent_btc": 1690139.65039528,
+          "unspent_utxos": 162584494
+        }
+      },
+      "height": 975019,
+      "totals": {
+        "bip362_fail_closed_incl_undetermined": {
+          "btc": 7166742.19470444,
+          "sats": 716674219470444,
+          "share_of_supply": 0.356391,
+          "utxos": 100480965
+        },
+        "incl_gt200_noninscr_tap": {
+          "btc": 7164124.05252147,
+          "sats": 716412405252147,
+          "share_of_supply": 0.356261,
+          "utxos": 100363514
+        },
+        "incl_tap_cross_scripts": {
+          "btc": 7164124.04944072,
+          "sats": 716412404944072,
+          "share_of_supply": 0.356261,
+          "utxos": 100363507
+        },
+        "incl_unfilt_tap_keys": {
+          "btc": 7164124.05427379,
+          "sats": 716412405427379,
+          "share_of_supply": 0.356261,
+          "utxos": 100363524
+        },
+        "other_undetermined_btc": 2618.14531872,
+        "own_spent_only": {
+          "btc": 7159123.75255854,
+          "sats": 715912375255854,
+          "share_of_supply": 0.356012,
+          "utxos": 100115965
+        },
+        "primary_bip362": {
+          "btc": 7164124.04938572,
+          "sats": 716412404938572,
+          "share_of_supply": 0.356261,
+          "utxos": 100363506
+        },
+        "primary_no_own_fallback": {
+          "btc": 7164124.04938572,
+          "sats": 716412404938572,
+          "share_of_supply": 0.356261,
+          "utxos": 100363506
+        },
+        "unspent_btc": 20109207.36373994,
+        "unspent_sats": 2010920736373994,
+        "unspent_utxos": 163658747
+      }
+    },
+    "p04_nov30_978255": {
+      "ablations": {
+        "delta_incl_gt200_noninscr_tap_minus_primary": {
+          "btc": 0.00313575,
+          "sats": 313575,
+          "utxos": 8
+        },
+        "delta_incl_tap_cross_scripts_minus_primary": {
+          "btc": 5.5e-05,
+          "sats": 5500,
+          "utxos": 1
+        },
+        "delta_incl_unfilt_tap_keys_minus_primary": {
+          "btc": 0.00488807,
+          "sats": 488807,
+          "utxos": 18
+        },
+        "delta_own_spent_only_minus_primary": {
+          "btc": -4990.61690983,
+          "sats": -499061690983,
+          "utxos": -247867
+        },
+        "delta_primary_no_own_fallback_minus_primary": {
+          "btc": 0.0,
+          "sats": 0,
+          "utxos": 0
+        }
+      },
+      "by_type": {
+        "multisig": {
+          "incl_gt200_noninscr_tap": {
+            "btc": 67.55378592,
+            "sats": 6755378592,
+            "share_of_type": 1.0,
+            "utxos": 2569885
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 67.55378592,
+            "sats": 6755378592,
+            "share_of_type": 1.0,
+            "utxos": 2569885
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 67.55378592,
+            "sats": 6755378592,
+            "share_of_type": 1.0,
+            "utxos": 2569885
+          },
+          "own_spent_only": {
+            "btc": 67.55378592,
+            "sats": 6755378592,
+            "share_of_type": 1.0,
+            "utxos": 2569885
+          },
+          "primary_bip362": {
+            "btc": 67.55378592,
+            "sats": 6755378592,
+            "share_of_type": 1.0,
+            "utxos": 2569885
+          },
+          "primary_no_own_fallback": {
+            "btc": 67.55378592,
+            "sats": 6755378592,
+            "share_of_type": 1.0,
+            "utxos": 2569885
+          },
+          "unspent_btc": 67.55378592,
+          "unspent_sats": 6755378592,
+          "unspent_utxos": 2569885
+        },
+        "nonstandard": {
+          "incl_gt200_noninscr_tap": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "own_spent_only": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "primary_bip362": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "primary_no_own_fallback": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "unspent_btc": 2617.6087391,
+          "unspent_sats": 261760873910,
+          "unspent_utxos": 20337
+        },
+        "other_combined": {
+          "note": "nonstandard + witness_unknown + p2a (UNDETERMINED in BIP-362; 0% in duncan0k/shridlock exposed totals)",
+          "unspent_btc": 2618.15258563,
+          "unspent_sats": 261815258563,
+          "unspent_utxos": 118432
+        },
+        "p2a": {
+          "incl_gt200_noninscr_tap": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "own_spent_only": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "primary_bip362": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "primary_no_own_fallback": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "unspent_btc": 0.0,
+          "unspent_sats": 0,
+          "unspent_utxos": 0
+        },
+        "p2pk": {
+          "incl_gt200_noninscr_tap": {
+            "btc": 1714468.7916054,
+            "sats": 171446879160540,
+            "share_of_type": 1.0,
+            "utxos": 45005
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 1714468.7916054,
+            "sats": 171446879160540,
+            "share_of_type": 1.0,
+            "utxos": 45005
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 1714468.7916054,
+            "sats": 171446879160540,
+            "share_of_type": 1.0,
+            "utxos": 45005
+          },
+          "own_spent_only": {
+            "btc": 1714468.7916054,
+            "sats": 171446879160540,
+            "share_of_type": 1.0,
+            "utxos": 45005
+          },
+          "primary_bip362": {
+            "btc": 1714468.7916054,
+            "sats": 171446879160540,
+            "share_of_type": 1.0,
+            "utxos": 45005
+          },
+          "primary_no_own_fallback": {
+            "btc": 1714468.7916054,
+            "sats": 171446879160540,
+            "share_of_type": 1.0,
+            "utxos": 45005
+          },
+          "unspent_btc": 1714468.7916054,
+          "unspent_sats": 171446879160540,
+          "unspent_utxos": 45005
+        },
+        "p2pkh": {
+          "cross_type_uplift_over_own_spent": {
+            "btc": 980.95637348,
+            "sats": 98095637348,
+            "utxos": 227533
+          },
+          "distinct_exposed_own_spent_programs": 3844519,
+          "distinct_exposed_primary_programs": 3887826,
+          "distinct_unspent_programs": 20874556,
+          "incl_gt200_noninscr_tap": {
+            "btc": 1160023.40951316,
+            "sats": 116002340951316,
+            "share_of_type": 0.258138,
+            "utxos": 16928760
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 1160023.40951316,
+            "sats": 116002340951316,
+            "share_of_type": 0.258138,
+            "utxos": 16928760
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 1160023.40975548,
+            "sats": 116002340975548,
+            "share_of_type": 0.258138,
+            "utxos": 16928768
+          },
+          "own_spent_only": {
+            "btc": 1159042.45313968,
+            "sats": 115904245313968,
+            "share_of_type": 0.25792,
+            "utxos": 16701227
+          },
+          "primary_bip362": {
+            "btc": 1160023.40951316,
+            "sats": 116002340951316,
+            "share_of_type": 0.258138,
+            "utxos": 16928760
+          },
+          "primary_no_own_fallback": {
+            "btc": 1160023.40951316,
+            "sats": 116002340951316,
+            "share_of_type": 0.258138,
+            "utxos": 16928760
+          },
+          "unspent_btc": 4493805.66975894,
+          "unspent_sats": 449380566975894,
+          "unspent_utxos": 43083192
+        },
+        "p2sh": {
+          "cross_type_uplift_over_own_spent": {
+            "btc": 553.6102004,
+            "sats": 55361020040,
+            "utxos": 6486
+          },
+          "distinct_exposed_own_spent_programs": 1051723,
+          "distinct_exposed_primary_programs": 1056057,
+          "distinct_unspent_programs": 6008002,
+          "incl_gt200_noninscr_tap": {
+            "btc": 1145645.25156597,
+            "sats": 114564525156597,
+            "share_of_type": 0.314615,
+            "utxos": 5185586
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 1145645.25162097,
+            "sats": 114564525162097,
+            "share_of_type": 0.314615,
+            "utxos": 5185587
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 1145645.25156597,
+            "sats": 114564525156597,
+            "share_of_type": 0.314615,
+            "utxos": 5185586
+          },
+          "own_spent_only": {
+            "btc": 1145091.64136557,
+            "sats": 114509164136557,
+            "share_of_type": 0.314463,
+            "utxos": 5179100
+          },
+          "p2sh_cross_script_only": {
+            "btc": 1.57121741,
+            "sats": 157121741,
+            "utxos": 229
+          },
+          "p2sh_wrap_only": {
+            "btc": 552.03898299,
+            "sats": 55203898299,
+            "utxos": 6257
+          },
+          "primary_bip362": {
+            "btc": 1145645.25156597,
+            "sats": 114564525156597,
+            "share_of_type": 0.314615,
+            "utxos": 5185586
+          },
+          "primary_no_own_fallback": {
+            "btc": 1145645.25156597,
+            "sats": 114564525156597,
+            "share_of_type": 0.314615,
+            "utxos": 5185586
+          },
+          "unspent_btc": 3641414.06934574,
+          "unspent_sats": 364141406934574,
+          "unspent_utxos": 11451153
+        },
+        "p2tr": {
+          "incl_gt200_noninscr_tap": {
+            "btc": 217939.77297559,
+            "sats": 21793977297559,
+            "share_of_type": 1.0,
+            "utxos": 52432137
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 217939.77297559,
+            "sats": 21793977297559,
+            "share_of_type": 1.0,
+            "utxos": 52432137
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 217939.77297559,
+            "sats": 21793977297559,
+            "share_of_type": 1.0,
+            "utxos": 52432137
+          },
+          "own_spent_only": {
+            "btc": 217939.77297559,
+            "sats": 21793977297559,
+            "share_of_type": 1.0,
+            "utxos": 52432137
+          },
+          "primary_bip362": {
+            "btc": 217939.77297559,
+            "sats": 21793977297559,
+            "share_of_type": 1.0,
+            "utxos": 52432137
+          },
+          "primary_no_own_fallback": {
+            "btc": 217939.77297559,
+            "sats": 21793977297559,
+            "share_of_type": 1.0,
+            "utxos": 52432137
+          },
+          "unspent_btc": 217939.77297559,
+          "unspent_sats": 21793977297559,
+          "unspent_utxos": 52432137
+        },
+        "p2wpkh": {
+          "cross_type_uplift_over_own_spent": {
+            "btc": 477.15946303,
+            "sats": 47715946303,
+            "utxos": 13557
+          },
+          "distinct_exposed_own_spent_programs": 3915789,
+          "distinct_exposed_primary_programs": 3924550,
+          "distinct_unspent_programs": 23919720,
+          "incl_gt200_noninscr_tap": {
+            "btc": 2200232.09436263,
+            "sats": 220023209436263,
+            "share_of_type": 0.265008,
+            "utxos": 21585057
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 2200232.09122688,
+            "sats": 220023209122688,
+            "share_of_type": 0.265008,
+            "utxos": 21585049
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 2200232.09587263,
+            "sats": 220023209587263,
+            "share_of_type": 0.265008,
+            "utxos": 21585059
+          },
+          "own_spent_only": {
+            "btc": 2199754.93176385,
+            "sats": 219975493176385,
+            "share_of_type": 0.264951,
+            "utxos": 21571492
+          },
+          "primary_bip362": {
+            "btc": 2200232.09122688,
+            "sats": 220023209122688,
+            "share_of_type": 0.265008,
+            "utxos": 21585049
+          },
+          "primary_no_own_fallback": {
+            "btc": 2200232.09122688,
+            "sats": 220023209122688,
+            "share_of_type": 0.265008,
+            "utxos": 21585049
+          },
+          "unspent_btc": 8302510.75169136,
+          "unspent_sats": 830251075169136,
+          "unspent_utxos": 49817957
+        },
+        "p2wsh": {
+          "cross_type_uplift_over_own_spent": {
+            "btc": 2978.89087292,
+            "sats": 297889087292,
+            "utxos": 291
+          },
+          "distinct_exposed_own_spent_programs": 95337,
+          "distinct_exposed_primary_programs": 95480,
+          "distinct_unspent_programs": 1206388,
+          "incl_gt200_noninscr_tap": {
+            "btc": 797388.75282033,
+            "sats": 79738875282033,
+            "share_of_type": 0.456565,
+            "utxos": 449688
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 797388.75282033,
+            "sats": 79738875282033,
+            "share_of_type": 0.456565,
+            "utxos": 449688
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 797388.75282033,
+            "sats": 79738875282033,
+            "share_of_type": 0.456565,
+            "utxos": 449688
+          },
+          "own_spent_only": {
+            "btc": 794409.86194741,
+            "sats": 79440986194741,
+            "share_of_type": 0.454859,
+            "utxos": 449397
+          },
+          "primary_bip362": {
+            "btc": 797388.75282033,
+            "sats": 79738875282033,
+            "share_of_type": 0.456565,
+            "utxos": 449688
+          },
+          "primary_no_own_fallback": {
+            "btc": 797388.75282033,
+            "sats": 79738875282033,
+            "share_of_type": 0.456565,
+            "utxos": 449688
+          },
+          "unspent_btc": 1746495.08522527,
+          "unspent_sats": 174649508522527,
+          "unspent_utxos": 2825077
+        },
+        "witness_unknown": {
+          "incl_gt200_noninscr_tap": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "own_spent_only": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "primary_bip362": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "primary_no_own_fallback": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "unspent_btc": 0.54384653,
+          "unspent_sats": 54384653,
+          "unspent_utxos": 98095
+        }
+      },
+      "by_value_band": {
+        "1_to_100btc": {
+          "own_spent_only_btc": 2777993.2981295,
+          "own_spent_only_share": 0.404098,
+          "primary_bip362_btc": 2779773.64409157,
+          "primary_bip362_share": 0.404357,
+          "primary_bip362_utxos": 210776,
+          "unspent_btc": 6874560.33461632,
+          "unspent_utxos": 1057680
+        },
+        "ge_100btc": {
+          "own_spent_only_btc": 4154679.26237814,
+          "own_spent_only_share": 0.359733,
+          "primary_bip362_btc": 4157425.80443597,
+          "primary_bip362_share": 0.359971,
+          "primary_bip362_utxos": 6807,
+          "unspent_btc": 11549341.02223876,
+          "unspent_utxos": 22936
+        },
+        "lt_1btc": {
+          "own_spent_only_btc": 298102.44607578,
+          "own_spent_only_share": 0.175828,
+          "primary_bip362_btc": 298566.17496571,
+          "primary_bip362_share": 0.176102,
+          "primary_bip362_utxos": 98978527,
+          "unspent_btc": 1695418.49011877,
+          "unspent_utxos": 161262222
+        }
+      },
+      "height": 978255,
+      "totals": {
+        "bip362_fail_closed_incl_undetermined": {
+          "btc": 7238383.77607888,
+          "sats": 723838377607888,
+          "share_of_supply": 0.359773,
+          "utxos": 99314542
+        },
+        "incl_gt200_noninscr_tap": {
+          "btc": 7235765.626629,
+          "sats": 723576562662900,
+          "share_of_supply": 0.359643,
+          "utxos": 99196118
+        },
+        "incl_tap_cross_scripts": {
+          "btc": 7235765.62354825,
+          "sats": 723576562354825,
+          "share_of_supply": 0.359643,
+          "utxos": 99196111
+        },
+        "incl_unfilt_tap_keys": {
+          "btc": 7235765.62838132,
+          "sats": 723576562838132,
+          "share_of_supply": 0.359643,
+          "utxos": 99196128
+        },
+        "other_undetermined_btc": 2618.15258563,
+        "own_spent_only": {
+          "btc": 7230775.00658342,
+          "sats": 723077500658342,
+          "share_of_supply": 0.359395,
+          "utxos": 98948243
+        },
+        "primary_bip362": {
+          "btc": 7235765.62349325,
+          "sats": 723576562349325,
+          "share_of_supply": 0.359643,
+          "utxos": 99196110
+        },
+        "primary_no_own_fallback": {
+          "btc": 7235765.62349325,
+          "sats": 723576562349325,
+          "share_of_supply": 0.359643,
+          "utxos": 99196110
+        },
+        "unspent_btc": 20119319.84697385,
+        "unspent_sats": 2011931984697385,
+        "unspent_utxos": 162342838
+      }
+    },
+    "p07_sec_977301": {
+      "ablations": {
+        "delta_incl_gt200_noninscr_tap_minus_primary": {
+          "btc": 0.00313575,
+          "sats": 313575,
+          "utxos": 8
+        },
+        "delta_incl_tap_cross_scripts_minus_primary": {
+          "btc": 5.5e-05,
+          "sats": 5500,
+          "utxos": 1
+        },
+        "delta_incl_unfilt_tap_keys_minus_primary": {
+          "btc": 0.00488807,
+          "sats": 488807,
+          "utxos": 18
+        },
+        "delta_own_spent_only_minus_primary": {
+          "btc": -4992.94452575,
+          "sats": -499294452575,
+          "utxos": -247773
+        },
+        "delta_primary_no_own_fallback_minus_primary": {
+          "btc": 0.0,
+          "sats": 0,
+          "utxos": 0
+        }
+      },
+      "by_type": {
+        "multisig": {
+          "incl_gt200_noninscr_tap": {
+            "btc": 67.67602252,
+            "sats": 6767602252,
+            "share_of_type": 1.0,
+            "utxos": 2571327
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 67.67602252,
+            "sats": 6767602252,
+            "share_of_type": 1.0,
+            "utxos": 2571327
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 67.67602252,
+            "sats": 6767602252,
+            "share_of_type": 1.0,
+            "utxos": 2571327
+          },
+          "own_spent_only": {
+            "btc": 67.67602252,
+            "sats": 6767602252,
+            "share_of_type": 1.0,
+            "utxos": 2571327
+          },
+          "primary_bip362": {
+            "btc": 67.67602252,
+            "sats": 6767602252,
+            "share_of_type": 1.0,
+            "utxos": 2571327
+          },
+          "primary_no_own_fallback": {
+            "btc": 67.67602252,
+            "sats": 6767602252,
+            "share_of_type": 1.0,
+            "utxos": 2571327
+          },
+          "unspent_btc": 67.67602252,
+          "unspent_sats": 6767602252,
+          "unspent_utxos": 2571327
+        },
+        "nonstandard": {
+          "incl_gt200_noninscr_tap": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "own_spent_only": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "primary_bip362": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "primary_no_own_fallback": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "unspent_btc": 2617.60812735,
+          "unspent_sats": 261760812735,
+          "unspent_utxos": 20336
+        },
+        "other_combined": {
+          "note": "nonstandard + witness_unknown + p2a (UNDETERMINED in BIP-362; 0% in duncan0k/shridlock exposed totals)",
+          "unspent_btc": 2618.15133978,
+          "unspent_sats": 261815133978,
+          "unspent_utxos": 118315
+        },
+        "p2a": {
+          "incl_gt200_noninscr_tap": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "own_spent_only": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "primary_bip362": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "primary_no_own_fallback": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "unspent_btc": 0.0,
+          "unspent_sats": 0,
+          "unspent_utxos": 0
+        },
+        "p2pk": {
+          "incl_gt200_noninscr_tap": {
+            "btc": 1714468.79235922,
+            "sats": 171446879235922,
+            "share_of_type": 1.0,
+            "utxos": 45010
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 1714468.79235922,
+            "sats": 171446879235922,
+            "share_of_type": 1.0,
+            "utxos": 45010
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 1714468.79235922,
+            "sats": 171446879235922,
+            "share_of_type": 1.0,
+            "utxos": 45010
+          },
+          "own_spent_only": {
+            "btc": 1714468.79235922,
+            "sats": 171446879235922,
+            "share_of_type": 1.0,
+            "utxos": 45010
+          },
+          "primary_bip362": {
+            "btc": 1714468.79235922,
+            "sats": 171446879235922,
+            "share_of_type": 1.0,
+            "utxos": 45010
+          },
+          "primary_no_own_fallback": {
+            "btc": 1714468.79235922,
+            "sats": 171446879235922,
+            "share_of_type": 1.0,
+            "utxos": 45010
+          },
+          "unspent_btc": 1714468.79235922,
+          "unspent_sats": 171446879235922,
+          "unspent_utxos": 45010
+        },
+        "p2pkh": {
+          "cross_type_uplift_over_own_spent": {
+            "btc": 981.08980067,
+            "sats": 98108980067,
+            "utxos": 227492
+          },
+          "distinct_exposed_own_spent_programs": 3859974,
+          "distinct_exposed_primary_programs": 3903284,
+          "distinct_unspent_programs": 20931338,
+          "incl_gt200_noninscr_tap": {
+            "btc": 1165246.15023708,
+            "sats": 116524615023708,
+            "share_of_type": 0.258878,
+            "utxos": 17039932
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 1165246.15023708,
+            "sats": 116524615023708,
+            "share_of_type": 0.258878,
+            "utxos": 17039932
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 1165246.1504794,
+            "sats": 116524615047940,
+            "share_of_type": 0.258878,
+            "utxos": 17039940
+          },
+          "own_spent_only": {
+            "btc": 1164265.06043641,
+            "sats": 116426506043641,
+            "share_of_type": 0.25866,
+            "utxos": 16812440
+          },
+          "primary_bip362": {
+            "btc": 1165246.15023708,
+            "sats": 116524615023708,
+            "share_of_type": 0.258878,
+            "utxos": 17039932
+          },
+          "primary_no_own_fallback": {
+            "btc": 1165246.15023708,
+            "sats": 116524615023708,
+            "share_of_type": 0.258878,
+            "utxos": 17039932
+          },
+          "unspent_btc": 4501148.1890264,
+          "unspent_sats": 450114818902640,
+          "unspent_utxos": 43251963
+        },
+        "p2sh": {
+          "cross_type_uplift_over_own_spent": {
+            "btc": 553.33571459,
+            "sats": 55333571459,
+            "utxos": 6479
+          },
+          "distinct_exposed_own_spent_programs": 1053015,
+          "distinct_exposed_primary_programs": 1057345,
+          "distinct_unspent_programs": 6010022,
+          "incl_gt200_noninscr_tap": {
+            "btc": 1148694.67240586,
+            "sats": 114869467240586,
+            "share_of_type": 0.315701,
+            "utxos": 5208550
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 1148694.67246086,
+            "sats": 114869467246086,
+            "share_of_type": 0.315701,
+            "utxos": 5208551
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 1148694.67240586,
+            "sats": 114869467240586,
+            "share_of_type": 0.315701,
+            "utxos": 5208550
+          },
+          "own_spent_only": {
+            "btc": 1148141.33669127,
+            "sats": 114814133669127,
+            "share_of_type": 0.315549,
+            "utxos": 5202071
+          },
+          "p2sh_cross_script_only": {
+            "btc": 1.56648612,
+            "sats": 156648612,
+            "utxos": 228
+          },
+          "p2sh_wrap_only": {
+            "btc": 551.76922847,
+            "sats": 55176922847,
+            "utxos": 6251
+          },
+          "primary_bip362": {
+            "btc": 1148694.67240586,
+            "sats": 114869467240586,
+            "share_of_type": 0.315701,
+            "utxos": 5208550
+          },
+          "primary_no_own_fallback": {
+            "btc": 1148694.67240586,
+            "sats": 114869467240586,
+            "share_of_type": 0.315701,
+            "utxos": 5208550
+          },
+          "unspent_btc": 3638550.220929,
+          "unspent_sats": 363855022092900,
+          "unspent_utxos": 11480884
+        },
+        "p2tr": {
+          "incl_gt200_noninscr_tap": {
+            "btc": 226982.42978957,
+            "sats": 22698242978957,
+            "share_of_type": 1.0,
+            "utxos": 52669793
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 226982.42978957,
+            "sats": 22698242978957,
+            "share_of_type": 1.0,
+            "utxos": 52669793
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 226982.42978957,
+            "sats": 22698242978957,
+            "share_of_type": 1.0,
+            "utxos": 52669793
+          },
+          "own_spent_only": {
+            "btc": 226982.42978957,
+            "sats": 22698242978957,
+            "share_of_type": 1.0,
+            "utxos": 52669793
+          },
+          "primary_bip362": {
+            "btc": 226982.42978957,
+            "sats": 22698242978957,
+            "share_of_type": 1.0,
+            "utxos": 52669793
+          },
+          "primary_no_own_fallback": {
+            "btc": 226982.42978957,
+            "sats": 22698242978957,
+            "share_of_type": 1.0,
+            "utxos": 52669793
+          },
+          "unspent_btc": 226982.42978957,
+          "unspent_sats": 22698242978957,
+          "unspent_utxos": 52669793
+        },
+        "p2wpkh": {
+          "cross_type_uplift_over_own_spent": {
+            "btc": 478.76277519,
+            "sats": 47876277519,
+            "utxos": 13510
+          },
+          "distinct_exposed_own_spent_programs": 3884666,
+          "distinct_exposed_primary_programs": 3893407,
+          "distinct_unspent_programs": 23844844,
+          "incl_gt200_noninscr_tap": {
+            "btc": 2173624.08002391,
+            "sats": 217362408002391,
+            "share_of_type": 0.261975,
+            "utxos": 21626168
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 2173624.07688816,
+            "sats": 217362407688816,
+            "share_of_type": 0.261975,
+            "utxos": 21626160
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 2173624.08153391,
+            "sats": 217362408153391,
+            "share_of_type": 0.261975,
+            "utxos": 21626170
+          },
+          "own_spent_only": {
+            "btc": 2173145.31411297,
+            "sats": 217314531411297,
+            "share_of_type": 0.261917,
+            "utxos": 21612650
+          },
+          "primary_bip362": {
+            "btc": 2173624.07688816,
+            "sats": 217362407688816,
+            "share_of_type": 0.261975,
+            "utxos": 21626160
+          },
+          "primary_no_own_fallback": {
+            "btc": 2173624.07688816,
+            "sats": 217362407688816,
+            "share_of_type": 0.261975,
+            "utxos": 21626160
+          },
+          "unspent_btc": 8297062.09448097,
+          "unspent_sats": 829706209448097,
+          "unspent_utxos": 49907606
+        },
+        "p2wsh": {
+          "cross_type_uplift_over_own_spent": {
+            "btc": 2979.7562353,
+            "sats": 297975623530,
+            "utxos": 292
+          },
+          "distinct_exposed_own_spent_programs": 94269,
+          "distinct_exposed_primary_programs": 94413,
+          "distinct_unspent_programs": 1206477,
+          "incl_gt200_noninscr_tap": {
+            "btc": 784400.27453553,
+            "sats": 78440027453553,
+            "share_of_type": 0.451989,
+            "utxos": 449872
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 784400.27453553,
+            "sats": 78440027453553,
+            "share_of_type": 0.451989,
+            "utxos": 449872
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 784400.27453553,
+            "sats": 78440027453553,
+            "share_of_type": 0.451989,
+            "utxos": 449872
+          },
+          "own_spent_only": {
+            "btc": 781420.51830023,
+            "sats": 78142051830023,
+            "share_of_type": 0.450272,
+            "utxos": 449580
+          },
+          "primary_bip362": {
+            "btc": 784400.27453553,
+            "sats": 78440027453553,
+            "share_of_type": 0.451989,
+            "utxos": 449872
+          },
+          "primary_no_own_fallback": {
+            "btc": 784400.27453553,
+            "sats": 78440027453553,
+            "share_of_type": 0.451989,
+            "utxos": 449872
+          },
+          "unspent_btc": 1735441.04485828,
+          "unspent_sats": 173544104485828,
+          "unspent_utxos": 2827052
+        },
+        "witness_unknown": {
+          "incl_gt200_noninscr_tap": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "own_spent_only": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "primary_bip362": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "primary_no_own_fallback": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "unspent_btc": 0.54321243,
+          "unspent_sats": 54321243,
+          "unspent_utxos": 97979
+        }
+      },
+      "by_value_band": {
+        "1_to_100btc": {
+          "own_spent_only_btc": 2755287.01957054,
+          "own_spent_only_share": 0.402458,
+          "primary_bip362_btc": 2757068.86553372,
+          "primary_bip362_share": 0.402718,
+          "primary_bip362_utxos": 209470,
+          "unspent_btc": 6846154.11219575,
+          "unspent_utxos": 1055269
+        },
+        "ge_100btc": {
+          "own_spent_only_btc": 4155606.08777002,
+          "own_spent_only_share": 0.358949,
+          "primary_bip362_btc": 4158352.62982785,
+          "primary_bip362_share": 0.359187,
+          "primary_bip362_utxos": 6836,
+          "unspent_btc": 11577136.48704412,
+          "unspent_utxos": 23054
+        },
+        "lt_1btc": {
+          "own_spent_only_btc": 297598.02037163,
+          "own_spent_only_share": 0.175776,
+          "primary_bip362_btc": 298062.57687637,
+          "primary_bip362_share": 0.176051,
+          "primary_bip362_utxos": 99394338,
+          "unspent_btc": 1693047.99956587,
+          "unspent_utxos": 161793627
+        }
+      },
+      "height": 977301,
+      "totals": {
+        "bip362_fail_closed_incl_undetermined": {
+          "btc": 7216102.22357772,
+          "sats": 721610222357772,
+          "share_of_supply": 0.358718,
+          "utxos": 99728959
+        },
+        "incl_gt200_noninscr_tap": {
+          "btc": 7213484.07537369,
+          "sats": 721348407537369,
+          "share_of_supply": 0.358588,
+          "utxos": 99610652
+        },
+        "incl_tap_cross_scripts": {
+          "btc": 7213484.07229294,
+          "sats": 721348407229294,
+          "share_of_supply": 0.358588,
+          "utxos": 99610645
+        },
+        "incl_unfilt_tap_keys": {
+          "btc": 7213484.07712601,
+          "sats": 721348407712601,
+          "share_of_supply": 0.358588,
+          "utxos": 99610662
+        },
+        "other_undetermined_btc": 2618.15133978,
+        "own_spent_only": {
+          "btc": 7208491.12771219,
+          "sats": 720849112771219,
+          "share_of_supply": 0.35834,
+          "utxos": 99362871
+        },
+        "primary_bip362": {
+          "btc": 7213484.07223794,
+          "sats": 721348407223794,
+          "share_of_supply": 0.358588,
+          "utxos": 99610644
+        },
+        "primary_no_own_fallback": {
+          "btc": 7213484.07223794,
+          "sats": 721348407223794,
+          "share_of_supply": 0.358588,
+          "utxos": 99610644
+        },
+        "unspent_btc": 20116338.59880574,
+        "unspent_sats": 2011633859880574,
+        "unspent_utxos": 162871950
+      }
+    },
+    "shridlock_978760": {
+      "ablations": {
+        "delta_incl_gt200_noninscr_tap_minus_primary": {
+          "btc": 0.00313575,
+          "sats": 313575,
+          "utxos": 8
+        },
+        "delta_incl_tap_cross_scripts_minus_primary": {
+          "btc": 5.5e-05,
+          "sats": 5500,
+          "utxos": 1
+        },
+        "delta_incl_unfilt_tap_keys_minus_primary": {
+          "btc": 0.00488807,
+          "sats": 488807,
+          "utxos": 18
+        },
+        "delta_own_spent_only_minus_primary": {
+          "btc": -5003.95320838,
+          "sats": -500395320838,
+          "utxos": -247604
+        },
+        "delta_primary_no_own_fallback_minus_primary": {
+          "btc": 0.0,
+          "sats": 0,
+          "utxos": 0
+        }
+      },
+      "by_type": {
+        "multisig": {
+          "incl_gt200_noninscr_tap": {
+            "btc": 67.48369592,
+            "sats": 6748369592,
+            "share_of_type": 1.0,
+            "utxos": 2568826
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 67.48369592,
+            "sats": 6748369592,
+            "share_of_type": 1.0,
+            "utxos": 2568826
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 67.48369592,
+            "sats": 6748369592,
+            "share_of_type": 1.0,
+            "utxos": 2568826
+          },
+          "own_spent_only": {
+            "btc": 67.48369592,
+            "sats": 6748369592,
+            "share_of_type": 1.0,
+            "utxos": 2568826
+          },
+          "primary_bip362": {
+            "btc": 67.48369592,
+            "sats": 6748369592,
+            "share_of_type": 1.0,
+            "utxos": 2568826
+          },
+          "primary_no_own_fallback": {
+            "btc": 67.48369592,
+            "sats": 6748369592,
+            "share_of_type": 1.0,
+            "utxos": 2568826
+          },
+          "unspent_btc": 67.48369592,
+          "unspent_sats": 6748369592,
+          "unspent_utxos": 2568826
+        },
+        "nonstandard": {
+          "incl_gt200_noninscr_tap": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "own_spent_only": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "primary_bip362": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "primary_no_own_fallback": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "unspent_btc": 2617.60663163,
+          "unspent_sats": 261760663163,
+          "unspent_utxos": 20336
+        },
+        "other_combined": {
+          "note": "nonstandard + witness_unknown + p2a (UNDETERMINED in BIP-362; 0% in duncan0k/shridlock exposed totals)",
+          "unspent_btc": 2618.15088738,
+          "unspent_sats": 261815088738,
+          "unspent_utxos": 118489
+        },
+        "p2a": {
+          "incl_gt200_noninscr_tap": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "own_spent_only": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "primary_bip362": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "primary_no_own_fallback": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "unspent_btc": 0.0,
+          "unspent_sats": 0,
+          "unspent_utxos": 0
+        },
+        "p2pk": {
+          "incl_gt200_noninscr_tap": {
+            "btc": 1709518.7916054,
+            "sats": 170951879160540,
+            "share_of_type": 1.0,
+            "utxos": 44906
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 1709518.7916054,
+            "sats": 170951879160540,
+            "share_of_type": 1.0,
+            "utxos": 44906
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 1709518.7916054,
+            "sats": 170951879160540,
+            "share_of_type": 1.0,
+            "utxos": 44906
+          },
+          "own_spent_only": {
+            "btc": 1709518.7916054,
+            "sats": 170951879160540,
+            "share_of_type": 1.0,
+            "utxos": 44906
+          },
+          "primary_bip362": {
+            "btc": 1709518.7916054,
+            "sats": 170951879160540,
+            "share_of_type": 1.0,
+            "utxos": 44906
+          },
+          "primary_no_own_fallback": {
+            "btc": 1709518.7916054,
+            "sats": 170951879160540,
+            "share_of_type": 1.0,
+            "utxos": 44906
+          },
+          "unspent_btc": 1709518.7916054,
+          "unspent_sats": 170951879160540,
+          "unspent_utxos": 44906
+        },
+        "p2pkh": {
+          "cross_type_uplift_over_own_spent": {
+            "btc": 987.33623417,
+            "sats": 98733623417,
+            "utxos": 227233
+          },
+          "distinct_exposed_own_spent_programs": 3837705,
+          "distinct_exposed_primary_programs": 3880928,
+          "distinct_unspent_programs": 20845101,
+          "incl_gt200_noninscr_tap": {
+            "btc": 1161600.44470279,
+            "sats": 116160044470279,
+            "share_of_type": 0.259029,
+            "utxos": 16906238
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 1161600.44470279,
+            "sats": 116160044470279,
+            "share_of_type": 0.259029,
+            "utxos": 16906238
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 1161600.44494511,
+            "sats": 116160044494511,
+            "share_of_type": 0.259029,
+            "utxos": 16906246
+          },
+          "own_spent_only": {
+            "btc": 1160613.10846862,
+            "sats": 116061310846862,
+            "share_of_type": 0.258809,
+            "utxos": 16679005
+          },
+          "primary_bip362": {
+            "btc": 1161600.44470279,
+            "sats": 116160044470279,
+            "share_of_type": 0.259029,
+            "utxos": 16906238
+          },
+          "primary_no_own_fallback": {
+            "btc": 1161600.44470279,
+            "sats": 116160044470279,
+            "share_of_type": 0.259029,
+            "utxos": 16906238
+          },
+          "unspent_btc": 4484440.68884482,
+          "unspent_sats": 448444068884482,
+          "unspent_utxos": 43031047
+        },
+        "p2sh": {
+          "cross_type_uplift_over_own_spent": {
+            "btc": 553.776502,
+            "sats": 55377650200,
+            "utxos": 6491
+          },
+          "distinct_exposed_own_spent_programs": 1046435,
+          "distinct_exposed_primary_programs": 1050770,
+          "distinct_unspent_programs": 5996930,
+          "incl_gt200_noninscr_tap": {
+            "btc": 1154737.59978641,
+            "sats": 115473759978641,
+            "share_of_type": 0.316506,
+            "utxos": 5151735
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 1154737.59984141,
+            "sats": 115473759984141,
+            "share_of_type": 0.316506,
+            "utxos": 5151736
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 1154737.59978641,
+            "sats": 115473759978641,
+            "share_of_type": 0.316506,
+            "utxos": 5151735
+          },
+          "own_spent_only": {
+            "btc": 1154183.82328441,
+            "sats": 115418382328441,
+            "share_of_type": 0.316354,
+            "utxos": 5145244
+          },
+          "p2sh_cross_script_only": {
+            "btc": 1.56648612,
+            "sats": 156648612,
+            "utxos": 228
+          },
+          "p2sh_wrap_only": {
+            "btc": 552.21001588,
+            "sats": 55221001588,
+            "utxos": 6263
+          },
+          "primary_bip362": {
+            "btc": 1154737.59978641,
+            "sats": 115473759978641,
+            "share_of_type": 0.316506,
+            "utxos": 5151735
+          },
+          "primary_no_own_fallback": {
+            "btc": 1154737.59978641,
+            "sats": 115473759978641,
+            "share_of_type": 0.316506,
+            "utxos": 5151735
+          },
+          "unspent_btc": 3648392.20300477,
+          "unspent_sats": 364839220300477,
+          "unspent_utxos": 11408321
+        },
+        "p2tr": {
+          "incl_gt200_noninscr_tap": {
+            "btc": 205975.94907628,
+            "sats": 20597594907628,
+            "share_of_type": 1.0,
+            "utxos": 52304182
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 205975.94907628,
+            "sats": 20597594907628,
+            "share_of_type": 1.0,
+            "utxos": 52304182
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 205975.94907628,
+            "sats": 20597594907628,
+            "share_of_type": 1.0,
+            "utxos": 52304182
+          },
+          "own_spent_only": {
+            "btc": 205975.94907628,
+            "sats": 20597594907628,
+            "share_of_type": 1.0,
+            "utxos": 52304182
+          },
+          "primary_bip362": {
+            "btc": 205975.94907628,
+            "sats": 20597594907628,
+            "share_of_type": 1.0,
+            "utxos": 52304182
+          },
+          "primary_no_own_fallback": {
+            "btc": 205975.94907628,
+            "sats": 20597594907628,
+            "share_of_type": 1.0,
+            "utxos": 52304182
+          },
+          "unspent_btc": 205975.94907628,
+          "unspent_sats": 20597594907628,
+          "unspent_utxos": 52304182
+        },
+        "p2wpkh": {
+          "cross_type_uplift_over_own_spent": {
+            "btc": 483.94959929,
+            "sats": 48394959929,
+            "utxos": 13589
+          },
+          "distinct_exposed_own_spent_programs": 3940990,
+          "distinct_exposed_primary_programs": 3949771,
+          "distinct_unspent_programs": 23911690,
+          "incl_gt200_noninscr_tap": {
+            "btc": 2249369.20690553,
+            "sats": 224936920690553,
+            "share_of_type": 0.270307,
+            "utxos": 21516491
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 2249369.20376978,
+            "sats": 224936920376978,
+            "share_of_type": 0.270307,
+            "utxos": 21516483
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 2249369.20841553,
+            "sats": 224936920841553,
+            "share_of_type": 0.270307,
+            "utxos": 21516493
+          },
+          "own_spent_only": {
+            "btc": 2248885.25417049,
+            "sats": 224888525417049,
+            "share_of_type": 0.270249,
+            "utxos": 21502894
+          },
+          "primary_bip362": {
+            "btc": 2249369.20376978,
+            "sats": 224936920376978,
+            "share_of_type": 0.270307,
+            "utxos": 21516483
+          },
+          "primary_no_own_fallback": {
+            "btc": 2249369.20376978,
+            "sats": 224936920376978,
+            "share_of_type": 0.270307,
+            "utxos": 21516483
+          },
+          "unspent_btc": 8321525.74807885,
+          "unspent_sats": 832152574807885,
+          "unspent_utxos": 49674119
+        },
+        "p2wsh": {
+          "cross_type_uplift_over_own_spent": {
+            "btc": 2978.89087292,
+            "sats": 297889087292,
+            "utxos": 291
+          },
+          "distinct_exposed_own_spent_programs": 95543,
+          "distinct_exposed_primary_programs": 95686,
+          "distinct_unspent_programs": 1211682,
+          "incl_gt200_noninscr_tap": {
+            "btc": 801046.01925296,
+            "sats": 80104601925296,
+            "share_of_type": 0.45817,
+            "utxos": 442168
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 801046.01925296,
+            "sats": 80104601925296,
+            "share_of_type": 0.45817,
+            "utxos": 442168
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 801046.01925296,
+            "sats": 80104601925296,
+            "share_of_type": 0.45817,
+            "utxos": 442168
+          },
+          "own_spent_only": {
+            "btc": 798067.12838004,
+            "sats": 79806712838004,
+            "share_of_type": 0.456466,
+            "utxos": 441877
+          },
+          "primary_bip362": {
+            "btc": 801046.01925296,
+            "sats": 80104601925296,
+            "share_of_type": 0.45817,
+            "utxos": 442168
+          },
+          "primary_no_own_fallback": {
+            "btc": 801046.01925296,
+            "sats": 80104601925296,
+            "share_of_type": 0.45817,
+            "utxos": 442168
+          },
+          "unspent_btc": 1748358.95393564,
+          "unspent_sats": 174835895393564,
+          "unspent_utxos": 2823371
+        },
+        "witness_unknown": {
+          "incl_gt200_noninscr_tap": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "own_spent_only": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "primary_bip362": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "primary_no_own_fallback": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "unspent_btc": 0.54425575,
+          "unspent_sats": 54425575,
+          "unspent_utxos": 98153
+        }
+      },
+      "by_value_band": {
+        "1_to_100btc": {
+          "own_spent_only_btc": 2769749.09574213,
+          "own_spent_only_share": 0.40289,
+          "primary_bip362_btc": 2771543.12260497,
+          "primary_bip362_share": 0.403151,
+          "primary_bip362_utxos": 210258,
+          "unspent_btc": 6874695.71620913,
+          "unspent_utxos": 1057530
+        },
+        "ge_100btc": {
+          "own_spent_only_btc": 4209800.6513879,
+          "own_spent_only_share": 0.364463,
+          "primary_bip362_btc": 4212547.19344573,
+          "primary_bip362_share": 0.364701,
+          "primary_bip362_utxos": 6820,
+          "unspent_btc": 11550689.77629851,
+          "unspent_utxos": 22828
+        },
+        "lt_1btc": {
+          "own_spent_only_btc": 297761.79155113,
+          "own_spent_only_share": 0.175618,
+          "primary_bip362_btc": 298225.17583884,
+          "primary_bip362_share": 0.175891,
+          "primary_bip362_utxos": 98717460,
+          "unspent_btc": 1695512.47662142,
+          "unspent_utxos": 160892903
+        }
+      },
+      "height": 978760,
+      "totals": {
+        "bip362_fail_closed_incl_undetermined": {
+          "btc": 7284933.64277692,
+          "sats": 728493364277692,
+          "share_of_supply": 0.362058,
+          "utxos": 99053027
+        },
+        "incl_gt200_noninscr_tap": {
+          "btc": 7282315.49502529,
+          "sats": 728231549502529,
+          "share_of_supply": 0.361928,
+          "utxos": 98934546
+        },
+        "incl_tap_cross_scripts": {
+          "btc": 7282315.49194454,
+          "sats": 728231549194454,
+          "share_of_supply": 0.361928,
+          "utxos": 98934539
+        },
+        "incl_unfilt_tap_keys": {
+          "btc": 7282315.49677761,
+          "sats": 728231549677761,
+          "share_of_supply": 0.361928,
+          "utxos": 98934556
+        },
+        "other_undetermined_btc": 2618.15088738,
+        "own_spent_only": {
+          "btc": 7277311.53868116,
+          "sats": 727731153868116,
+          "share_of_supply": 0.361679,
+          "utxos": 98686934
+        },
+        "primary_bip362": {
+          "btc": 7282315.49188954,
+          "sats": 728231549188954,
+          "share_of_supply": 0.361928,
+          "utxos": 98934538
+        },
+        "primary_no_own_fallback": {
+          "btc": 7282315.49188954,
+          "sats": 728231549188954,
+          "share_of_supply": 0.361928,
+          "utxos": 98934538
+        },
+        "unspent_btc": 20120897.96912906,
+        "unspent_sats": 2012089796912906,
+        "unspent_utxos": 161973261
+      }
+    },
+    "tip_979092": {
+      "ablations": {
+        "delta_incl_gt200_noninscr_tap_minus_primary": {
+          "btc": 0.00313575,
+          "sats": 313575,
+          "utxos": 8
+        },
+        "delta_incl_tap_cross_scripts_minus_primary": {
+          "btc": 5.5e-05,
+          "sats": 5500,
+          "utxos": 1
+        },
+        "delta_incl_unfilt_tap_keys_minus_primary": {
+          "btc": 0.00488807,
+          "sats": 488807,
+          "utxos": 18
+        },
+        "delta_own_spent_only_minus_primary": {
+          "btc": -5026.25538566,
+          "sats": -502625538566,
+          "utxos": -246941
+        },
+        "delta_primary_no_own_fallback_minus_primary": {
+          "btc": 0.0,
+          "sats": 0,
+          "utxos": 0
+        }
+      },
+      "by_type": {
+        "multisig": {
+          "incl_gt200_noninscr_tap": {
+            "btc": 67.48180592,
+            "sats": 6748180592,
+            "share_of_type": 1.0,
+            "utxos": 2568799
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 67.48180592,
+            "sats": 6748180592,
+            "share_of_type": 1.0,
+            "utxos": 2568799
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 67.48180592,
+            "sats": 6748180592,
+            "share_of_type": 1.0,
+            "utxos": 2568799
+          },
+          "own_spent_only": {
+            "btc": 67.48180592,
+            "sats": 6748180592,
+            "share_of_type": 1.0,
+            "utxos": 2568799
+          },
+          "primary_bip362": {
+            "btc": 67.48180592,
+            "sats": 6748180592,
+            "share_of_type": 1.0,
+            "utxos": 2568799
+          },
+          "primary_no_own_fallback": {
+            "btc": 67.48180592,
+            "sats": 6748180592,
+            "share_of_type": 1.0,
+            "utxos": 2568799
+          },
+          "unspent_btc": 67.48180592,
+          "unspent_sats": 6748180592,
+          "unspent_utxos": 2568799
+        },
+        "nonstandard": {
+          "incl_gt200_noninscr_tap": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "own_spent_only": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "primary_bip362": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "primary_no_own_fallback": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "unspent_btc": 2617.60637735,
+          "unspent_sats": 261760637735,
+          "unspent_utxos": 20336
+        },
+        "other_combined": {
+          "note": "nonstandard + witness_unknown + p2a (UNDETERMINED in BIP-362; 0% in duncan0k/shridlock exposed totals)",
+          "unspent_btc": 2618.15078598,
+          "unspent_sats": 261815078598,
+          "unspent_utxos": 118517
+        },
+        "p2a": {
+          "incl_gt200_noninscr_tap": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "own_spent_only": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "primary_bip362": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "primary_no_own_fallback": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "unspent_btc": 0.0,
+          "unspent_sats": 0,
+          "unspent_utxos": 0
+        },
+        "p2pk": {
+          "incl_gt200_noninscr_tap": {
+            "btc": 1699068.7914554,
+            "sats": 169906879145540,
+            "share_of_type": 1.0,
+            "utxos": 44695
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 1699068.7914554,
+            "sats": 169906879145540,
+            "share_of_type": 1.0,
+            "utxos": 44695
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 1699068.7914554,
+            "sats": 169906879145540,
+            "share_of_type": 1.0,
+            "utxos": 44695
+          },
+          "own_spent_only": {
+            "btc": 1699068.7914554,
+            "sats": 169906879145540,
+            "share_of_type": 1.0,
+            "utxos": 44695
+          },
+          "primary_bip362": {
+            "btc": 1699068.7914554,
+            "sats": 169906879145540,
+            "share_of_type": 1.0,
+            "utxos": 44695
+          },
+          "primary_no_own_fallback": {
+            "btc": 1699068.7914554,
+            "sats": 169906879145540,
+            "share_of_type": 1.0,
+            "utxos": 44695
+          },
+          "unspent_btc": 1699068.7914554,
+          "unspent_sats": 169906879145540,
+          "unspent_utxos": 44695
+        },
+        "p2pkh": {
+          "cross_type_uplift_over_own_spent": {
+            "btc": 1006.04859561,
+            "sats": 100604859561,
+            "utxos": 226555
+          },
+          "distinct_exposed_own_spent_programs": 3829991,
+          "distinct_exposed_primary_programs": 3872993,
+          "distinct_unspent_programs": 20836345,
+          "incl_gt200_noninscr_tap": {
+            "btc": 1150862.34882614,
+            "sats": 115086234882614,
+            "share_of_type": 0.258829,
+            "utxos": 16876182
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 1150862.34882614,
+            "sats": 115086234882614,
+            "share_of_type": 0.258829,
+            "utxos": 16876182
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 1150862.34906846,
+            "sats": 115086234906846,
+            "share_of_type": 0.258829,
+            "utxos": 16876190
+          },
+          "own_spent_only": {
+            "btc": 1149856.30023053,
+            "sats": 114985630023053,
+            "share_of_type": 0.258602,
+            "utxos": 16649627
+          },
+          "primary_bip362": {
+            "btc": 1150862.34882614,
+            "sats": 115086234882614,
+            "share_of_type": 0.258829,
+            "utxos": 16876182
+          },
+          "primary_no_own_fallback": {
+            "btc": 1150862.34882614,
+            "sats": 115086234882614,
+            "share_of_type": 0.258829,
+            "utxos": 16876182
+          },
+          "unspent_btc": 4446425.26596808,
+          "unspent_sats": 444642526596808,
+          "unspent_utxos": 43001674
+        },
+        "p2sh": {
+          "cross_type_uplift_over_own_spent": {
+            "btc": 547.66326571,
+            "sats": 54766326571,
+            "utxos": 6474
+          },
+          "distinct_exposed_own_spent_programs": 1043063,
+          "distinct_exposed_primary_programs": 1047400,
+          "distinct_unspent_programs": 5963186,
+          "incl_gt200_noninscr_tap": {
+            "btc": 917659.79272293,
+            "sats": 91765979272293,
+            "share_of_type": 0.277707,
+            "utxos": 5127493
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 917659.79277793,
+            "sats": 91765979277793,
+            "share_of_type": 0.277707,
+            "utxos": 5127494
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 917659.79272293,
+            "sats": 91765979272293,
+            "share_of_type": 0.277707,
+            "utxos": 5127493
+          },
+          "own_spent_only": {
+            "btc": 917112.12945722,
+            "sats": 91711212945722,
+            "share_of_type": 0.277541,
+            "utxos": 5121019
+          },
+          "p2sh_cross_script_only": {
+            "btc": 1.56648612,
+            "sats": 156648612,
+            "utxos": 228
+          },
+          "p2sh_wrap_only": {
+            "btc": 546.09677959,
+            "sats": 54609677959,
+            "utxos": 6246
+          },
+          "primary_bip362": {
+            "btc": 917659.79272293,
+            "sats": 91765979272293,
+            "share_of_type": 0.277707,
+            "utxos": 5127493
+          },
+          "primary_no_own_fallback": {
+            "btc": 917659.79272293,
+            "sats": 91765979272293,
+            "share_of_type": 0.277707,
+            "utxos": 5127493
+          },
+          "unspent_btc": 3304422.89903446,
+          "unspent_sats": 330442289903446,
+          "unspent_utxos": 11348058
+        },
+        "p2tr": {
+          "incl_gt200_noninscr_tap": {
+            "btc": 197484.36199931,
+            "sats": 19748436199931,
+            "share_of_type": 1.0,
+            "utxos": 52175123
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 197484.36199931,
+            "sats": 19748436199931,
+            "share_of_type": 1.0,
+            "utxos": 52175123
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 197484.36199931,
+            "sats": 19748436199931,
+            "share_of_type": 1.0,
+            "utxos": 52175123
+          },
+          "own_spent_only": {
+            "btc": 197484.36199931,
+            "sats": 19748436199931,
+            "share_of_type": 1.0,
+            "utxos": 52175123
+          },
+          "primary_bip362": {
+            "btc": 197484.36199931,
+            "sats": 19748436199931,
+            "share_of_type": 1.0,
+            "utxos": 52175123
+          },
+          "primary_no_own_fallback": {
+            "btc": 197484.36199931,
+            "sats": 19748436199931,
+            "share_of_type": 1.0,
+            "utxos": 52175123
+          },
+          "unspent_btc": 197484.36199931,
+          "unspent_sats": 19748436199931,
+          "unspent_utxos": 52175123
+        },
+        "p2wpkh": {
+          "cross_type_uplift_over_own_spent": {
+            "btc": 493.65265142,
+            "sats": 49365265142,
+            "utxos": 13621
+          },
+          "distinct_exposed_own_spent_programs": 3946957,
+          "distinct_exposed_primary_programs": 3955744,
+          "distinct_unspent_programs": 23951231,
+          "incl_gt200_noninscr_tap": {
+            "btc": 2148698.09780357,
+            "sats": 214869809780357,
+            "share_of_type": 0.24663,
+            "utxos": 21437517
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 2148698.09466782,
+            "sats": 214869809466782,
+            "share_of_type": 0.24663,
+            "utxos": 21437509
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 2148698.09931357,
+            "sats": 214869809931357,
+            "share_of_type": 0.24663,
+            "utxos": 21437519
+          },
+          "own_spent_only": {
+            "btc": 2148204.4420164,
+            "sats": 214820444201640,
+            "share_of_type": 0.246574,
+            "utxos": 21423888
+          },
+          "primary_bip362": {
+            "btc": 2148698.09466782,
+            "sats": 214869809466782,
+            "share_of_type": 0.24663,
+            "utxos": 21437509
+          },
+          "primary_no_own_fallback": {
+            "btc": 2148698.09466782,
+            "sats": 214869809466782,
+            "share_of_type": 0.24663,
+            "utxos": 21437509
+          },
+          "unspent_btc": 8712224.38933704,
+          "unspent_sats": 871222438933704,
+          "unspent_utxos": 49630705
+        },
+        "p2wsh": {
+          "cross_type_uplift_over_own_spent": {
+            "btc": 2978.89087292,
+            "sats": 297889087292,
+            "utxos": 291
+          },
+          "distinct_exposed_own_spent_programs": 96358,
+          "distinct_exposed_primary_programs": 96501,
+          "distinct_unspent_programs": 1245350,
+          "incl_gt200_noninscr_tap": {
+            "btc": 777260.58828419,
+            "sats": 77726058828419,
+            "share_of_type": 0.44172,
+            "utxos": 438946
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 777260.58828419,
+            "sats": 77726058828419,
+            "share_of_type": 0.44172,
+            "utxos": 438946
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 777260.58828419,
+            "sats": 77726058828419,
+            "share_of_type": 0.44172,
+            "utxos": 438946
+          },
+          "own_spent_only": {
+            "btc": 774281.69741127,
+            "sats": 77428169741127,
+            "share_of_type": 0.440027,
+            "utxos": 438655
+          },
+          "primary_bip362": {
+            "btc": 777260.58828419,
+            "sats": 77726058828419,
+            "share_of_type": 0.44172,
+            "utxos": 438946
+          },
+          "primary_no_own_fallback": {
+            "btc": 777260.58828419,
+            "sats": 77726058828419,
+            "share_of_type": 0.44172,
+            "utxos": 438946
+          },
+          "unspent_btc": 1759624.12530546,
+          "unspent_sats": 175962412530546,
+          "unspent_utxos": 2860227
+        },
+        "witness_unknown": {
+          "incl_gt200_noninscr_tap": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "incl_tap_cross_scripts": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "incl_unfilt_tap_keys": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "own_spent_only": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "primary_bip362": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "primary_no_own_fallback": {
+            "btc": 0.0,
+            "sats": 0,
+            "share_of_type": 0.0,
+            "utxos": 0
+          },
+          "unspent_btc": 0.54440863,
+          "unspent_sats": 54440863,
+          "unspent_utxos": 98181
+        }
+      },
+      "by_value_band": {
+        "1_to_100btc": {
+          "own_spent_only_btc": 2761548.69394228,
+          "own_spent_only_share": 0.401405,
+          "primary_bip362_btc": 2763372.58273055,
+          "primary_bip362_share": 0.40167,
+          "primary_bip362_utxos": 209140,
+          "unspent_btc": 6879703.82362932,
+          "unspent_utxos": 1056428
+        },
+        "ge_100btc": {
+          "own_spent_only_btc": 3826712.04996818,
+          "own_spent_only_share": 0.331459,
+          "primary_bip362_btc": 3829458.59202601,
+          "primary_bip362_share": 0.331697,
+          "primary_bip362_utxos": 6609,
+          "unspent_btc": 11545040.51072799,
+          "unspent_utxos": 22718
+        },
+        "lt_1btc": {
+          "own_spent_only_btc": 297814.46046559,
+          "own_spent_only_share": 0.175475,
+          "primary_bip362_btc": 298270.28500515,
+          "primary_bip362_share": 0.175743,
+          "primary_bip362_utxos": 98452998,
+          "unspent_btc": 1697191.13133434,
+          "unspent_utxos": 160668652
+        }
+      },
+      "height": 979092,
+      "totals": {
+        "bip362_fail_closed_incl_undetermined": {
+          "btc": 6893719.61054769,
+          "sats": 689371961054769,
+          "share_of_supply": 0.342597,
+          "utxos": 98787264
+        },
+        "incl_gt200_noninscr_tap": {
+          "btc": 6891101.46289746,
+          "sats": 689110146289746,
+          "share_of_supply": 0.342467,
+          "utxos": 98668755
+        },
+        "incl_tap_cross_scripts": {
+          "btc": 6891101.45981671,
+          "sats": 689110145981671,
+          "share_of_supply": 0.342467,
+          "utxos": 98668748
+        },
+        "incl_unfilt_tap_keys": {
+          "btc": 6891101.46464978,
+          "sats": 689110146464978,
+          "share_of_supply": 0.342467,
+          "utxos": 98668765
+        },
+        "other_undetermined_btc": 2618.15078598,
+        "own_spent_only": {
+          "btc": 6886075.20437605,
+          "sats": 688607520437605,
+          "share_of_supply": 0.342217,
+          "utxos": 98421806
+        },
+        "primary_bip362": {
+          "btc": 6891101.45976171,
+          "sats": 689110145976171,
+          "share_of_supply": 0.342467,
+          "utxos": 98668747
+        },
+        "primary_no_own_fallback": {
+          "btc": 6891101.45976171,
+          "sats": 689110145976171,
+          "share_of_supply": 0.342467,
+          "utxos": 98668747
+        },
+        "unspent_btc": 20121935.46569165,
+        "unspent_sats": 2012193546569165,
+        "unspent_utxos": 161747798
+      }
+    }
+  },
+  "comparisons": {
+    "duncan_975019": {
+      "multisig": {
+        "diff_exposed_btc": 0.0055,
+        "diff_unspent_btc": 0.0055,
+        "duncan_exposed_btc": 68.36,
+        "duncan_unspent_btc": 68.36,
+        "ours_exposed_btc": 68.37,
+        "ours_unspent_btc": 68.37
+      },
+      "other": {
+        "diff_unspent_btc": -0.0047,
+        "duncan_unspent_btc": 2618.15,
+        "ours_unspent_btc": 2618.15
+      },
+      "p2pk": {
+        "diff_exposed_btc": 0.0015,
+        "diff_unspent_btc": 0.0015,
+        "duncan_exposed_btc": 1714618.81,
+        "duncan_unspent_btc": 1714618.81,
+        "ours_exposed_btc": 1714618.81,
+        "ours_unspent_btc": 1714618.81
+      },
+      "p2pkh": {
+        "diff_exposed_btc": -695.2852,
+        "diff_unspent_btc": -0.0026,
+        "duncan_exposed_btc": 1162510.91,
+        "duncan_unspent_btc": 4502293.81,
+        "ours_exposed_btc": 1161815.62,
+        "ours_unspent_btc": 4502293.81
+      },
+      "p2sh": {
+        "diff_exposed_btc": -38.6107,
+        "diff_unspent_btc": -0.0048,
+        "duncan_exposed_btc": 1177704.69,
+        "duncan_unspent_btc": 3678167.1,
+        "ours_exposed_btc": 1177666.08,
+        "ours_unspent_btc": 3678167.1
+      },
+      "p2tr": {
+        "diff_exposed_btc": 0.0009,
+        "diff_unspent_btc": 0.0009,
+        "duncan_exposed_btc": 222545.28,
+        "duncan_unspent_btc": 222545.28,
+        "ours_exposed_btc": 222545.28,
+        "ours_unspent_btc": 222545.28
+      },
+      "p2wpkh": {
+        "diff_exposed_btc": -5.6919,
+        "diff_unspent_btc": -0.004,
+        "duncan_exposed_btc": 2137831.72,
+        "duncan_unspent_btc": 8310066.71,
+        "ours_exposed_btc": 2137826.03,
+        "ours_unspent_btc": 8310066.71
+      },
+      "p2wsh": {
+        "diff_exposed_btc": 109.5193,
+        "diff_unspent_btc": 0.0019,
+        "duncan_exposed_btc": 749474.34,
+        "duncan_unspent_btc": 1678829.15,
+        "ours_exposed_btc": 749583.86,
+        "ours_unspent_btc": 1678829.15
+      },
+      "total": {
+        "diff_exposed_btc": -630.0706,
+        "diff_unspent_btc": 0.0037,
+        "duncan_exposed_btc": 7164754.12,
+        "duncan_unspent_btc": 20109207.36,
+        "ours_exposed_btc": 7164124.05,
+        "ours_unspent_btc": 20109207.36
+      }
+    },
+    "p07_sec_977301_whale_bound_ge_3589_pass": true,
+    "p07_sec_977301_whale_ge100_share": 0.359187,
+    "p2pk_net_decrease_975019_to_978760_btc": 5100.01991165,
+    "shridlock_978760": {
+      "multisig": {
+        "diff_keylevel_minus_shridlock": 0.0,
+        "diff_own_minus_shridlock": 0.0,
+        "ours_key_level_btc": 67.48,
+        "ours_own_spent_btc": 67.48,
+        "shridlock_btc": 67.48
+      },
+      "p2pk": {
+        "diff_keylevel_minus_shridlock": 0.0,
+        "diff_own_minus_shridlock": 0.0,
+        "ours_key_level_btc": 1709518.79,
+        "ours_own_spent_btc": 1709518.79,
+        "shridlock_btc": 1709518.79
+      },
+      "p2pkh": {
+        "diff_keylevel_minus_shridlock": 1262.44,
+        "diff_own_minus_shridlock": 275.11,
+        "ours_key_level_btc": 1161600.44,
+        "ours_own_spent_btc": 1160613.11,
+        "shridlock_btc": 1160338.0
+      },
+      "p2sh": {
+        "diff_keylevel_minus_shridlock": 983.6,
+        "diff_own_minus_shridlock": 429.82,
+        "ours_key_level_btc": 1154737.6,
+        "ours_own_spent_btc": 1154183.82,
+        "shridlock_btc": 1153754.0
+      },
+      "p2tr": {
+        "diff_keylevel_minus_shridlock": -0.0,
+        "diff_own_minus_shridlock": -0.0,
+        "ours_key_level_btc": 205975.95,
+        "ours_own_spent_btc": 205975.95,
+        "shridlock_btc": 205975.95
+      },
+      "p2wpkh": {
+        "diff_keylevel_minus_shridlock": 3588.2,
+        "diff_own_minus_shridlock": 3104.25,
+        "ours_key_level_btc": 2249369.2,
+        "ours_own_spent_btc": 2248885.25,
+        "shridlock_btc": 2245781.0
+      },
+      "p2wsh": {
+        "diff_keylevel_minus_shridlock": 3035.02,
+        "diff_own_minus_shridlock": 56.13,
+        "ours_key_level_btc": 801046.02,
+        "ours_own_spent_btc": 798067.13,
+        "shridlock_btc": 798011.0
+      },
+      "total": {
+        "ours_key_level_btc": 7282315.49,
+        "ours_own_spent_btc": 7277311.54,
+        "ours_unspent_btc": 20120897.97,
+        "shridlock_exposed_btc": 7273447.0,
+        "shridlock_unspent_btc": 20120897.97
+      }
+    }
+  },
+  "elapsed_s": 267.4,
+  "first_reveal_counts": {
+    "elapsed_s": 1441.2,
+    "h20_key_all_distinct": 1927785510,
+    "h20_key_primary_distinct": 1918372354,
+    "h20_script_distinct": 2391918386,
+    "h32_script_distinct": 275923068,
+    "own_spent_addr20_distinct": 1401364178
+  },
+  "first_reveal_pins": {
+    "chain_manifest_seq": 47,
+    "chain_manifest_sha256": "19112d479962ea76adddc7c836e099c2e42f120b0e438c71a0eb873b48b539cd",
+    "keys_manifest_seq": 10,
+    "keys_manifest_sha256": "da581278090b51e18559dd5a466c2e357ad9fe6f05f2a9255b2272788f9ee5d1",
+    "keys_tip": 979350
+  },
+  "stage": "06_crosscheck"
+}

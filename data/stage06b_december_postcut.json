@@ -1,0 +1,2794 @@
+{
+  "daily_checkpoints": {
+    "2026-11-30": {
+      "by_type": {
+        "multisig": {
+          "dormant_exposed_sats": 6599751033,
+          "dormant_unspent_sats": 6599751033,
+          "exposed_btc": 67.55378592,
+          "exposed_sats": 6755378592,
+          "exposed_utxos": 2569885,
+          "unspent_btc": 67.55378592,
+          "unspent_sats": 6755378592,
+          "unspent_utxos": 2569885
+        },
+        "nonstandard": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 261760530311,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 2617.6087391,
+          "unspent_sats": 261760873910,
+          "unspent_utxos": 20337
+        },
+        "p2a": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 0,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 0.0,
+          "unspent_sats": 0,
+          "unspent_utxos": 0
+        },
+        "p2pk": {
+          "dormant_exposed_sats": 171446868487879,
+          "dormant_unspent_sats": 171446868487879,
+          "exposed_btc": 1714468.7916054,
+          "exposed_sats": 171446879160540,
+          "exposed_utxos": 45005,
+          "unspent_btc": 1714468.7916054,
+          "unspent_sats": 171446879160540,
+          "unspent_utxos": 45005
+        },
+        "p2pkh": {
+          "dormant_exposed_sats": 86470779499445,
+          "dormant_unspent_sats": 403643074262428,
+          "exposed_btc": 1160023.40951316,
+          "exposed_sats": 116002340951316,
+          "exposed_utxos": 16928760,
+          "unspent_btc": 4493805.66975894,
+          "unspent_sats": 449380566975894,
+          "unspent_utxos": 43083192
+        },
+        "p2sh": {
+          "dormant_exposed_sats": 71450402104464,
+          "dormant_unspent_sats": 239545636578331,
+          "exposed_btc": 1145645.25156597,
+          "exposed_sats": 114564525156597,
+          "exposed_utxos": 5185586,
+          "unspent_btc": 3641414.06934574,
+          "unspent_sats": 364141406934574,
+          "unspent_utxos": 11451153
+        },
+        "p2tr": {
+          "dormant_exposed_sats": 6797522265406,
+          "dormant_unspent_sats": 6797522265406,
+          "exposed_btc": 217939.77297559,
+          "exposed_sats": 21793977297559,
+          "exposed_utxos": 52432137,
+          "unspent_btc": 217939.77297559,
+          "unspent_sats": 21793977297559,
+          "unspent_utxos": 52432137
+        },
+        "p2wpkh": {
+          "dormant_exposed_sats": 59229357016578,
+          "dormant_unspent_sats": 502623261637888,
+          "exposed_btc": 2200232.09122688,
+          "exposed_sats": 220023209122688,
+          "exposed_utxos": 21585049,
+          "unspent_btc": 8302510.75169136,
+          "unspent_sats": 830251075169136,
+          "unspent_utxos": 49817957
+        },
+        "p2wsh": {
+          "dormant_exposed_sats": 23595261950661,
+          "dormant_unspent_sats": 50389571161037,
+          "exposed_btc": 797388.75282033,
+          "exposed_sats": 79738875282033,
+          "exposed_utxos": 449688,
+          "unspent_btc": 1746495.08522527,
+          "unspent_sats": 174649508522527,
+          "unspent_utxos": 2825077
+        },
+        "witness_unknown": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 30862173,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 0.54384653,
+          "unspent_sats": 54384653,
+          "unspent_utxos": 98095
+        }
+      },
+      "by_value_band": {
+        "1_to_100btc": {
+          "exposed_btc": 2779773.64409157,
+          "exposed_sats": 277977364409157,
+          "exposed_share": 0.404357,
+          "exposed_utxos": 210776,
+          "unspent_btc": 6874560.33461632,
+          "unspent_sats": 687456033461632,
+          "unspent_utxos": 1057680
+        },
+        "ge_100btc": {
+          "exposed_btc": 4157425.80443597,
+          "exposed_sats": 415742580443597,
+          "exposed_share": 0.359971,
+          "exposed_utxos": 6807,
+          "unspent_btc": 11549341.02223876,
+          "unspent_sats": 1154934102223876,
+          "unspent_utxos": 22936
+        },
+        "lt_1btc": {
+          "exposed_btc": 298566.17496571,
+          "exposed_sats": 29856617496571,
+          "exposed_share": 0.176102,
+          "exposed_utxos": 98978527,
+          "unspent_btc": 1695418.49011877,
+          "unspent_sats": 169541849011877,
+          "unspent_utxos": 161262222
+        }
+      },
+      "height": 978255,
+      "totals": {
+        "dormant_exposed_btc": 4189967.91075466,
+        "dormant_exposed_sats": 418996791075466,
+        "dormant_share_of_exposed": 0.579064,
+        "dormant_unspent_sats": 1374714325536486,
+        "exposed_btc": 7235765.62349325,
+        "exposed_sats": 723576562349325,
+        "exposed_share": 0.359643,
+        "exposed_utxos": 99196110,
+        "undetermined_btc": 2618.15258563,
+        "undetermined_sats": 261815258563,
+        "unspent_btc": 20119319.84697385,
+        "unspent_sats": 2011931984697385,
+        "unspent_utxos": 162342838
+      },
+      "utc": "2026-11-30 23:58:21 UTC"
+    },
+    "2026-12-01": {
+      "by_type": {
+        "multisig": {
+          "dormant_exposed_sats": 6603084985,
+          "dormant_unspent_sats": 6603084985,
+          "exposed_btc": 67.55380592,
+          "exposed_sats": 6755380592,
+          "exposed_utxos": 2569887,
+          "unspent_btc": 67.55380592,
+          "unspent_sats": 6755380592,
+          "unspent_utxos": 2569887
+        },
+        "nonstandard": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 261760530311,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 2617.60951027,
+          "unspent_sats": 261760951027,
+          "unspent_utxos": 20339
+        },
+        "p2a": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 0,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 0.0,
+          "unspent_sats": 0,
+          "unspent_utxos": 0
+        },
+        "p2pk": {
+          "dormant_exposed_sats": 171446868487879,
+          "dormant_unspent_sats": 171446868487879,
+          "exposed_btc": 1714468.7916054,
+          "exposed_sats": 171446879160540,
+          "exposed_utxos": 45005,
+          "unspent_btc": 1714468.7916054,
+          "unspent_sats": 171446879160540,
+          "unspent_utxos": 45005
+        },
+        "p2pkh": {
+          "dormant_exposed_sats": 86432305895471,
+          "dormant_unspent_sats": 403374931092268,
+          "exposed_btc": 1159116.23225085,
+          "exposed_sats": 115911623225085,
+          "exposed_utxos": 16922294,
+          "unspent_btc": 4492586.8271729,
+          "unspent_sats": 449258682717290,
+          "unspent_utxos": 43059894
+        },
+        "p2sh": {
+          "dormant_exposed_sats": 71414612267249,
+          "dormant_unspent_sats": 239300731586164,
+          "exposed_btc": 1145733.40492685,
+          "exposed_sats": 114573340492685,
+          "exposed_utxos": 5178275,
+          "unspent_btc": 3643079.88815366,
+          "unspent_sats": 364307988815366,
+          "unspent_utxos": 11443273
+        },
+        "p2tr": {
+          "dormant_exposed_sats": 6800123128980,
+          "dormant_unspent_sats": 6800123128980,
+          "exposed_btc": 219045.56542682,
+          "exposed_sats": 21904556542682,
+          "exposed_utxos": 52401109,
+          "unspent_btc": 219045.56542682,
+          "unspent_sats": 21904556542682,
+          "unspent_utxos": 52401109
+        },
+        "p2wpkh": {
+          "dormant_exposed_sats": 59124855528841,
+          "dormant_unspent_sats": 502014880758865,
+          "exposed_btc": 2201049.07264767,
+          "exposed_sats": 220104907264767,
+          "exposed_utxos": 21554395,
+          "unspent_btc": 8302001.82562801,
+          "unspent_sats": 830200182562801,
+          "unspent_utxos": 49745575
+        },
+        "p2wsh": {
+          "dormant_exposed_sats": 23601503931647,
+          "dormant_unspent_sats": 50201642025037,
+          "exposed_btc": 801108.13676123,
+          "exposed_sats": 80110813676123,
+          "exposed_utxos": 448274,
+          "unspent_btc": 1745888.74072461,
+          "unspent_sats": 174588874072461,
+          "unspent_utxos": 2825636
+        },
+        "witness_unknown": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 30897117,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 0.54398303,
+          "unspent_sats": 54398303,
+          "unspent_utxos": 98120
+        }
+      },
+      "by_value_band": {
+        "1_to_100btc": {
+          "exposed_btc": 2777755.58762434,
+          "exposed_sats": 277775558762434,
+          "exposed_share": 0.404115,
+          "exposed_utxos": 210774,
+          "unspent_btc": 6873682.13385458,
+          "unspent_sats": 687368213385458,
+          "unspent_utxos": 1057925
+        },
+        "ge_100btc": {
+          "exposed_btc": 4164287.4764297,
+          "exposed_sats": 416428747642970,
+          "exposed_share": 0.360525,
+          "exposed_utxos": 6783,
+          "unspent_btc": 11550613.52758813,
+          "unspent_sats": 1155061352758813,
+          "unspent_utxos": 22887
+        },
+        "lt_1btc": {
+          "exposed_btc": 298545.6933707,
+          "exposed_sats": 29854569337070,
+          "exposed_share": 0.176085,
+          "exposed_utxos": 98901682,
+          "unspent_btc": 1695461.68456791,
+          "unspent_sats": 169546168456791,
+          "unspent_utxos": 161128026
+        }
+      },
+      "height": 978395,
+      "totals": {
+        "dormant_exposed_btc": 4188268.72325052,
+        "dormant_exposed_sats": 418826872325052,
+        "dormant_share_of_exposed": 0.578443,
+        "dormant_unspent_sats": 1373407571591606,
+        "exposed_btc": 7240588.75742474,
+        "exposed_sats": 724058875742474,
+        "exposed_share": 0.359875,
+        "exposed_utxos": 99119239,
+        "undetermined_btc": 2618.1534933,
+        "undetermined_sats": 261815349330,
+        "unspent_btc": 20119757.34601062,
+        "unspent_sats": 2011975734601062,
+        "unspent_utxos": 162208838
+      },
+      "utc": "2026-12-01 23:54:15 UTC"
+    },
+    "2026-12-02": {
+      "by_type": {
+        "multisig": {
+          "dormant_exposed_sats": 6600314415,
+          "dormant_unspent_sats": 6600314415,
+          "exposed_btc": 67.48375392,
+          "exposed_sats": 6748375392,
+          "exposed_utxos": 2568825,
+          "unspent_btc": 67.48375392,
+          "unspent_sats": 6748375392,
+          "unspent_utxos": 2568825
+        },
+        "nonstandard": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 261760530311,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 2617.60826408,
+          "unspent_sats": 261760826408,
+          "unspent_utxos": 20339
+        },
+        "p2a": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 0,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 0.0,
+          "unspent_sats": 0,
+          "unspent_utxos": 0
+        },
+        "p2pk": {
+          "dormant_exposed_sats": 171446868487879,
+          "dormant_unspent_sats": 171446868487879,
+          "exposed_btc": 1714468.7916054,
+          "exposed_sats": 171446879160540,
+          "exposed_utxos": 45005,
+          "unspent_btc": 1714468.7916054,
+          "unspent_sats": 171446879160540,
+          "unspent_utxos": 45005
+        },
+        "p2pkh": {
+          "dormant_exposed_sats": 86391333831552,
+          "dormant_unspent_sats": 403312309444749,
+          "exposed_btc": 1151217.72391826,
+          "exposed_sats": 115121772391826,
+          "exposed_utxos": 16915170,
+          "unspent_btc": 4484090.01136183,
+          "unspent_sats": 448409001136183,
+          "unspent_utxos": 43043837
+        },
+        "p2sh": {
+          "dormant_exposed_sats": 71713137748248,
+          "dormant_unspent_sats": 238680711533824,
+          "exposed_btc": 1147512.81048197,
+          "exposed_sats": 114751281048197,
+          "exposed_utxos": 5169536,
+          "unspent_btc": 3639487.36302948,
+          "unspent_sats": 363948736302948,
+          "unspent_utxos": 11433231
+        },
+        "p2tr": {
+          "dormant_exposed_sats": 6807915451862,
+          "dormant_unspent_sats": 6807915451862,
+          "exposed_btc": 218969.77395652,
+          "exposed_sats": 21896977395652,
+          "exposed_utxos": 52382915,
+          "unspent_btc": 218969.77395652,
+          "unspent_sats": 21896977395652,
+          "unspent_utxos": 52382915
+        },
+        "p2wpkh": {
+          "dormant_exposed_sats": 59160379182854,
+          "dormant_unspent_sats": 501611900659290,
+          "exposed_btc": 2200989.65762835,
+          "exposed_sats": 220098965762835,
+          "exposed_utxos": 21542896,
+          "unspent_btc": 8313880.03255804,
+          "unspent_sats": 831388003255804,
+          "unspent_utxos": 49722527
+        },
+        "p2wsh": {
+          "dormant_exposed_sats": 23582829091938,
+          "dormant_unspent_sats": 50193855524045,
+          "exposed_btc": 799004.73007908,
+          "exposed_sats": 79900473007908,
+          "exposed_utxos": 446130,
+          "unspent_btc": 1746631.98663276,
+          "unspent_sats": 174663198663276,
+          "unspent_utxos": 2824403
+        },
+        "witness_unknown": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 30929877,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 0.54412471,
+          "unspent_sats": 54412471,
+          "unspent_utxos": 98129
+        }
+      },
+      "by_value_band": {
+        "1_to_100btc": {
+          "exposed_btc": 2771306.92467948,
+          "exposed_sats": 277130692467948,
+          "exposed_share": 0.403415,
+          "exposed_utxos": 210726,
+          "unspent_btc": 6869612.08586835,
+          "unspent_sats": 686961208586835,
+          "unspent_utxos": 1058183
+        },
+        "ge_100btc": {
+          "exposed_btc": 4162439.28329257,
+          "exposed_sats": 416243928329257,
+          "exposed_share": 0.360233,
+          "exposed_utxos": 6750,
+          "unspent_btc": 11554854.26071099,
+          "unspent_sats": 1155485426071099,
+          "unspent_utxos": 22871
+        },
+        "lt_1btc": {
+          "exposed_btc": 298484.76345145,
+          "exposed_sats": 29848476345145,
+          "exposed_share": 0.17602,
+          "exposed_utxos": 98853001,
+          "unspent_btc": 1695747.2487074,
+          "unspent_sats": 169574724870740,
+          "unspent_utxos": 161058157
+        }
+      },
+      "height": 978541,
+      "totals": {
+        "dormant_exposed_btc": 4191090.64108748,
+        "dormant_exposed_sats": 419109064108748,
+        "dormant_share_of_exposed": 0.579502,
+        "dormant_unspent_sats": 1372321952876252,
+        "exposed_btc": 7232230.9714235,
+        "exposed_sats": 723223097142350,
+        "exposed_share": 0.359451,
+        "exposed_utxos": 99070477,
+        "undetermined_btc": 2618.15238879,
+        "undetermined_sats": 261815238879,
+        "unspent_btc": 20120213.59528674,
+        "unspent_sats": 2012021359528674,
+        "unspent_utxos": 162139211
+      },
+      "utc": "2026-12-02 23:49:45 UTC"
+    },
+    "2026-12-03": {
+      "by_type": {
+        "multisig": {
+          "dormant_exposed_sats": 6604623435,
+          "dormant_unspent_sats": 6604623435,
+          "exposed_btc": 67.48367592,
+          "exposed_sats": 6748367592,
+          "exposed_utxos": 2568824,
+          "unspent_btc": 67.48367592,
+          "unspent_sats": 6748367592,
+          "unspent_utxos": 2568824
+        },
+        "nonstandard": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 261760530311,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 2617.60763163,
+          "unspent_sats": 261760763163,
+          "unspent_utxos": 20337
+        },
+        "p2a": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 0,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 3.3e-06,
+          "unspent_sats": 330,
+          "unspent_utxos": 1
+        },
+        "p2pk": {
+          "dormant_exposed_sats": 171311868515079,
+          "dormant_unspent_sats": 171311868515079,
+          "exposed_btc": 1713118.7916054,
+          "exposed_sats": 171311879160540,
+          "exposed_utxos": 44978,
+          "unspent_btc": 1713118.7916054,
+          "unspent_sats": 171311879160540,
+          "unspent_utxos": 44978
+        },
+        "p2pkh": {
+          "dormant_exposed_sats": 86092645514800,
+          "dormant_unspent_sats": 402610951539354,
+          "exposed_btc": 1162404.81387677,
+          "exposed_sats": 116240481387677,
+          "exposed_utxos": 16913252,
+          "unspent_btc": 4492245.51165489,
+          "unspent_sats": 449224551165489,
+          "unspent_utxos": 43038999
+        },
+        "p2sh": {
+          "dormant_exposed_sats": 70684236956300,
+          "dormant_unspent_sats": 238112915718887,
+          "exposed_btc": 1147111.21418055,
+          "exposed_sats": 114711121418055,
+          "exposed_utxos": 5163168,
+          "unspent_btc": 3641397.0759664,
+          "unspent_sats": 364139707596640,
+          "unspent_utxos": 11423248
+        },
+        "p2tr": {
+          "dormant_exposed_sats": 6785101146846,
+          "dormant_unspent_sats": 6785101146846,
+          "exposed_btc": 212940.58988127,
+          "exposed_sats": 21294058988127,
+          "exposed_utxos": 52365653,
+          "unspent_btc": 212940.58988127,
+          "unspent_sats": 21294058988127,
+          "unspent_utxos": 52365653
+        },
+        "p2wpkh": {
+          "dormant_exposed_sats": 59100923381082,
+          "dormant_unspent_sats": 498677635587407,
+          "exposed_btc": 2235880.29385891,
+          "exposed_sats": 223588029385891,
+          "exposed_utxos": 21533589,
+          "unspent_btc": 8311065.33057874,
+          "unspent_sats": 831106533057874,
+          "unspent_utxos": 49712879
+        },
+        "p2wsh": {
+          "dormant_exposed_sats": 23465264554713,
+          "dormant_unspent_sats": 49832149161027,
+          "exposed_btc": 803508.93713122,
+          "exposed_sats": 80350893713122,
+          "exposed_utxos": 444193,
+          "unspent_btc": 1747182.53430557,
+          "unspent_sats": 174718253430557,
+          "unspent_utxos": 2824517
+        },
+        "witness_unknown": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 30969735,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 0.54424483,
+          "unspent_sats": 54424483,
+          "unspent_utxos": 98151
+        }
+      },
+      "by_value_band": {
+        "1_to_100btc": {
+          "exposed_btc": 2772708.48488672,
+          "exposed_sats": 277270848488672,
+          "exposed_share": 0.403697,
+          "exposed_utxos": 210870,
+          "unspent_btc": 6868296.16915111,
+          "unspent_sats": 686829616915111,
+          "unspent_utxos": 1057945
+        },
+        "ge_100btc": {
+          "exposed_btc": 4203784.74571303,
+          "exposed_sats": 420378474571303,
+          "exposed_share": 0.363757,
+          "exposed_utxos": 6823,
+          "unspent_btc": 11556571.33338729,
+          "unspent_sats": 1155657133338729,
+          "unspent_utxos": 22867
+        },
+        "lt_1btc": {
+          "exposed_btc": 298538.89361029,
+          "exposed_sats": 29853889361029,
+          "exposed_share": 0.176049,
+          "exposed_utxos": 98815964,
+          "unspent_btc": 1695767.96700955,
+          "unspent_sats": 169576796700955,
+          "unspent_utxos": 161016775
+        }
+      },
+      "height": 978676,
+      "totals": {
+        "dormant_exposed_btc": 4174466.44692255,
+        "dormant_exposed_sats": 417446644692255,
+        "dormant_share_of_exposed": 0.573807,
+        "dormant_unspent_sats": 1367599017792081,
+        "exposed_btc": 7275032.12421004,
+        "exposed_sats": 727503212421004,
+        "exposed_share": 0.361571,
+        "exposed_utxos": 99033657,
+        "undetermined_btc": 2618.15187976,
+        "undetermined_sats": 261815187976,
+        "unspent_btc": 20120635.46954795,
+        "unspent_sats": 2012063546954795,
+        "unspent_utxos": 162097587
+      },
+      "utc": "2026-12-03 23:54:40 UTC"
+    },
+    "2026-12-04": {
+      "by_type": {
+        "multisig": {
+          "dormant_exposed_sats": 6608877895,
+          "dormant_unspent_sats": 6608877895,
+          "exposed_btc": 67.48374592,
+          "exposed_sats": 6748374592,
+          "exposed_utxos": 2568831,
+          "unspent_btc": 67.48374592,
+          "unspent_sats": 6748374592,
+          "unspent_utxos": 2568831
+        },
+        "nonstandard": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 261760530311,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 2617.60684447,
+          "unspent_sats": 261760684447,
+          "unspent_utxos": 20336
+        },
+        "p2a": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 0,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 0.0,
+          "unspent_sats": 0,
+          "unspent_utxos": 0
+        },
+        "p2pk": {
+          "dormant_exposed_sats": 170796868515079,
+          "dormant_unspent_sats": 170796868515079,
+          "exposed_btc": 1707968.7916054,
+          "exposed_sats": 170796879160540,
+          "exposed_utxos": 44875,
+          "unspent_btc": 1707968.7916054,
+          "unspent_sats": 170796879160540,
+          "unspent_utxos": 44875
+        },
+        "p2pkh": {
+          "dormant_exposed_sats": 86250037385729,
+          "dormant_unspent_sats": 401982177238369,
+          "exposed_btc": 1167487.07951793,
+          "exposed_sats": 116748707951793,
+          "exposed_utxos": 16907377,
+          "unspent_btc": 4488554.10076912,
+          "unspent_sats": 448855410076912,
+          "unspent_utxos": 43034136
+        },
+        "p2sh": {
+          "dormant_exposed_sats": 70519243115585,
+          "dormant_unspent_sats": 238393023013686,
+          "exposed_btc": 1155590.7441168,
+          "exposed_sats": 115559074411680,
+          "exposed_utxos": 5151094,
+          "unspent_btc": 3649288.89621903,
+          "unspent_sats": 364928889621903,
+          "unspent_utxos": 11406698
+        },
+        "p2tr": {
+          "dormant_exposed_sats": 6673583669869,
+          "dormant_unspent_sats": 6673583669869,
+          "exposed_btc": 206849.13157195,
+          "exposed_sats": 20684913157195,
+          "exposed_utxos": 52306742,
+          "unspent_btc": 206849.13157195,
+          "unspent_sats": 20684913157195,
+          "unspent_utxos": 52306742
+        },
+        "p2wpkh": {
+          "dormant_exposed_sats": 58550407788751,
+          "dormant_unspent_sats": 495848165247601,
+          "exposed_btc": 2212079.15866773,
+          "exposed_sats": 221207915866773,
+          "exposed_utxos": 21523150,
+          "unspent_btc": 8317776.14784221,
+          "unspent_sats": 831777614784221,
+          "unspent_utxos": 49702072
+        },
+        "p2wsh": {
+          "dormant_exposed_sats": 23459317194937,
+          "dormant_unspent_sats": 49787013749013,
+          "exposed_btc": 801440.08360478,
+          "exposed_sats": 80144008360478,
+          "exposed_utxos": 442119,
+          "unspent_btc": 1747919.01465406,
+          "unspent_sats": 174791901465406,
+          "unspent_utxos": 2824766
+        },
+        "witness_unknown": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 30991575,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 0.54425575,
+          "unspent_sats": 54425575,
+          "unspent_utxos": 98153
+        }
+      },
+      "by_value_band": {
+        "1_to_100btc": {
+          "exposed_btc": 2775193.22655207,
+          "exposed_sats": 277519322655207,
+          "exposed_share": 0.403401,
+          "exposed_utxos": 210241,
+          "unspent_btc": 6879483.71145767,
+          "unspent_sats": 687948371145767,
+          "unspent_utxos": 1056820
+        },
+        "ge_100btc": {
+          "exposed_btc": 4178022.21617371,
+          "exposed_sats": 417802221617371,
+          "exposed_share": 0.361855,
+          "exposed_utxos": 6856,
+          "unspent_btc": 11546131.54035017,
+          "unspent_sats": 1154613154035017,
+          "unspent_utxos": 22881
+        },
+        "lt_1btc": {
+          "exposed_btc": 298267.03010473,
+          "exposed_sats": 29826703010473,
+          "exposed_share": 0.175924,
+          "exposed_utxos": 98727091,
+          "unspent_btc": 1695426.46570007,
+          "unspent_sats": 169542646570007,
+          "unspent_utxos": 160926908
+        }
+      },
+      "height": 978806,
+      "totals": {
+        "dormant_exposed_btc": 4162560.66547845,
+        "dormant_exposed_sats": 416256066547845,
+        "dormant_share_of_exposed": 0.574029,
+        "dormant_unspent_sats": 1363749231833398,
+        "exposed_btc": 7251482.47283051,
+        "exposed_sats": 725148247283051,
+        "exposed_share": 0.360393,
+        "exposed_utxos": 98944188,
+        "undetermined_btc": 2618.15110022,
+        "undetermined_sats": 261815110022,
+        "unspent_btc": 20121041.71750791,
+        "unspent_sats": 2012104171750791,
+        "unspent_utxos": 162006609
+      },
+      "utc": "2026-12-04 23:53:41 UTC"
+    },
+    "2026-12-05": {
+      "by_type": {
+        "multisig": {
+          "dormant_exposed_sats": 6611191065,
+          "dormant_unspent_sats": 6611191065,
+          "exposed_btc": 67.48375592,
+          "exposed_sats": 6748375592,
+          "exposed_utxos": 2568824,
+          "unspent_btc": 67.48375592,
+          "unspent_sats": 6748375592,
+          "unspent_utxos": 2568824
+        },
+        "nonstandard": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 261760530311,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 2617.60738082,
+          "unspent_sats": 261760738082,
+          "unspent_utxos": 20337
+        },
+        "p2a": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 0,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 0.0,
+          "unspent_sats": 0,
+          "unspent_utxos": 0
+        },
+        "p2pk": {
+          "dormant_exposed_sats": 170346868515079,
+          "dormant_unspent_sats": 170346868515079,
+          "exposed_btc": 1703468.7914554,
+          "exposed_sats": 170346879145540,
+          "exposed_utxos": 44783,
+          "unspent_btc": 1703468.7914554,
+          "unspent_sats": 170346879145540,
+          "unspent_utxos": 44783
+        },
+        "p2pkh": {
+          "dormant_exposed_sats": 86073858221614,
+          "dormant_unspent_sats": 400284708250039,
+          "exposed_btc": 1159525.76754247,
+          "exposed_sats": 115952576754247,
+          "exposed_utxos": 16888682,
+          "unspent_btc": 4460993.72484492,
+          "unspent_sats": 446099372484492,
+          "unspent_utxos": 43011294
+        },
+        "p2sh": {
+          "dormant_exposed_sats": 74164920733404,
+          "dormant_unspent_sats": 240616712032647,
+          "exposed_btc": 1201934.51180621,
+          "exposed_sats": 120193451180621,
+          "exposed_utxos": 5137972,
+          "unspent_btc": 3647168.16395029,
+          "unspent_sats": 364716816395029,
+          "unspent_utxos": 11384060
+        },
+        "p2tr": {
+          "dormant_exposed_sats": 6532812314178,
+          "dormant_unspent_sats": 6532812314178,
+          "exposed_btc": 201229.34261706,
+          "exposed_sats": 20122934261706,
+          "exposed_utxos": 52262308,
+          "unspent_btc": 201229.34261706,
+          "unspent_sats": 20122934261706,
+          "unspent_utxos": 52262308
+        },
+        "p2wpkh": {
+          "dormant_exposed_sats": 58792074008301,
+          "dormant_unspent_sats": 494666250524498,
+          "exposed_btc": 2149154.81567022,
+          "exposed_sats": 214915481567022,
+          "exposed_utxos": 21508002,
+          "unspent_btc": 8351601.65950989,
+          "unspent_sats": 835160165950989,
+          "unspent_utxos": 49699279
+        },
+        "p2wsh": {
+          "dormant_exposed_sats": 23444964773795,
+          "dormant_unspent_sats": 49757141344013,
+          "exposed_btc": 776638.14450478,
+          "exposed_sats": 77663814450478,
+          "exposed_utxos": 440580,
+          "unspent_btc": 1754322.52396947,
+          "unspent_sats": 175432252396947,
+          "unspent_utxos": 2827158
+        },
+        "witness_unknown": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 31008501,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 0.54434857,
+          "unspent_sats": 54434857,
+          "unspent_utxos": 98170
+        }
+      },
+      "by_value_band": {
+        "1_to_100btc": {
+          "exposed_btc": 2766145.12588147,
+          "exposed_sats": 276614512588147,
+          "exposed_share": 0.402553,
+          "exposed_utxos": 209527,
+          "unspent_btc": 6871506.99501358,
+          "unspent_sats": 687150699501358,
+          "unspent_utxos": 1055744
+        },
+        "ge_100btc": {
+          "exposed_btc": 4127916.55745082,
+          "exposed_sats": 412791655745082,
+          "exposed_share": 0.357261,
+          "exposed_utxos": 6748,
+          "unspent_btc": 11554347.89925678,
+          "unspent_sats": 1155434789925678,
+          "unspent_utxos": 22846
+        },
+        "lt_1btc": {
+          "exposed_btc": 297957.17401977,
+          "exposed_sats": 29795717401977,
+          "exposed_share": 0.175722,
+          "exposed_utxos": 98634876,
+          "unspent_btc": 1695614.94756198,
+          "unspent_sats": 169561494756198,
+          "unspent_utxos": 160837623
+        }
+      },
+      "height": 978943,
+      "totals": {
+        "dormant_exposed_btc": 4193621.09757436,
+        "dormant_exposed_sats": 419362109757436,
+        "dormant_share_of_exposed": 0.583094,
+        "dormant_unspent_sats": 1362472895710331,
+        "exposed_btc": 7192018.85735206,
+        "exposed_sats": 719201885735206,
+        "exposed_share": 0.35743,
+        "exposed_utxos": 98851151,
+        "undetermined_btc": 2618.15172939,
+        "undetermined_sats": 261815172939,
+        "unspent_btc": 20121469.84183234,
+        "unspent_sats": 2012146984183234,
+        "unspent_utxos": 161916213
+      },
+      "utc": "2026-12-05 23:38:32 UTC"
+    },
+    "2026-12-06": {
+      "by_type": {
+        "multisig": {
+          "dormant_exposed_sats": 6615027855,
+          "dormant_unspent_sats": 6615027855,
+          "exposed_btc": 67.48180592,
+          "exposed_sats": 6748180592,
+          "exposed_utxos": 2568799,
+          "unspent_btc": 67.48180592,
+          "unspent_sats": 6748180592,
+          "unspent_utxos": 2568799
+        },
+        "nonstandard": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 261760530311,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 2617.60637735,
+          "unspent_sats": 261760637735,
+          "unspent_utxos": 20336
+        },
+        "p2a": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 0,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 0.0,
+          "unspent_sats": 0,
+          "unspent_utxos": 0
+        },
+        "p2pk": {
+          "dormant_exposed_sats": 169921868515079,
+          "dormant_unspent_sats": 169921868515079,
+          "exposed_btc": 1699218.7914554,
+          "exposed_sats": 169921879145540,
+          "exposed_utxos": 44698,
+          "unspent_btc": 1699218.7914554,
+          "unspent_sats": 169921879145540,
+          "unspent_utxos": 44698
+        },
+        "p2pkh": {
+          "dormant_exposed_sats": 85924261829457,
+          "dormant_unspent_sats": 399404547764182,
+          "exposed_btc": 1151468.36864911,
+          "exposed_sats": 115146836864911,
+          "exposed_utxos": 16876881,
+          "unspent_btc": 4447027.15380118,
+          "unspent_sats": 444702715380118,
+          "unspent_utxos": 43002349
+        },
+        "p2sh": {
+          "dormant_exposed_sats": 45411961941479,
+          "dormant_unspent_sats": 206138805111920,
+          "exposed_btc": 917677.61514772,
+          "exposed_sats": 91767761514772,
+          "exposed_utxos": 5127508,
+          "unspent_btc": 3303950.96252947,
+          "unspent_sats": 330395096252947,
+          "unspent_utxos": 11348350
+        },
+        "p2tr": {
+          "dormant_exposed_sats": 6496077065664,
+          "dormant_unspent_sats": 6496077065664,
+          "exposed_btc": 197989.27720648,
+          "exposed_sats": 19798927720648,
+          "exposed_utxos": 52175930,
+          "unspent_btc": 197989.27720648,
+          "unspent_sats": 19798927720648,
+          "unspent_utxos": 52175930
+        },
+        "p2wpkh": {
+          "dormant_exposed_sats": 58614696037907,
+          "dormant_unspent_sats": 494295101853946,
+          "exposed_btc": 2148029.32508377,
+          "exposed_sats": 214802932508377,
+          "exposed_utxos": 21451563,
+          "unspent_btc": 8711411.1913239,
+          "unspent_sats": 871141119132390,
+          "unspent_utxos": 49644084
+        },
+        "p2wsh": {
+          "dormant_exposed_sats": 23445108508506,
+          "dormant_unspent_sats": 49744403277185,
+          "exposed_btc": 777406.37635624,
+          "exposed_sats": 77740637635624,
+          "exposed_utxos": 438914,
+          "unspent_btc": 1759630.58179332,
+          "unspent_sats": 175963058179332,
+          "unspent_utxos": 2859866
+        },
+        "witness_unknown": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 31025973,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 0.54440863,
+          "unspent_sats": 54440863,
+          "unspent_utxos": 98181
+        }
+      },
+      "by_value_band": {
+        "1_to_100btc": {
+          "exposed_btc": 2761987.76287006,
+          "exposed_sats": 276198776287006,
+          "exposed_share": 0.401573,
+          "exposed_utxos": 209193,
+          "unspent_btc": 6877930.49631957,
+          "unspent_sats": 687793049631957,
+          "unspent_utxos": 1056444
+        },
+        "ge_100btc": {
+          "exposed_btc": 3831620.96533082,
+          "exposed_sats": 383162096533082,
+          "exposed_share": 0.331833,
+          "exposed_utxos": 6612,
+          "unspent_btc": 11546822.27754428,
+          "unspent_sats": 1154682227754428,
+          "unspent_utxos": 22720
+        },
+        "lt_1btc": {
+          "exposed_btc": 298248.50750376,
+          "exposed_sats": 29824850750376,
+          "exposed_share": 0.175734,
+          "exposed_utxos": 98468488,
+          "unspent_btc": 1697160.8168378,
+          "unspent_sats": 169716081683780,
+          "unspent_utxos": 160683429
+        }
+      },
+      "height": 979085,
+      "totals": {
+        "dormant_exposed_btc": 3898205.88925947,
+        "dormant_exposed_sats": 389820588925947,
+        "dormant_share_of_exposed": 0.565625,
+        "dormant_unspent_sats": 1326269210172115,
+        "exposed_btc": 6891857.23570464,
+        "exposed_sats": 689185723570464,
+        "exposed_share": 0.342505,
+        "exposed_utxos": 98684293,
+        "undetermined_btc": 2618.15078598,
+        "undetermined_sats": 261815078598,
+        "unspent_btc": 20121913.59070165,
+        "unspent_sats": 2012191359070165,
+        "unspent_utxos": 161762593
+      },
+      "utc": "2026-12-06 23:46:05 UTC"
+    },
+    "2026-12-07": {
+      "by_type": {
+        "multisig": {
+          "dormant_exposed_sats": 6618585675,
+          "dormant_unspent_sats": 6618585675,
+          "exposed_btc": 67.48183592,
+          "exposed_sats": 6748183592,
+          "exposed_utxos": 2568802,
+          "unspent_btc": 67.48183592,
+          "unspent_sats": 6748183592,
+          "unspent_utxos": 2568802
+        },
+        "nonstandard": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 261760530311,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 2617.60637735,
+          "unspent_sats": 261760637735,
+          "unspent_utxos": 20336
+        },
+        "p2a": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 0,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 0.0,
+          "unspent_sats": 0,
+          "unspent_utxos": 0
+        },
+        "p2pk": {
+          "dormant_exposed_sats": 169566868515079,
+          "dormant_unspent_sats": 169566868515079,
+          "exposed_btc": 1695668.7914554,
+          "exposed_sats": 169566879145540,
+          "exposed_utxos": 44627,
+          "unspent_btc": 1695668.7914554,
+          "unspent_sats": 169566879145540,
+          "unspent_utxos": 44627
+        },
+        "p2pkh": {
+          "dormant_exposed_sats": 85775528421136,
+          "dormant_unspent_sats": 398998449984196,
+          "exposed_btc": 1162754.78267666,
+          "exposed_sats": 116275478267666,
+          "exposed_utxos": 16869017,
+          "unspent_btc": 4457814.01398701,
+          "unspent_sats": 445781401398701,
+          "unspent_utxos": 42967389
+        },
+        "p2sh": {
+          "dormant_exposed_sats": 44731615523026,
+          "dormant_unspent_sats": 205265558484471,
+          "exposed_btc": 891556.64883623,
+          "exposed_sats": 89155664883623,
+          "exposed_utxos": 5118134,
+          "unspent_btc": 3284772.6355761,
+          "unspent_sats": 328477263557610,
+          "unspent_utxos": 11322818
+        },
+        "p2tr": {
+          "dormant_exposed_sats": 6398410768119,
+          "dormant_unspent_sats": 6398410768119,
+          "exposed_btc": 196334.39273836,
+          "exposed_sats": 19633439273836,
+          "exposed_utxos": 52125933,
+          "unspent_btc": 196334.39273836,
+          "unspent_sats": 19633439273836,
+          "unspent_utxos": 52125933
+        },
+        "p2wpkh": {
+          "dormant_exposed_sats": 58237388080553,
+          "dormant_unspent_sats": 492895869677029,
+          "exposed_btc": 2152439.17651553,
+          "exposed_sats": 215243917651553,
+          "exposed_utxos": 21411384,
+          "unspent_btc": 8725465.47257489,
+          "unspent_sats": 872546547257489,
+          "unspent_utxos": 49595716
+        },
+        "p2wsh": {
+          "dormant_exposed_sats": 23444580829288,
+          "dormant_unspent_sats": 49736385875958,
+          "exposed_btc": 773641.43395043,
+          "exposed_sats": 77364143395043,
+          "exposed_utxos": 435623,
+          "unspent_btc": 1759575.77428113,
+          "unspent_sats": 175957577428113,
+          "unspent_utxos": 2855807
+        },
+        "witness_unknown": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 31037439,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 0.54448507,
+          "unspent_sats": 54448507,
+          "unspent_utxos": 98195
+        }
+      },
+      "by_value_band": {
+        "1_to_100btc": {
+          "exposed_btc": 2761280.77396903,
+          "exposed_sats": 276128077396903,
+          "exposed_share": 0.401289,
+          "exposed_utxos": 208277,
+          "unspent_btc": 6881029.77605964,
+          "unspent_sats": 688102977605964,
+          "unspent_utxos": 1055902
+        },
+        "ge_100btc": {
+          "exposed_btc": 3813959.87199869,
+          "exposed_sats": 381395987199869,
+          "exposed_share": 0.330374,
+          "exposed_utxos": 6619,
+          "unspent_btc": 11544369.50572556,
+          "unspent_sats": 1154436950572556,
+          "unspent_utxos": 22759
+        },
+        "lt_1btc": {
+          "exposed_btc": 297222.06204081,
+          "exposed_sats": 29722206204081,
+          "exposed_share": 0.175154,
+          "exposed_utxos": 98358624,
+          "unspent_btc": 1696917.43152603,
+          "unspent_sats": 169691743152603,
+          "unspent_utxos": 160520962
+        }
+      },
+      "height": 979214,
+      "totals": {
+        "dormant_exposed_btc": 3881610.10722876,
+        "dormant_exposed_sats": 388161010722876,
+        "dormant_share_of_exposed": 0.564806,
+        "dormant_unspent_sats": 1323129953458277,
+        "exposed_btc": 6872462.70800853,
+        "exposed_sats": 687246270800853,
+        "exposed_share": 0.341534,
+        "exposed_utxos": 98573520,
+        "undetermined_btc": 2618.15086242,
+        "undetermined_sats": 261815086242,
+        "unspent_btc": 20122316.71331123,
+        "unspent_sats": 2012231671331123,
+        "unspent_utxos": 161599623
+      },
+      "utc": "2026-12-07 23:53:50 UTC"
+    },
+    "2026-12-08": {
+      "by_type": {
+        "multisig": {
+          "dormant_exposed_sats": 6621446945,
+          "dormant_unspent_sats": 6621446945,
+          "exposed_btc": 67.48183592,
+          "exposed_sats": 6748183592,
+          "exposed_utxos": 2568802,
+          "unspent_btc": 67.48183592,
+          "unspent_sats": 6748183592,
+          "unspent_utxos": 2568802
+        },
+        "nonstandard": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 261760530311,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 2617.60709535,
+          "unspent_sats": 261760709535,
+          "unspent_utxos": 20337
+        },
+        "p2a": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 0,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 0.0,
+          "unspent_sats": 0,
+          "unspent_utxos": 0
+        },
+        "p2pk": {
+          "dormant_exposed_sats": 169556868515079,
+          "dormant_unspent_sats": 169556868515079,
+          "exposed_btc": 1695568.7914554,
+          "exposed_sats": 169556879145540,
+          "exposed_utxos": 44625,
+          "unspent_btc": 1695568.7914554,
+          "unspent_sats": 169556879145540,
+          "unspent_utxos": 44625
+        },
+        "p2pkh": {
+          "dormant_exposed_sats": 85416515010001,
+          "dormant_unspent_sats": 398569148648336,
+          "exposed_btc": 1153972.073835,
+          "exposed_sats": 115397207383500,
+          "exposed_utxos": 16845108,
+          "unspent_btc": 4448080.3217948,
+          "unspent_sats": 444808032179480,
+          "unspent_utxos": 42937410
+        },
+        "p2sh": {
+          "dormant_exposed_sats": 44448088827967,
+          "dormant_unspent_sats": 204582778095540,
+          "exposed_btc": 883766.17694925,
+          "exposed_sats": 88376617694925,
+          "exposed_utxos": 5113793,
+          "unspent_btc": 3262738.16451996,
+          "unspent_sats": 326273816451996,
+          "unspent_utxos": 11317544
+        },
+        "p2tr": {
+          "dormant_exposed_sats": 6381372018647,
+          "dormant_unspent_sats": 6381372018647,
+          "exposed_btc": 190256.21284128,
+          "exposed_sats": 19025621284128,
+          "exposed_utxos": 52062144,
+          "unspent_btc": 190256.21284128,
+          "unspent_sats": 19025621284128,
+          "unspent_utxos": 52062144
+        },
+        "p2wpkh": {
+          "dormant_exposed_sats": 58455727149489,
+          "dormant_unspent_sats": 492602082766771,
+          "exposed_btc": 2160448.59848134,
+          "exposed_sats": 216044859848134,
+          "exposed_utxos": 21401498,
+          "unspent_btc": 8739208.19662762,
+          "unspent_sats": 873920819662762,
+          "unspent_utxos": 49580018
+        },
+        "p2wsh": {
+          "dormant_exposed_sats": 23432445093603,
+          "dormant_unspent_sats": 50223320627469,
+          "exposed_btc": 774000.17170731,
+          "exposed_sats": 77400017170731,
+          "exposed_utxos": 434273,
+          "unspent_btc": 1784198.13907389,
+          "unspent_sats": 178419813907389,
+          "unspent_utxos": 2852027
+        },
+        "witness_unknown": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 31045629,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 0.54457789,
+          "unspent_sats": 54457789,
+          "unspent_utxos": 98212
+        }
+      },
+      "by_value_band": {
+        "1_to_100btc": {
+          "exposed_btc": 2755132.40977274,
+          "exposed_sats": 275513240977274,
+          "exposed_share": 0.400701,
+          "exposed_utxos": 207962,
+          "unspent_btc": 6875785.72979949,
+          "unspent_sats": 687578572979949,
+          "unspent_utxos": 1055778
+        },
+        "ge_100btc": {
+          "exposed_btc": 3805727.85991682,
+          "exposed_sats": 380572785991682,
+          "exposed_share": 0.329508,
+          "exposed_utxos": 6582,
+          "unspent_btc": 11549712.14737602,
+          "unspent_sats": 1154971214737602,
+          "unspent_utxos": 22715
+        },
+        "lt_1btc": {
+          "exposed_btc": 297219.23741594,
+          "exposed_sats": 29721923741594,
+          "exposed_share": 0.175119,
+          "exposed_utxos": 98255699,
+          "unspent_btc": 1697237.5826466,
+          "unspent_sats": 169723758264660,
+          "unspent_utxos": 160402626
+        }
+      },
+      "height": 979348,
+      "totals": {
+        "dormant_exposed_btc": 3876976.38061731,
+        "dormant_exposed_sats": 387697638061731,
+        "dormant_share_of_exposed": 0.565315,
+        "dormant_unspent_sats": 1322183983694727,
+        "exposed_btc": 6858079.5071055,
+        "exposed_sats": 685807950710550,
+        "exposed_share": 0.340812,
+        "exposed_utxos": 98470243,
+        "undetermined_btc": 2618.15167324,
+        "undetermined_sats": 261815167324,
+        "unspent_btc": 20122735.45982211,
+        "unspent_sats": 2012273545982211,
+        "unspent_utxos": 161481119
+      },
+      "utc": "2026-12-08 23:13:39 UTC"
+    },
+    "2026-12-09": {
+      "by_type": {
+        "multisig": {
+          "dormant_exposed_sats": 6624904505,
+          "dormant_unspent_sats": 6624904505,
+          "exposed_btc": 67.48187592,
+          "exposed_sats": 6748187592,
+          "exposed_utxos": 2568806,
+          "unspent_btc": 67.48187592,
+          "unspent_sats": 6748187592,
+          "unspent_utxos": 2568806
+        },
+        "nonstandard": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 261760530311,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 2617.60717735,
+          "unspent_sats": 261760717735,
+          "unspent_utxos": 20338
+        },
+        "p2a": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 0,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 0.0,
+          "unspent_sats": 0,
+          "unspent_utxos": 0
+        },
+        "p2pk": {
+          "dormant_exposed_sats": 169426868515079,
+          "dormant_unspent_sats": 169426868515079,
+          "exposed_btc": 1694268.7914554,
+          "exposed_sats": 169426879145540,
+          "exposed_utxos": 44599,
+          "unspent_btc": 1694268.7914554,
+          "unspent_sats": 169426879145540,
+          "unspent_utxos": 44599
+        },
+        "p2pkh": {
+          "dormant_exposed_sats": 85388805769144,
+          "dormant_unspent_sats": 398399458717261,
+          "exposed_btc": 1148646.6183233,
+          "exposed_sats": 114864661832330,
+          "exposed_utxos": 16829290,
+          "unspent_btc": 4441315.3572233,
+          "unspent_sats": 444131535722330,
+          "unspent_utxos": 42919247
+        },
+        "p2sh": {
+          "dormant_exposed_sats": 44432223948745,
+          "dormant_unspent_sats": 203565842003437,
+          "exposed_btc": 890261.8846402,
+          "exposed_sats": 89026188464020,
+          "exposed_utxos": 5112207,
+          "unspent_btc": 3264684.33129615,
+          "unspent_sats": 326468433129615,
+          "unspent_utxos": 11315430
+        },
+        "p2tr": {
+          "dormant_exposed_sats": 6220937134730,
+          "dormant_unspent_sats": 6220937134730,
+          "exposed_btc": 188109.19188628,
+          "exposed_sats": 18810919188628,
+          "exposed_utxos": 52032283,
+          "unspent_btc": 188109.19188628,
+          "unspent_sats": 18810919188628,
+          "unspent_utxos": 52032283
+        },
+        "p2wpkh": {
+          "dormant_exposed_sats": 58672489875175,
+          "dormant_unspent_sats": 492844075719590,
+          "exposed_btc": 2156335.0562456,
+          "exposed_sats": 215633505624560,
+          "exposed_utxos": 21417824,
+          "unspent_btc": 8741219.99107556,
+          "unspent_sats": 874121999107556,
+          "unspent_utxos": 49622889
+        },
+        "p2wsh": {
+          "dormant_exposed_sats": 23454952101294,
+          "dormant_unspent_sats": 50342010014822,
+          "exposed_btc": 767511.57739424,
+          "exposed_sats": 76751157739424,
+          "exposed_utxos": 433046,
+          "unspent_btc": 1790864.65852288,
+          "unspent_sats": 179086465852288,
+          "unspent_utxos": 2850026
+        },
+        "witness_unknown": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 31068015,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 0.54468163,
+          "unspent_sats": 54468163,
+          "unspent_utxos": 98231
+        }
+      },
+      "by_value_band": {
+        "1_to_100btc": {
+          "exposed_btc": 2754697.08690402,
+          "exposed_sats": 275469708690402,
+          "exposed_share": 0.400356,
+          "exposed_utxos": 207958,
+          "unspent_btc": 6880617.28197212,
+          "unspent_sats": 688061728197212,
+          "unspent_utxos": 1056135
+        },
+        "ge_100btc": {
+          "exposed_btc": 3792855.42005673,
+          "exposed_sats": 379285542005673,
+          "exposed_share": 0.328542,
+          "exposed_utxos": 6584,
+          "unspent_btc": 11544505.44349628,
+          "unspent_sats": 1154450544349628,
+          "unspent_utxos": 22673
+        },
+        "lt_1btc": {
+          "exposed_btc": 297648.09486019,
+          "exposed_sats": 29764809486019,
+          "exposed_share": 0.175291,
+          "exposed_utxos": 98223513,
+          "unspent_btc": 1698025.22972607,
+          "unspent_sats": 169802522972607,
+          "unspent_utxos": 160393041
+        }
+      },
+      "height": 979480,
+      "totals": {
+        "dormant_exposed_btc": 3876029.02248672,
+        "dormant_exposed_sats": 387602902248672,
+        "dormant_share_of_exposed": 0.56624,
+        "dormant_unspent_sats": 1321067608607750,
+        "exposed_btc": 6845200.60182094,
+        "exposed_sats": 684520060182094,
+        "exposed_share": 0.340165,
+        "exposed_utxos": 98438055,
+        "undetermined_btc": 2618.15185898,
+        "undetermined_sats": 261815185898,
+        "unspent_btc": 20123147.95519447,
+        "unspent_sats": 2012314795519447,
+        "unspent_utxos": 161471849
+      },
+      "utc": "2026-12-09 23:36:27 UTC"
+    },
+    "2026-12-10": {
+      "by_type": {
+        "multisig": {
+          "dormant_exposed_sats": 6626932695,
+          "dormant_unspent_sats": 6626932695,
+          "exposed_btc": 67.48187592,
+          "exposed_sats": 6748187592,
+          "exposed_utxos": 2568806,
+          "unspent_btc": 67.48187592,
+          "unspent_sats": 6748187592,
+          "unspent_utxos": 2568806
+        },
+        "nonstandard": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 261760530311,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 2617.6072553,
+          "unspent_sats": 261760725530,
+          "unspent_utxos": 20338
+        },
+        "p2a": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 0,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 0.0,
+          "unspent_sats": 0,
+          "unspent_utxos": 0
+        },
+        "p2pk": {
+          "dormant_exposed_sats": 169421868515079,
+          "dormant_unspent_sats": 169421868515079,
+          "exposed_btc": 1694218.7914554,
+          "exposed_sats": 169421879145540,
+          "exposed_utxos": 44598,
+          "unspent_btc": 1694218.7914554,
+          "unspent_sats": 169421879145540,
+          "unspent_utxos": 44598
+        },
+        "p2pkh": {
+          "dormant_exposed_sats": 69694754541544,
+          "dormant_unspent_sats": 382564059356001,
+          "exposed_btc": 957503.0053619,
+          "exposed_sats": 95750300536190,
+          "exposed_utxos": 16810531,
+          "unspent_btc": 4247398.61532048,
+          "unspent_sats": 424739861532048,
+          "unspent_utxos": 42900854
+        },
+        "p2sh": {
+          "dormant_exposed_sats": 44418881416552,
+          "dormant_unspent_sats": 203452138238436,
+          "exposed_btc": 874319.81501721,
+          "exposed_sats": 87431981501721,
+          "exposed_utxos": 5095446,
+          "unspent_btc": 3246775.08315256,
+          "unspent_sats": 324677508315256,
+          "unspent_utxos": 11297393
+        },
+        "p2tr": {
+          "dormant_exposed_sats": 6158232958318,
+          "dormant_unspent_sats": 6158232958318,
+          "exposed_btc": 185206.00920805,
+          "exposed_sats": 18520600920805,
+          "exposed_utxos": 52026575,
+          "unspent_btc": 185206.00920805,
+          "unspent_sats": 18520600920805,
+          "unspent_utxos": 52026575
+        },
+        "p2wpkh": {
+          "dormant_exposed_sats": 58351747628549,
+          "dormant_unspent_sats": 492496199926119,
+          "exposed_btc": 2161136.86502329,
+          "exposed_sats": 216113686502329,
+          "exposed_utxos": 21421557,
+          "unspent_btc": 8947920.0009797,
+          "unspent_sats": 894792000097970,
+          "unspent_utxos": 49649840
+        },
+        "p2wsh": {
+          "dormant_exposed_sats": 23456729252309,
+          "dormant_unspent_sats": 50831272645473,
+          "exposed_btc": 770534.10128352,
+          "exposed_sats": 77053410128352,
+          "exposed_utxos": 432371,
+          "unspent_btc": 1799351.84660044,
+          "unspent_sats": 179935184660044,
+          "unspent_utxos": 2851181
+        },
+        "witness_unknown": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 31083303,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 23.76197935,
+          "unspent_sats": 2376197935,
+          "unspent_utxos": 98253
+        }
+      },
+      "by_value_band": {
+        "1_to_100btc": {
+          "exposed_btc": 2717563.14217742,
+          "exposed_sats": 271756314217742,
+          "exposed_share": 0.39707,
+          "exposed_utxos": 205865,
+          "unspent_btc": 6844033.89410425,
+          "unspent_sats": 684403389410425,
+          "unspent_utxos": 1054337
+        },
+        "ge_100btc": {
+          "exposed_btc": 3628303.94941054,
+          "exposed_sats": 362830394941054,
+          "exposed_share": 0.313284,
+          "exposed_utxos": 6078,
+          "unspent_btc": 11581508.18450497,
+          "unspent_sats": 1158150818450497,
+          "unspent_utxos": 22188
+        },
+        "lt_1btc": {
+          "exposed_btc": 297118.97763733,
+          "exposed_sats": 29711897763733,
+          "exposed_share": 0.174978,
+          "exposed_utxos": 98187941,
+          "unspent_btc": 1698037.11921798,
+          "unspent_sats": 169803711921798,
+          "unspent_utxos": 160381313
+        }
+      },
+      "height": 979618,
+      "totals": {
+        "dormant_exposed_btc": 3715088.41245046,
+        "dormant_exposed_sats": 371508841245046,
+        "dormant_share_of_exposed": 0.55925,
+        "dormant_unspent_sats": 1305192190185735,
+        "exposed_btc": 6642986.06922529,
+        "exposed_sats": 664298606922529,
+        "exposed_share": 0.33011,
+        "exposed_utxos": 98399884,
+        "undetermined_btc": 2641.36923465,
+        "undetermined_sats": 264136923465,
+        "unspent_btc": 20123579.1978272,
+        "unspent_sats": 2012357919782720,
+        "unspent_utxos": 161457838
+      },
+      "utc": "2026-12-10 23:49:37 UTC"
+    },
+    "2026-12-11": {
+      "by_type": {
+        "multisig": {
+          "dormant_exposed_sats": 6629509725,
+          "dormant_unspent_sats": 6629509725,
+          "exposed_btc": 67.48192592,
+          "exposed_sats": 6748192592,
+          "exposed_utxos": 2568811,
+          "unspent_btc": 67.48192592,
+          "unspent_sats": 6748192592,
+          "unspent_utxos": 2568811
+        },
+        "nonstandard": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 261760530311,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 2617.6072553,
+          "unspent_sats": 261760725530,
+          "unspent_utxos": 20338
+        },
+        "p2a": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 0,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 0.0,
+          "unspent_sats": 0,
+          "unspent_utxos": 0
+        },
+        "p2pk": {
+          "dormant_exposed_sats": 169421868515079,
+          "dormant_unspent_sats": 169421868515079,
+          "exposed_btc": 1694218.7914554,
+          "exposed_sats": 169421879145540,
+          "exposed_utxos": 44598,
+          "unspent_btc": 1694218.7914554,
+          "unspent_sats": 169421879145540,
+          "unspent_utxos": 44598
+        },
+        "p2pkh": {
+          "dormant_exposed_sats": 69682257799812,
+          "dormant_unspent_sats": 382272014176211,
+          "exposed_btc": 960160.22788504,
+          "exposed_sats": 96016022788504,
+          "exposed_utxos": 16814118,
+          "unspent_btc": 4247505.08389847,
+          "unspent_sats": 424750508389847,
+          "unspent_utxos": 42903755
+        },
+        "p2sh": {
+          "dormant_exposed_sats": 44387463175798,
+          "dormant_unspent_sats": 203033036142959,
+          "exposed_btc": 700240.34301745,
+          "exposed_sats": 70024034301745,
+          "exposed_utxos": 5082585,
+          "unspent_btc": 3053061.09513278,
+          "unspent_sats": 305306109513278,
+          "unspent_utxos": 11278635
+        },
+        "p2tr": {
+          "dormant_exposed_sats": 5744033942595,
+          "dormant_unspent_sats": 5744033942595,
+          "exposed_btc": 175964.38220091,
+          "exposed_sats": 17596438220091,
+          "exposed_utxos": 51938165,
+          "unspent_btc": 175964.38220091,
+          "unspent_sats": 17596438220091,
+          "unspent_utxos": 51938165
+        },
+        "p2wpkh": {
+          "dormant_exposed_sats": 58039717134099,
+          "dormant_unspent_sats": 491541922338995,
+          "exposed_btc": 2267264.33900504,
+          "exposed_sats": 226726433900504,
+          "exposed_utxos": 21445917,
+          "unspent_btc": 9146323.54026733,
+          "unspent_sats": 914632354026733,
+          "unspent_utxos": 49699898
+        },
+        "p2wsh": {
+          "dormant_exposed_sats": 23453874492264,
+          "dormant_unspent_sats": 50825179838550,
+          "exposed_btc": 771590.05825923,
+          "exposed_sats": 77159005825923,
+          "exposed_utxos": 438909,
+          "unspent_btc": 1804156.8269994,
+          "unspent_sats": 180415682699940,
+          "unspent_utxos": 2860861
+        },
+        "witness_unknown": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 31094769,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 23.76200119,
+          "unspent_sats": 2376200119,
+          "unspent_utxos": 98257
+        }
+      },
+      "by_value_band": {
+        "1_to_100btc": {
+          "exposed_btc": 2717506.56032361,
+          "exposed_sats": 271750656032361,
+          "exposed_share": 0.396727,
+          "exposed_utxos": 205396,
+          "unspent_btc": 6849821.00435415,
+          "unspent_sats": 684982100435415,
+          "unspent_utxos": 1054477
+        },
+        "ge_100btc": {
+          "exposed_btc": 3555391.49579004,
+          "exposed_sats": 355539149579004,
+          "exposed_share": 0.307109,
+          "exposed_utxos": 5959,
+          "unspent_btc": 11576980.03193957,
+          "unspent_sats": 1157698003193957,
+          "unspent_utxos": 22065
+        },
+        "lt_1btc": {
+          "exposed_btc": 296607.56763534,
+          "exposed_sats": 29660756763534,
+          "exposed_share": 0.174769,
+          "exposed_utxos": 98121748,
+          "unspent_btc": 1697137.53484298,
+          "unspent_sats": 169713753484298,
+          "unspent_utxos": 160336776
+        }
+      },
+      "height": 979733,
+      "totals": {
+        "dormant_exposed_btc": 3707358.44569372,
+        "dormant_exposed_sats": 370735844569372,
+        "dormant_share_of_exposed": 0.564328,
+        "dormant_unspent_sats": 1303106476089194,
+        "exposed_btc": 6569505.62374899,
+        "exposed_sats": 656950562374899,
+        "exposed_share": 0.326452,
+        "exposed_utxos": 98333103,
+        "undetermined_btc": 2641.36925649,
+        "undetermined_sats": 264136925649,
+        "unspent_btc": 20123938.5711367,
+        "unspent_sats": 2012393857113670,
+        "unspent_utxos": 161413318
+      },
+      "utc": "2026-12-11 23:51:34 UTC"
+    },
+    "2026-12-12": {
+      "by_type": {
+        "multisig": {
+          "dormant_exposed_sats": 6630891215,
+          "dormant_unspent_sats": 6630891215,
+          "exposed_btc": 67.47909192,
+          "exposed_sats": 6747909192,
+          "exposed_utxos": 2568548,
+          "unspent_btc": 67.47909192,
+          "unspent_sats": 6747909192,
+          "unspent_utxos": 2568548
+        },
+        "nonstandard": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 261760530311,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 2617.6072553,
+          "unspent_sats": 261760725530,
+          "unspent_utxos": 20338
+        },
+        "p2a": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 0,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 0.0,
+          "unspent_sats": 0,
+          "unspent_utxos": 0
+        },
+        "p2pk": {
+          "dormant_exposed_sats": 169421868515079,
+          "dormant_unspent_sats": 169421868515079,
+          "exposed_btc": 1694218.7914554,
+          "exposed_sats": 169421879145540,
+          "exposed_utxos": 44598,
+          "unspent_btc": 1694218.7914554,
+          "unspent_sats": 169421879145540,
+          "unspent_utxos": 44598
+        },
+        "p2pkh": {
+          "dormant_exposed_sats": 70615045306415,
+          "dormant_unspent_sats": 382973085774747,
+          "exposed_btc": 979803.79996654,
+          "exposed_sats": 97980379996654,
+          "exposed_utxos": 16810249,
+          "unspent_btc": 4264141.59888237,
+          "unspent_sats": 426414159888237,
+          "unspent_utxos": 42901395
+        },
+        "p2sh": {
+          "dormant_exposed_sats": 33902200787871,
+          "dormant_unspent_sats": 192376878674831,
+          "exposed_btc": 584480.95082952,
+          "exposed_sats": 58448095082952,
+          "exposed_utxos": 5075554,
+          "unspent_btc": 2932499.27638367,
+          "unspent_sats": 293249927638367,
+          "unspent_utxos": 11267279
+        },
+        "p2tr": {
+          "dormant_exposed_sats": 5565530275926,
+          "dormant_unspent_sats": 5565530275926,
+          "exposed_btc": 172361.49018694,
+          "exposed_sats": 17236149018694,
+          "exposed_utxos": 51887578,
+          "unspent_btc": 172361.49018694,
+          "unspent_sats": 17236149018694,
+          "unspent_utxos": 51887578
+        },
+        "p2wpkh": {
+          "dormant_exposed_sats": 57967084892074,
+          "dormant_unspent_sats": 492332785180342,
+          "exposed_btc": 2160288.56787176,
+          "exposed_sats": 216028856787176,
+          "exposed_utxos": 21432700,
+          "unspent_btc": 9138227.95259296,
+          "unspent_sats": 913822795259296,
+          "unspent_utxos": 49693141
+        },
+        "p2wsh": {
+          "dormant_exposed_sats": 23443677847331,
+          "dormant_unspent_sats": 50837323112151,
+          "exposed_btc": 771706.37039397,
+          "exposed_sats": 77170637039397,
+          "exposed_utxos": 431855,
+          "unspent_btc": 1920288.20539215,
+          "unspent_sats": 192028820539215,
+          "unspent_utxos": 2860108
+        },
+        "witness_unknown": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 31109511,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 0.54486565,
+          "unspent_sats": 54486565,
+          "unspent_utxos": 98266
+        }
+      },
+      "by_value_band": {
+        "1_to_100btc": {
+          "exposed_btc": 2716508.12614388,
+          "exposed_sats": 271650812614388,
+          "exposed_share": 0.396397,
+          "exposed_utxos": 205785,
+          "unspent_btc": 6852993.84146102,
+          "unspent_sats": 685299384146102,
+          "unspent_utxos": 1055205
+        },
+        "ge_100btc": {
+          "exposed_btc": 3349948.83932328,
+          "exposed_sats": 334994883932328,
+          "exposed_share": 0.289418,
+          "exposed_utxos": 5824,
+          "unspent_btc": 11574773.26750363,
+          "unspent_sats": 1157477326750363,
+          "unspent_utxos": 22030
+        },
+        "lt_1btc": {
+          "exposed_btc": 296470.48432889,
+          "exposed_sats": 29647048432889,
+          "exposed_share": 0.174738,
+          "exposed_utxos": 98039473,
+          "unspent_btc": 1696655.83714171,
+          "unspent_sats": 169665583714171,
+          "unspent_utxos": 160264016
+        }
+      },
+      "height": 979888,
+      "totals": {
+        "dormant_exposed_btc": 3609220.38515911,
+        "dormant_exposed_sats": 360922038515911,
+        "dormant_share_of_exposed": 0.567226,
+        "dormant_unspent_sats": 1293775894064113,
+        "exposed_btc": 6362927.44979605,
+        "exposed_sats": 636292744979605,
+        "exposed_share": 0.316179,
+        "exposed_utxos": 98251082,
+        "undetermined_btc": 2618.15212095,
+        "undetermined_sats": 261815212095,
+        "unspent_btc": 20124422.94610636,
+        "unspent_sats": 2012442294610636,
+        "unspent_utxos": 161341251
+      },
+      "utc": "2026-12-12 23:58:12 UTC"
+    },
+    "2026-12-13": {
+      "by_type": {
+        "multisig": {
+          "dormant_exposed_sats": 6346346041,
+          "dormant_unspent_sats": 6346346041,
+          "exposed_btc": 64.61726768,
+          "exposed_sats": 6461726768,
+          "exposed_utxos": 2568545,
+          "unspent_btc": 64.61726768,
+          "unspent_sats": 6461726768,
+          "unspent_utxos": 2568545
+        },
+        "nonstandard": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 261760530311,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 2617.6072553,
+          "unspent_sats": 261760725530,
+          "unspent_utxos": 20338
+        },
+        "p2a": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 0,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 0.0,
+          "unspent_sats": 0,
+          "unspent_utxos": 0
+        },
+        "p2pk": {
+          "dormant_exposed_sats": 169421868515079,
+          "dormant_unspent_sats": 169421868515079,
+          "exposed_btc": 1694218.7914554,
+          "exposed_sats": 169421879145540,
+          "exposed_utxos": 44598,
+          "unspent_btc": 1694218.7914554,
+          "unspent_sats": 169421879145540,
+          "unspent_utxos": 44598
+        },
+        "p2pkh": {
+          "dormant_exposed_sats": 70574337532685,
+          "dormant_unspent_sats": 382487871427310,
+          "exposed_btc": 980825.86853617,
+          "exposed_sats": 98082586853617,
+          "exposed_utxos": 16801684,
+          "unspent_btc": 4259646.86598971,
+          "unspent_sats": 425964686598971,
+          "unspent_utxos": 42886436
+        },
+        "p2sh": {
+          "dormant_exposed_sats": 33871182357807,
+          "dormant_unspent_sats": 192233001290246,
+          "exposed_btc": 583940.13607403,
+          "exposed_sats": 58394013607403,
+          "exposed_utxos": 5075107,
+          "unspent_btc": 2930652.76328616,
+          "unspent_sats": 293065276328616,
+          "unspent_utxos": 11264957
+        },
+        "p2tr": {
+          "dormant_exposed_sats": 5539926052039,
+          "dormant_unspent_sats": 5539926052039,
+          "exposed_btc": 169375.95429905,
+          "exposed_sats": 16937595429905,
+          "exposed_utxos": 51857679,
+          "unspent_btc": 169375.95429905,
+          "unspent_sats": 16937595429905,
+          "unspent_utxos": 51857679
+        },
+        "p2wpkh": {
+          "dormant_exposed_sats": 58010460174658,
+          "dormant_unspent_sats": 489453683699341,
+          "exposed_btc": 2157095.91712016,
+          "exposed_sats": 215709591712016,
+          "exposed_utxos": 21439146,
+          "unspent_btc": 9143050.80931092,
+          "unspent_sats": 914305080931092,
+          "unspent_utxos": 49717196
+        },
+        "p2wsh": {
+          "dormant_exposed_sats": 23443864757355,
+          "dormant_unspent_sats": 50834007936950,
+          "exposed_btc": 771967.20551878,
+          "exposed_sats": 77196720551878,
+          "exposed_utxos": 430660,
+          "unspent_btc": 1925320.13301676,
+          "unspent_sats": 192532013301676,
+          "unspent_utxos": 2862352
+        },
+        "witness_unknown": {
+          "dormant_exposed_sats": 0,
+          "dormant_unspent_sats": 22884134,
+          "exposed_btc": 0.0,
+          "exposed_sats": 0,
+          "exposed_utxos": 0,
+          "unspent_btc": 0.40422519,
+          "unspent_sats": 40422519,
+          "unspent_utxos": 73972
+        }
+      },
+      "by_value_band": {
+        "1_to_100btc": {
+          "exposed_btc": 2713298.78923693,
+          "exposed_sats": 271329878923693,
+          "exposed_share": 0.397281,
+          "exposed_utxos": 205257,
+          "unspent_btc": 6829670.93048165,
+          "unspent_sats": 682967093048165,
+          "unspent_utxos": 1054359
+        },
+        "ge_100btc": {
+          "exposed_btc": 3347367.87584377,
+          "exposed_sats": 334736787584377,
+          "exposed_share": 0.288611,
+          "exposed_utxos": 5816,
+          "unspent_btc": 11598210.08133159,
+          "unspent_sats": 1159821008133159,
+          "unspent_utxos": 22055
+        },
+        "lt_1btc": {
+          "exposed_btc": 296821.82519057,
+          "exposed_sats": 29682182519057,
+          "exposed_share": 0.174903,
+          "exposed_utxos": 98006346,
+          "unspent_btc": 1697066.93429293,
+          "unspent_sats": 169706693429293,
+          "unspent_utxos": 160219659
+        }
+      },
+      "height": 980056,
+      "totals": {
+        "dormant_exposed_btc": 3608679.85735664,
+        "dormant_exposed_sats": 360867985735664,
+        "dormant_share_of_exposed": 0.567627,
+        "dormant_unspent_sats": 1290238488681451,
+        "exposed_btc": 6357488.49027127,
+        "exposed_sats": 635748849027127,
+        "exposed_share": 0.315901,
+        "exposed_utxos": 98217419,
+        "undetermined_btc": 2618.01148049,
+        "undetermined_sats": 261801148049,
+        "unspent_btc": 20124947.94610617,
+        "unspent_sats": 2012494794610617,
+        "unspent_utxos": 161296073
+      },
+      "utc": "2026-12-13 23:58:03 UTC"
+    }
+  },
+  "deltas": {
+    "dec01_to_dec09": {
+      "by_type_exposed_change_btc": {
+        "multisig": -0.07193,
+        "nonstandard": 0.0,
+        "p2a": 0.0,
+        "p2pk": -20200.00015,
+        "p2pkh": -10469.61392755,
+        "p2sh": -255471.52028665,
+        "p2tr": -30936.37354054,
+        "p2wpkh": -44714.01640207,
+        "p2wsh": -33596.55936699,
+        "witness_unknown": 0.0
+      },
+      "by_type_exposed_change_sats": {
+        "multisig": -7193000,
+        "nonstandard": 0,
+        "p2a": 0,
+        "p2pk": -2020000015000,
+        "p2pkh": -1046961392755,
+        "p2sh": -25547152028665,
+        "p2tr": -3093637354054,
+        "p2wpkh": -4471401640207,
+        "p2wsh": -3359655936699,
+        "witness_unknown": 0
+      },
+      "by_value_band_exposed_change_sats": {
+        "1_to_100btc": -2305850072032,
+        "ge_100btc": -37143205637297,
+        "lt_1btc": -89759851051
+      },
+      "dormant_exposed_change_btc": -312239.7007638,
+      "dormant_exposed_change_sats": -31223970076380,
+      "exposed_change_btc": -395388.1556038,
+      "exposed_change_sats": -39538815560380,
+      "exposed_share_pp": -1.971,
+      "from_date": "2026-12-01",
+      "from_height": 978395,
+      "supply_change_sats": 339060918385,
+      "to_date": "2026-12-09",
+      "to_height": 979480
+    },
+    "dec09_to_dec13": {
+      "by_type_exposed_change_btc": {
+        "multisig": -2.86460824,
+        "nonstandard": 0.0,
+        "p2a": 0.0,
+        "p2pk": -50.0,
+        "p2pkh": -167820.74978713,
+        "p2sh": -306321.74856617,
+        "p2tr": -18733.23758723,
+        "p2wpkh": 760.86087456,
+        "p2wsh": 4455.62812454,
+        "witness_unknown": 0.0
+      },
+      "by_type_exposed_change_sats": {
+        "multisig": -286460824,
+        "nonstandard": 0,
+        "p2a": 0,
+        "p2pk": -5000000000,
+        "p2pkh": -16782074978713,
+        "p2sh": -30632174856617,
+        "p2tr": -1873323758723,
+        "p2wpkh": 76086087456,
+        "p2wsh": 445562812454,
+        "witness_unknown": 0
+      },
+      "by_value_band_exposed_change_sats": {
+        "1_to_100btc": -4139829766709,
+        "ge_100btc": -44548754421296,
+        "lt_1btc": -82626966962
+      },
+      "dormant_exposed_change_btc": -267349.16513008,
+      "dormant_exposed_change_sats": -26734916513008,
+      "exposed_change_btc": -487712.11154967,
+      "exposed_change_sats": -48771211154967,
+      "exposed_share_pp": -2.4264,
+      "from_date": "2026-12-09",
+      "from_height": 979480,
+      "supply_change_sats": 179999091170,
+      "to_date": "2026-12-13",
+      "to_height": 980056
+    },
+    "nov30_to_dec01": {
+      "by_type_exposed_change_btc": {
+        "multisig": 2e-05,
+        "nonstandard": 0.0,
+        "p2a": 0.0,
+        "p2pk": 0.0,
+        "p2pkh": -907.17726231,
+        "p2sh": 88.15336088,
+        "p2tr": 1105.79245123,
+        "p2wpkh": 816.98142079,
+        "p2wsh": 3719.3839409,
+        "witness_unknown": 0.0
+      },
+      "by_type_exposed_change_sats": {
+        "multisig": 2000,
+        "nonstandard": 0,
+        "p2a": 0,
+        "p2pk": 0,
+        "p2pkh": -90717726231,
+        "p2sh": 8815336088,
+        "p2tr": 110579245123,
+        "p2wpkh": 81698142079,
+        "p2wsh": 371938394090,
+        "witness_unknown": 0
+      },
+      "by_value_band_exposed_change_sats": {
+        "1_to_100btc": -201805646723,
+        "ge_100btc": 686167199373,
+        "lt_1btc": -2048159501
+      },
+      "dormant_exposed_change_btc": -1699.18750414,
+      "dormant_exposed_change_sats": -169918750414,
+      "exposed_change_btc": 4823.13393149,
+      "exposed_change_sats": 482313393149,
+      "exposed_share_pp": 0.0232,
+      "from_date": "2026-11-30",
+      "from_height": 978255,
+      "supply_change_sats": 43749903677,
+      "to_date": "2026-12-01",
+      "to_height": 978395
+    },
+    "nov30_to_dec09": {
+      "by_type_exposed_change_btc": {
+        "multisig": -0.07191,
+        "nonstandard": 0.0,
+        "p2a": 0.0,
+        "p2pk": -20200.00015,
+        "p2pkh": -11376.79118986,
+        "p2sh": -255383.36692577,
+        "p2tr": -29830.58108931,
+        "p2wpkh": -43897.03498128,
+        "p2wsh": -29877.17542609,
+        "witness_unknown": 0.0
+      },
+      "by_type_exposed_change_sats": {
+        "multisig": -7191000,
+        "nonstandard": 0,
+        "p2a": 0,
+        "p2pk": -2020000015000,
+        "p2pkh": -1137679118986,
+        "p2sh": -25538336692577,
+        "p2tr": -2983058108931,
+        "p2wpkh": -4389703498128,
+        "p2wsh": -2987717542609,
+        "witness_unknown": 0
+      },
+      "by_value_band_exposed_change_sats": {
+        "1_to_100btc": -2507655718755,
+        "ge_100btc": -36457038437924,
+        "lt_1btc": -91808010552
+      },
+      "dormant_exposed_change_btc": -313938.88826794,
+      "dormant_exposed_change_sats": -31393888826794,
+      "exposed_change_btc": -390565.02167231,
+      "exposed_change_sats": -39056502167231,
+      "exposed_share_pp": -1.9478,
+      "from_date": "2026-11-30",
+      "from_height": 978255,
+      "supply_change_sats": 382810822062,
+      "to_date": "2026-12-09",
+      "to_height": 979480
+    },
+    "nov30_to_dec13": {
+      "by_type_exposed_change_btc": {
+        "multisig": -2.93651824,
+        "nonstandard": 0.0,
+        "p2a": 0.0,
+        "p2pk": -20250.00015,
+        "p2pkh": -179197.54097699,
+        "p2sh": -561705.11549194,
+        "p2tr": -48563.81867654,
+        "p2wpkh": -43136.17410672,
+        "p2wsh": -25421.54730155,
+        "witness_unknown": 0.0
+      },
+      "by_type_exposed_change_sats": {
+        "multisig": -293651824,
+        "nonstandard": 0,
+        "p2a": 0,
+        "p2pk": -2025000015000,
+        "p2pkh": -17919754097699,
+        "p2sh": -56170511549194,
+        "p2tr": -4856381867654,
+        "p2wpkh": -4313617410672,
+        "p2wsh": -2542154730155,
+        "witness_unknown": 0
+      },
+      "by_value_band_exposed_change_sats": {
+        "1_to_100btc": -6647485485464,
+        "ge_100btc": -81005792859220,
+        "lt_1btc": -174434977514
+      },
+      "dormant_exposed_change_btc": -581288.05339802,
+      "dormant_exposed_change_sats": -58128805339802,
+      "exposed_change_btc": -878277.13322198,
+      "exposed_change_sats": -87827713322198,
+      "exposed_share_pp": -4.3742,
+      "from_date": "2026-11-30",
+      "from_height": 978255,
+      "supply_change_sats": 562809913232,
+      "to_date": "2026-12-13",
+      "to_height": 980056
+    }
+  },
+  "parity_checks": {
+    "p04_nov30_978255": {
+      "all_types_exact_satoshi_match": true,
+      "exposed_diff_sats": 0,
+      "height": 978255,
+      "unspent_diff_sats": 0
+    },
+    "shridlock_978760": {
+      "all_types_exact_satoshi_match": true,
+      "exposed_diff_sats": 0,
+      "height": 978760,
+      "unspent_diff_sats": 0
+    },
+    "tip_979092": {
+      "all_types_exact_satoshi_match": true,
+      "exposed_diff_sats": 0,
+      "height": 979092,
+      "unspent_diff_sats": 0
+    }
+  },
+  "pins": {
+    "chain_manifest_seq": 92,
+    "chain_manifest_sha256": "995692a24ae4f4154f74c92a1df91569b667a7f567ee33b0f23c66d557339a85",
+    "keys_manifest_seq": 49,
+    "keys_manifest_sha256": "6315838c13dbd7aae7d8dffe1a96c6b83fbabbd797e03f98606c252ad45e7fe3",
+    "keys_tip": 980164
+  },
+  "stage": "06b_december_postcut",
+  "supply_identity_979092_to_980056": {
+    "created_non_opret_sats": 773854498045234,
+    "exact_match": true,
+    "net_sats": 301248041452,
+    "spent_sats": 773553250003782
+  },
+  "window": {
+    "full_utc_days": 13,
+    "postcut_end_date": "2026-12-13",
+    "postcut_end_height": 980056,
+    "primary_cut_date": "2026-11-30",
+    "primary_cut_height": 978255
+  },
+  "window_activity": {
+    "dec01_13_all": {
+      "by_input_type": {
+        "p2pk": {
+          "ge_100btc_sats": 0,
+          "ge_100btc_share": 0.0,
+          "spent_btc": 20250.01739927,
+          "spent_sats": 2025001739927,
+          "to_fresh_hash_share": 0.999999,
+          "to_hash_share": 1.0,
+          "to_p2wpkh_share": 0.087457,
+          "top10_tx_share": 0.024691,
+          "top1_tx_share": 0.002469,
+          "txs": 430
+        },
+        "p2pkh": {
+          "ge_100btc_sats": 169725649985107,
+          "ge_100btc_share": 0.781031,
+          "spent_btc": 2173097.32558364,
+          "spent_sats": 217309732558364,
+          "to_fresh_hash_share": 0.130611,
+          "to_hash_share": 0.997685,
+          "to_p2wpkh_share": 0.325425,
+          "top10_tx_share": 0.08666,
+          "top1_tx_share": 0.009203,
+          "txs": 230214
+        },
+        "p2sh": {
+          "ge_100btc_sats": 191411063926731,
+          "ge_100btc_share": 0.803655,
+          "spent_btc": 2381755.70472652,
+          "spent_sats": 238175570472652,
+          "to_fresh_hash_share": 0.31521,
+          "to_hash_share": 0.997638,
+          "to_p2wpkh_share": 0.389486,
+          "top10_tx_share": 0.198798,
+          "top1_tx_share": 0.027711,
+          "txs": 186468
+        },
+        "p2tr": {
+          "ge_100btc_sats": 190212365652698,
+          "ge_100btc_share": 0.940746,
+          "spent_btc": 2021930.16181835,
+          "spent_sats": 202193016181835,
+          "to_fresh_hash_share": 0.017439,
+          "to_hash_share": 0.050015,
+          "to_p2wpkh_share": 0.035686,
+          "top10_tx_share": 0.016837,
+          "top1_tx_share": 0.002913,
+          "txs": 476391
+        },
+        "p2wpkh": {
+          "ge_100btc_sats": 569406476773820,
+          "ge_100btc_share": 0.599673,
+          "spent_btc": 9495282.44955439,
+          "spent_sats": 949528244955439,
+          "to_fresh_hash_share": 0.055247,
+          "to_hash_share": 0.996024,
+          "to_p2wpkh_share": 0.901313,
+          "top10_tx_share": 0.047534,
+          "top1_tx_share": 0.005577,
+          "txs": 5093484
+        },
+        "p2wsh": {
+          "ge_100btc_sats": 151761648311534,
+          "ge_100btc_share": 0.836888,
+          "spent_btc": 1813405.47636447,
+          "spent_sats": 181340547636447,
+          "to_fresh_hash_share": 0.083185,
+          "to_hash_share": 0.997696,
+          "to_p2wpkh_share": 0.037882,
+          "top10_tx_share": 0.129544,
+          "top1_tx_share": 0.017774,
+          "txs": 154149
+        }
+      },
+      "end_height": 980056,
+      "p2pk_coinbase_2009_2010_50btc": {
+        "btc": 20250.0,
+        "fresh_hash_share": 1.0,
+        "outputs": 405,
+        "sats": 2025000000000,
+        "to_p2tr_share": 0.0,
+        "to_p2wpkh_share": 0.087457,
+        "to_p2wsh_share": 0.912543,
+        "txs": 405
+      },
+      "start_height": 978256
+    },
+    "dec01_pre": {
+      "by_input_type": {
+        "p2pk": {
+          "ge_100btc_sats": 0,
+          "ge_100btc_share": 0.0,
+          "spent_btc": 0.00045,
+          "spent_sats": 45000,
+          "to_fresh_hash_share": 0.0,
+          "to_hash_share": 1.0,
+          "to_p2wpkh_share": 0.0,
+          "top10_tx_share": 1.0,
+          "top1_tx_share": 1.0,
+          "txs": 1
+        },
+        "p2pkh": {
+          "ge_100btc_sats": 5239709241314,
+          "ge_100btc_share": 0.693573,
+          "spent_btc": 75546.65687491,
+          "spent_sats": 7554665687491,
+          "to_fresh_hash_share": 0.014687,
+          "to_hash_share": 0.998007,
+          "to_p2wpkh_share": 0.342239,
+          "top10_tx_share": 0.399588,
+          "top1_tx_share": 0.123103,
+          "txs": 29989
+        },
+        "p2sh": {
+          "ge_100btc_sats": 4957895768318,
+          "ge_100btc_share": 0.700726,
+          "spent_btc": 70753.6587289,
+          "spent_sats": 7075365872890,
+          "to_fresh_hash_share": 0.103342,
+          "to_hash_share": 0.983622,
+          "to_p2wpkh_share": 0.25724,
+          "top10_tx_share": 0.441532,
+          "top1_tx_share": 0.06687,
+          "txs": 13220
+        },
+        "p2tr": {
+          "ge_100btc_sats": 21142237557245,
+          "ge_100btc_share": 0.967192,
+          "spent_btc": 218594.02533215,
+          "spent_sats": 21859402533215,
+          "to_fresh_hash_share": 0.000959,
+          "to_hash_share": 0.01424,
+          "to_p2wpkh_share": 0.011727,
+          "top10_tx_share": 0.114002,
+          "top1_tx_share": 0.0114,
+          "txs": 30595
+        },
+        "p2wpkh": {
+          "ge_100btc_sats": 35417101216410,
+          "ge_100btc_share": 0.583732,
+          "spent_btc": 606735.76146394,
+          "spent_sats": 60673576146394,
+          "to_fresh_hash_share": 0.015298,
+          "to_hash_share": 0.995498,
+          "to_p2wpkh_share": 0.91668,
+          "top10_tx_share": 0.18401,
+          "top1_tx_share": 0.065065,
+          "txs": 367761
+        },
+        "p2wsh": {
+          "ge_100btc_sats": 4959175248452,
+          "ge_100btc_share": 0.774469,
+          "spent_btc": 64033.23781487,
+          "spent_sats": 6403323781487,
+          "to_fresh_hash_share": 0.042962,
+          "to_hash_share": 0.997215,
+          "to_p2wpkh_share": 0.053375,
+          "top10_tx_share": 0.614215,
+          "top1_tx_share": 0.328587,
+          "txs": 11690
+        }
+      },
+      "end_height": 978395,
+      "p2pk_coinbase_2009_2010_50btc": {
+        "btc": 0.0,
+        "fresh_hash_share": 0.0,
+        "outputs": 0,
+        "sats": 0,
+        "to_p2tr_share": 0.0,
+        "to_p2wpkh_share": 0.0,
+        "to_p2wsh_share": 0.0,
+        "txs": 0
+      },
+      "start_height": 978256
+    },
+    "dec02_09_pq": {
+      "by_input_type": {
+        "p2pk": {
+          "ge_100btc_sats": 0,
+          "ge_100btc_share": 0.0,
+          "spent_btc": 20200.01644927,
+          "spent_sats": 2020001644927,
+          "to_fresh_hash_share": 0.999999,
+          "to_hash_share": 1.0,
+          "to_p2wpkh_share": 0.085198,
+          "top10_tx_share": 0.024752,
+          "top1_tx_share": 0.002475,
+          "txs": 423
+        },
+        "p2pkh": {
+          "ge_100btc_sats": 118920299710067,
+          "ge_100btc_share": 0.781597,
+          "spent_btc": 1521503.31752467,
+          "spent_sats": 152150331752467,
+          "to_fresh_hash_share": 0.038192,
+          "to_hash_share": 0.997241,
+          "to_p2wpkh_share": 0.271167,
+          "top10_tx_share": 0.118107,
+          "top1_tx_share": 0.013145,
+          "txs": 143122
+        },
+        "p2sh": {
+          "ge_100btc_sats": 142823946903281,
+          "ge_100btc_share": 0.799823,
+          "spent_btc": 1785695.13774944,
+          "spent_sats": 178569513774944,
+          "to_fresh_hash_share": 0.282456,
+          "to_hash_share": 0.99787,
+          "to_p2wpkh_share": 0.37706,
+          "top10_tx_share": 0.213288,
+          "top1_tx_share": 0.03696,
+          "txs": 121079
+        },
+        "p2tr": {
+          "ge_100btc_sats": 136788603031917,
+          "ge_100btc_share": 0.94242,
+          "spent_btc": 1451460.9705528,
+          "spent_sats": 145146097055280,
+          "to_fresh_hash_share": 0.014054,
+          "to_hash_share": 0.048768,
+          "to_p2wpkh_share": 0.03804,
+          "top10_tx_share": 0.023454,
+          "top1_tx_share": 0.004057,
+          "txs": 297284
+        },
+        "p2wpkh": {
+          "ge_100btc_sats": 438849493214315,
+          "ge_100btc_share": 0.616729,
+          "spent_btc": 7115760.628605,
+          "spent_sats": 711576062860500,
+          "to_fresh_hash_share": 0.044182,
+          "to_hash_share": 0.995918,
+          "to_p2wpkh_share": 0.893112,
+          "top10_tx_share": 0.057806,
+          "top1_tx_share": 0.006837,
+          "txs": 2952633
+        },
+        "p2wsh": {
+          "ge_100btc_sats": 102837613939856,
+          "ge_100btc_share": 0.82394,
+          "spent_btc": 1248120.42447467,
+          "spent_sats": 124812042447467,
+          "to_fresh_hash_share": 0.090426,
+          "to_hash_share": 0.997756,
+          "to_p2wpkh_share": 0.045594,
+          "top10_tx_share": 0.185218,
+          "top1_tx_share": 0.025824,
+          "txs": 98717
+        }
+      },
+      "end_height": 979480,
+      "p2pk_coinbase_2009_2010_50btc": {
+        "btc": 20200.0,
+        "fresh_hash_share": 1.0,
+        "outputs": 404,
+        "sats": 2020000000000,
+        "to_p2tr_share": 0.0,
+        "to_p2wpkh_share": 0.085198,
+        "to_p2wsh_share": 0.914802,
+        "txs": 404
+      },
+      "start_height": 978396
+    },
+    "dec02_13_all_shock": {
+      "by_input_type": {
+        "p2pk": {
+          "ge_100btc_sats": 0,
+          "ge_100btc_share": 0.0,
+          "spent_btc": 20250.01694927,
+          "spent_sats": 2025001694927,
+          "to_fresh_hash_share": 0.999999,
+          "to_hash_share": 1.0,
+          "to_p2wpkh_share": 0.087457,
+          "top10_tx_share": 0.024691,
+          "top1_tx_share": 0.002469,
+          "txs": 429
+        },
+        "p2pkh": {
+          "ge_100btc_sats": 164485940743793,
+          "ge_100btc_share": 0.784181,
+          "spent_btc": 2097550.66870873,
+          "spent_sats": 209755066870873,
+          "to_fresh_hash_share": 0.134786,
+          "to_hash_share": 0.997673,
+          "to_p2wpkh_share": 0.324819,
+          "top10_tx_share": 0.089781,
+          "top1_tx_share": 0.009535,
+          "txs": 200225
+        },
+        "p2sh": {
+          "ge_100btc_sats": 186453168158413,
+          "ge_100btc_share": 0.806807,
+          "spent_btc": 2311002.04599762,
+          "spent_sats": 231100204599762,
+          "to_fresh_hash_share": 0.321696,
+          "to_hash_share": 0.998067,
+          "to_p2wpkh_share": 0.393535,
+          "top10_tx_share": 0.204884,
+          "top1_tx_share": 0.028559,
+          "txs": 173248
+        },
+        "p2tr": {
+          "ge_100btc_sats": 169070128095453,
+          "ge_100btc_share": 0.937541,
+          "spent_btc": 1803336.1364862,
+          "spent_sats": 180333613648620,
+          "to_fresh_hash_share": 0.019436,
+          "to_hash_share": 0.054352,
+          "to_p2wpkh_share": 0.03859,
+          "top10_tx_share": 0.018878,
+          "top1_tx_share": 0.003266,
+          "txs": 445796
+        },
+        "p2wpkh": {
+          "ge_100btc_sats": 533989375557410,
+          "ge_100btc_share": 0.600761,
+          "spent_btc": 8888546.68809045,
+          "spent_sats": 888854668809045,
+          "to_fresh_hash_share": 0.057974,
+          "to_hash_share": 0.99606,
+          "to_p2wpkh_share": 0.900264,
+          "top10_tx_share": 0.050779,
+          "top1_tx_share": 0.005957,
+          "txs": 4725723
+        },
+        "p2wsh": {
+          "ge_100btc_sats": 146802473063082,
+          "ge_100btc_share": 0.839172,
+          "spent_btc": 1749372.2385496,
+          "spent_sats": 174937223854960,
+          "to_fresh_hash_share": 0.084657,
+          "to_hash_share": 0.997713,
+          "to_p2wpkh_share": 0.037315,
+          "top10_tx_share": 0.134286,
+          "top1_tx_share": 0.018425,
+          "txs": 142459
+        }
+      },
+      "end_height": 980056,
+      "p2pk_coinbase_2009_2010_50btc": {
+        "btc": 20250.0,
+        "fresh_hash_share": 1.0,
+        "outputs": 405,
+        "sats": 2025000000000,
+        "to_p2tr_share": 0.0,
+        "to_p2wpkh_share": 0.087457,
+        "to_p2wsh_share": 0.912543,
+        "txs": 405
+      },
+      "start_height": 978396
+    },
+    "dec10_13_post_ledger": {
+      "by_input_type": {
+        "p2pk": {
+          "ge_100btc_sats": 0,
+          "ge_100btc_share": 0.0,
+          "spent_btc": 50.0005,
+          "spent_sats": 5000050000,
+          "to_fresh_hash_share": 0.99999,
+          "to_hash_share": 1.0,
+          "to_p2wpkh_share": 1.0,
+          "top10_tx_share": 1.0,
+          "top1_tx_share": 0.99999,
+          "txs": 6
+        },
+        "p2pkh": {
+          "ge_100btc_sats": 45565641033726,
+          "ge_100btc_share": 0.791005,
+          "spent_btc": 576047.35118406,
+          "spent_sats": 57604735118406,
+          "to_fresh_hash_share": 0.389917,
+          "to_hash_share": 0.998814,
+          "to_p2wpkh_share": 0.466528,
+          "top10_tx_share": 0.292927,
+          "top1_tx_share": 0.034719,
+          "txs": 57103
+        },
+        "p2sh": {
+          "ge_100btc_sats": 43629221255132,
+          "ge_100btc_share": 0.830547,
+          "spent_btc": 525306.90824818,
+          "spent_sats": 52530690824818,
+          "to_fresh_hash_share": 0.455087,
+          "to_hash_share": 0.998738,
+          "to_p2wpkh_share": 0.449538,
+          "top10_tx_share": 0.437711,
+          "top1_tx_share": 0.100809,
+          "txs": 52169
+        },
+        "p2tr": {
+          "ge_100btc_sats": 32281525063536,
+          "ge_100btc_share": 0.917414,
+          "spent_btc": 351875.1659334,
+          "spent_sats": 35187516593340,
+          "to_fresh_hash_share": 0.041641,
+          "to_hash_share": 0.077384,
+          "to_p2wpkh_share": 0.040857,
+          "top10_tx_share": 0.039116,
+          "top1_tx_share": 0.005908,
+          "txs": 148512
+        },
+        "p2wpkh": {
+          "ge_100btc_sats": 95139882343095,
+          "ge_100btc_share": 0.536669,
+          "spent_btc": 1772786.05948545,
+          "spent_sats": 177278605948545,
+          "to_fresh_hash_share": 0.113336,
+          "to_hash_share": 0.99663,
+          "to_p2wpkh_share": 0.92897,
+          "top10_tx_share": 0.164216,
+          "top1_tx_share": 0.029869,
+          "txs": 1773090
+        },
+        "p2wsh": {
+          "ge_100btc_sats": 43964859123226,
+          "ge_100btc_share": 0.877101,
+          "spent_btc": 501251.81407493,
+          "spent_sats": 50125181407493,
+          "to_fresh_hash_share": 0.070293,
+          "to_hash_share": 0.997608,
+          "to_p2wpkh_share": 0.016702,
+          "top10_tx_share": 0.436885,
+          "top1_tx_share": 0.049608,
+          "txs": 43742
+        }
+      },
+      "end_height": 980056,
+      "p2pk_coinbase_2009_2010_50btc": {
+        "btc": 50.0,
+        "fresh_hash_share": 1.0,
+        "outputs": 1,
+        "sats": 5000000000,
+        "to_p2tr_share": 0.0,
+        "to_p2wpkh_share": 1.0,
+        "to_p2wsh_share": 0.0,
+        "txs": 1
+      },
+      "start_height": 979481
+    }
+  }
+}

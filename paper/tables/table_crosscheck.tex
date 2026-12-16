@@ -1,0 +1,22 @@
+\begin{table*}[t]
+\centering
+\caption{Exposed value at block 975{,}019 by output type: this paper and duncan0k~\cite{duncan2026delving}, BTC. Unspent value is ours; duncan0k's equals it to the cent except bare multisignature (68.36).}
+\label{tab:crosscheck}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrr}
+\toprule
+type & unspent & duncan0k & ours & difference \\
+\midrule
+\texttt{P2PKH} & 4{,}502{,}293.81 & 1{,}162{,}510.91 & 1{,}161{,}815.62 & $-$695.29 \\
+\texttt{P2WPKH} & 8{,}310{,}066.71 & 2{,}137{,}831.72 & 2{,}137{,}826.03 & $-$5.69 \\
+\texttt{P2SH} & 3{,}678{,}167.10 & 1{,}177{,}704.69 & 1{,}177{,}666.08 & $-$38.61 \\
+\texttt{P2WSH} & 1{,}678{,}829.15 & 749{,}474.34 & 749{,}583.86 & $+$109.52 \\
+\texttt{P2TR} & 222{,}545.28 & 222{,}545.28 & 222{,}545.28 & 0.00 \\
+\texttt{P2PK} & 1{,}714{,}618.81 & 1{,}714{,}618.81 & 1{,}714{,}618.81 & 0.00 \\
+bare multisig & 68.37 & 68.36 & 68.37 & $+$0.01 \\
+other (\texttt{UNDETERMINED}) & 2{,}618.15 & -- & -- & -- \\
+total & 20{,}109{,}207.36 & 7{,}164{,}754.12 & 7{,}164{,}124.05 & $-$630.07 \\
+\bottomrule
+\end{tabular}
+\end{table*}

@@ -1,0 +1,94 @@
+\section{Methods}
+\label{sec:methods}
+
+The questions, cuts, windows, estimators and claim rules below were written down and committed before the
+key-level stages ran. Three later decisions are dated in the paper's decision log and named where they apply: the
+exact flow and outcome definitions, fixed before the series and event-study stages ran; robustness checks on every
+positive result, not only on Holm-significant ones; and a rule, set after seeing the first estimates, that reports
+series with very few active days as too sparse. All code is in the paper's repository.
+
+\subsection{Exposure height of every output}
+For every spendable output created up to the cut we record its creation height $c$, its spend height $s$ (none if
+unspent at the cut) and an exposure height $e$. For \texttt{P2PK}, \texttt{P2TR} and bare multisignature outputs,
+$e = c$ (BIP~362's structural condition). For \texttt{P2PKH}, \texttt{P2WPKH}, \texttt{P2SH} and \texttt{P2WSH}
+outputs, $e$ is the first height at which the key or script the output commits to appeared on the ledger, or at which
+an output with the same script was first spent, whichever is earlier. Nonstandard outputs, unknown witness programs
+and pay-to-anchor outputs are \texttt{UNDETERMINED} and are reported on their own.
+
+The first-appearance heights come from a table of every identifier the ledger has published: the hash of every key
+in an input (single keys, keys in revealed scripts, and x-only keys in Taproot scripts that are followed by a
+signature-checking opcode, which excludes inscription payloads); the hash of every key in a \texttt{P2PK},
+bare-multisignature or \texttt{P2TR} output, in all six encodings of its x-coordinate; and the hash of every revealed
+redeem and witness script, in both its \texttt{P2SH} and \texttt{P2WSH} forms, together with the
+\texttt{P2SH}-wrapped \texttt{P2WPKH} form of every key hash. Our index stores each key only as the hash of the form in which it appeared, so a key seen only as a hash in one
+serialization is not linked to the other (duncan0k counts \RefDuncanDualFormKeys{} keys paid in both
+forms~\cite{duncan2026delving}), and Taproot internal keys revealed in control blocks are not indexed. Both make our
+count a lower bound. One rule departs from BIP~362's text, which counts any key published in a witness: we count a
+Taproot script key only when a signature-checking opcode follows it, which keeps inscription payloads out.
+Section~\ref{sec:res:validation} reports how much it changes.
+
+\subsection{Stock and flows}
+An output is in the exposed stock at height $h$ when $a \le h < s$, where $a = \max(c, e)$. An output whose key first
+appears in its own spend is never in the stock: that exposure lasts only while the spend is unconfirmed, BIP~360's
+short exposure. With $h_m$ the block before the first block timestamped in the following month, the month-end stock $S_m$ changes by three flows:
+\begin{equation}
+S_m = S_{m-1} + C_m + R_m - X_m ,
+\end{equation}
+where $C_m$ is the value of outputs that enter the stock when created (new \texttt{P2PK} and \texttt{P2TR} outputs,
+and payments to keys or scripts already public), $R_m$ the value of outputs that enter after creation (a key or
+script published while the output sat unspent), and $X_m$ the value of exposed outputs spent. The identity holds to the
+satoshi for each of the \NMonths{} months by construction; the pipeline checks it, and checks that the November 2026
+stock equals the independent per-type count of the cross-check stage. An output is dormant once \RefDormantDays{} days
+have passed since its creation.
+
+\subsection{Value-weighted survival}
+For each output type and creation year, we estimate the share of created value still unspent $t$ years after
+creation with a value-weighted Kaplan--Meier estimator, censoring at the cut. We report it for all outputs and
+conditional on the output having stayed unspent for one year, which removes exchange and payment churn and leaves
+stored coins. Where survival never falls to one half, we report the half-life as a lower bound.
+
+\subsection{Reaction to milestones}
+We test whether dormant exposed coins moved to protected outputs more often after each of four milestones:
+the NIST post-quantum standards (13 August 2024)~\cite{nist2024fips}, the Chaincode report (28 May
+2025)~\cite{chaincode2025quantum}, Babbush et al.\ (30 March 2026)~\cite{babbush2026prxq} and the merge of BIP~361
+(14 April 2026)~\cite{bip361}, plus a joint window around the last two. The outcome is the daily value of dormant
+outputs of a treated class that were spent, weighted by the share of their transaction's output value that went to
+hash-based outputs whose key or script had not appeared on the ledger by the end of that day. There are three
+treated classes, never pooled: dormant \texttt{P2PK}, dormant \texttt{P2TR}, and dormant hash-based outputs whose
+key or script was already public. The control is the same outcome for dormant hash-based outputs that were not
+exposed, reweighted to each treated class's mix of creation year and value band (below \RefBandLo, \RefBandLo{} to \RefBandHi, and at least
+\RefBandHi~BTC per output) at the month end before the window.
+
+Each comparison takes 28 days before and 29 days from the milestone day, and a first-week window. The estimator is
+the Poisson pseudo-maximum-likelihood difference in differences of our study of key-compromise
+disclosures~\cite{kumar2026coldstorage}, with the daily
+log fee rate as a covariate whose slope may differ between treated and control series; confidence intervals and
+$p$-values come from a moving-block bootstrap (\RefBootReps{} replications, blocks of \RefBootBlock{} days). The
+$p$-values use the bootstrap standard error and the intervals its percentiles, so the two can disagree near the
+threshold. An OLS
+regression of the daily log ratio with Newey--West standard errors (\RefHacLags{} lags) is reported alongside. For each
+test we report the minimum detectable effect at 80\% power, so that a null result reads as ``no reaction larger than
+the minimum detectable effect''. The twelve primary tests (four milestones, three classes) are
+corrected with Holm's method. Two further dates, the assignment of BIP~360 and the first public sunset
+proposal~\cite{lopp2025proposal}, were added after we had seen monthly aggregates and are reported as exploratory.
+Placebo estimates use \NPlaceboDates{} non-overlapping windows whose milestone day lies more than \RefPlaceboGap{} days
+from every dated event. Any significant increase is re-estimated on a fixed cohort (outputs already dormant when the
+window opens), without its largest transactions, and with the absolute daily bitcoin price return as a further covariate.
+
+\subsection{Taproot exits}
+For every transaction that spent a dormant \texttt{P2TR} output from January 2024 to November 2026, we divide the
+dormant value across all of its outputs other than \texttt{OP\_RETURN}, in proportion to their value. Transactions
+with at least \RefCjInputs{} inputs and at least \RefCjEqual{} outputs of one identical value of
+\RefCjSats{}~satoshi or more are treated as CoinJoin-like and left out of the clustering. The remaining transactions
+are grouped by the common-input heuristic (transactions that spend from a common script belong to one cluster) and,
+in a second variant, also by common funding transactions. We report only the number of clusters, the share of
+dormant \texttt{P2TR} value held by the largest one, three and five, and the Herfindahl index. The fresh-key test
+asks what share of the value sent to hash-based outputs went to keys not yet public at the end of the spend day, and
+through the cut.
+
+\subsection{No-soft-fork constructions}
+We scan every output and input from block \RefRqFiveStart{} to block \PinRqFive{} for bare nonstandard scripts of at
+least \RefRqFiveMinBytes{} bytes and for \texttt{P2WSH} witness scripts of at least \RefRqFiveMinBytesWsh{} bytes with at least
+\RefRqFiveMinSigs{} ECDSA signatures, decode each script, and classify it by its opcode profile against the published
+QSB, PQB and PQSB constructions~\cite{levy2026qsb,fireblocks2026pqb,espresso2026pqsb}. For each we record value, size,
+counted opcodes, spend weight and whether the spend executes signature-checking opcodes.
