@@ -1,0 +1,62 @@
+{
+  "title": "Code and Aggregate Data for: Do Bitcoin Holders Move Quantum-Exposed Coins? Evidence from Key-Level Exposure and Flows, 2009-2026",
+  "description": "Code, aggregate data, and LaTeX source for a key-level measurement of Bitcoin's quantum-exposed supply and flows under BIP 362 from January 2009 through November 2026, together with a descriptive 1-13 December 2026 post-advisory check and mainnet no-soft-fork post-quantum census (arXiv:2612.26891).",
+  "upload_type": "software",
+  "license": "mit",
+  "creators": [
+    {
+      "name": "Kumar, Saurabh",
+      "affiliation": "Bitcoin Data Labs",
+      "orcid": "0009-0004-7944-3492"
+    },
+    {
+      "name": "Sahay, Marisha",
+      "affiliation": "Bitcoin Data Labs",
+      "orcid": "0009-0008-7435-1627"
+    }
+  ],
+  "keywords": [
+    "Bitcoin",
+    "Post-Quantum Cryptography",
+    "Cryptographic Migration",
+    "BIP 362",
+    "Public-Key Exposure",
+    "Output Types",
+    "Survival Analysis",
+    "Difference-in-Differences",
+    "Bitcoin Data Labs"
+  ],
+  "communities": [],
+  "related_identifiers": [
+    {
+      "identifier": "10.48550/arXiv.2612.26891",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.48550/arXiv.2612.21075",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.48550/arXiv.2611.39760",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.48550/arXiv.2611.16311",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.48550/arXiv.2610.30350",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.48550/arXiv.2610.20952",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}

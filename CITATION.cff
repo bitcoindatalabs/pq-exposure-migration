@@ -15,7 +15,7 @@ repository-code: "https://github.com/bitcoindatalabs/pq-exposure-migration"
 url: "https://bitcoindatalabs.org/research.html#pq-exposure-migration"
 license: MIT
 version: v1.0-arxiv
-date-released: <YYYY-MM-DD>
+date-released: 2026-12-16
 keywords:
   - Bitcoin
   - post-quantum cryptography
@@ -38,8 +38,8 @@ preferred-citation:
       given-names: Marisha
       affiliation: Bitcoin Data Labs
       orcid: "https://orcid.org/0009-0008-7435-1627"
-  journal: "arXiv preprint arXiv:<YYMM.NNNNN>"
+  journal: "arXiv preprint arXiv:2612.26891"
   year: 2026
   month: 12
-  doi: 10.48550/arXiv.<YYMM.NNNNN>
-  url: "https://arxiv.org/abs/<YYMM.NNNNN>"
+  doi: 10.48550/arXiv.2612.26891
+  url: "https://arxiv.org/abs/2612.26891"

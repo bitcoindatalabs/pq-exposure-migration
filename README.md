@@ -5,7 +5,7 @@
 Code, aggregate data, and LaTeX source for our key-level measurement of Bitcoin's quantum-exposed supply from January 2009 through November 2026, together with a descriptive post-cut check and no-soft-fork post-quantum census through 13 December 2026.
 
 * **Paper (compiled PDF):** [`paper/main.pdf`](./paper/main.pdf)
-* **arXiv:** *pending upload (December 2026)*
+* **Paper (arXiv):** [arXiv:2612.26891](https://arxiv.org/abs/2612.26891) ([HTML](https://arxiv.org/html/2612.26891), [PDF](https://arxiv.org/pdf/2612.26891)) · DOI [10.48550/arXiv.2612.26891](https://doi.org/10.48550/arXiv.2612.26891) · [Bitcoin Data Labs research](https://bitcoindatalabs.org/research.html#pq-exposure-migration) · [plain-language guide](https://bitcoindatalabs.github.io/deep-dives/analyses/2026-12-do-holders-move-quantum-coins/)
 * **Companion paper:** S. Kumar and M. Sahay, *When Do Bitcoin Holders Rotate Their Keys? Evidence from Wallet Vulnerability Disclosures, 2013–2026*, [arXiv:2612.21075](https://arxiv.org/abs/2612.21075)
 
 ## Key findings
@@ -64,14 +64,17 @@ python src/07_numbers.py
 Everything in this repository is aggregate: counts and BTC by month, day, output type, creation year, or value band. Zero Bitcoin addresses, raw public keys, key hashes, signature values, individual holder transaction identifiers, or named entities appear in any committed file or the paper. The only transaction identifiers in `src/config.py` and `data/stage05_nofork_pq.json` are the six publicly announced developer demonstration vectors for QSB, PQB, and PQSB.
 
 ## How to cite
-Please cite the paper (GitHub's *Cite this repository* button gives the same metadata from [`CITATION.cff`](./CITATION.cff), to be updated with the arXiv ID upon announcement):
+Please cite the paper (GitHub's *Cite this repository* button gives the same metadata from [`CITATION.cff`](./CITATION.cff)):
 ```bibtex
 @misc{kumar2026pqexposure,
   title         = {Do Bitcoin Holders Move Quantum-Exposed Coins? Evidence from Key-Level Exposure and Flows, 2009--2026},
   author        = {Saurabh Kumar and Marisha Sahay},
   year          = {2026},
-  month         = dec,
-  howpublished  = {arXiv preprint (cs.CR)}
+  eprint        = {2612.26891},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CR},
+  doi           = {10.48550/arXiv.2612.26891},
+  url           = {https://arxiv.org/abs/2612.26891}
 }
 ```
 
